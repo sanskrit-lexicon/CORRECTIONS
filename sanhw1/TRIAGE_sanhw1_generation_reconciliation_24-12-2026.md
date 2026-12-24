@@ -8,12 +8,12 @@ _Exec claim: `refs/heads/claims/H9340.20261224T0413Z`. Mission: [Uprava/handoffs
 
 | Generation | File | Last commit touching it | Rows (verified live) |
 |---|---|---|---|
-| **hwnorm1-gen** | [`hwnorm1/sanhw1/sanhw1.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/sanhw1.txt) | `1a743c3` 10-12-2026 ("Regenerated … as on 20261210-043114"); prior `4a80a35` 09-08-2026 | **470,843** (Aug-9 snapshot: 470,839 — the Dec regen added 4 rows) |
+| **hwnorm1-gen** | [`hwnorm1/sanhw1/sanhw1.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/sanhw1.txt) | `1a743c3` 10-12-2026 ("Regenerated … as on 20261210-043114"); prior `4a80a35` 09-08-2026 | **470,843** (Aug-9 snapshot: 470,839 — the Dec regen added 4 rows net) |
 | **CORRECTIONS-gen** | [`sanhw1/sanhw1.txt`](https://github.com/sanskrit-lexicon/CORRECTIONS/blob/main/sanhw1/sanhw1.txt) | `672d634` **09-07-2019** ("headword spelling change in PWG (siha -> siMha)") | **431,510** |
 
 Mission fact drift, recorded honestly: the mission cites hwnorm1-gen "committed 09-08-2026" (that snapshot existed; the file was since regenerated 10-12-2026, 470,839 → 470,843) and CORRECTIONS-gen as a "working copy Aug 2026" — **does not reproduce**: the last commit touching the file is 09-07-2019. Both row counts cited by the mission match the live files exactly.
 
-Delta: **39,333 lines** (470,843 − 431,510). At unique-key level: **40,229 keys exist only in hwnorm1-gen**, **896 keys only in CORRECTIONS-gen** (40,229 − 896 = 39,333 ✓).
+Delta: **39,333 lines** (470,843 − 431,510). At unique-key level: **40,229 keys exist only in hwnorm1-gen**, **896 keys only in CORRECTIONS-gen** (40,229 − 896 = 39,333 ✓). (Cross-family verifier confirms: common keys 430,614; snapshot diff Aug-9→Dec-10 = +13/−9 lines gross, +7/−3 keys.)
 
 ## 2. Delta classified by dictionary
 
@@ -31,7 +31,7 @@ grep -c '_'      hwnorm1/sanhw1/sanhw1.txt          # 2 (both ABCH, see V5/V6)
 grep -c '˚'      hwnorm1/sanhw1/sanhw1.txt          # 1 (V4)
 ```
 
-### 2a. In-hwnorm1-gen-only keys (40,229), by dictionary attribution
+### 2a. In-hwnorm1-gen-only keys (40,229), by dictionary attribution — 33 dict codes, 42,035 attributions total (multi-dict keys count once per dict)
 
 | dict | keys | | dict | keys | | dict | keys |
 |---|---|---|---|---|---|---|---|
@@ -41,13 +41,15 @@ grep -c '˚'      hwnorm1/sanhw1/sanhw1.txt          # 1 (V4)
 | AP90 | 1,146 | | ARMH | 214 | | PUI | 19 |
 | FRI | 957 | | ACPH | 211 | | INM | 17 |
 | GRA | 713 | | | | | ACC/KRM/PWG/MW72/SHS/PE/IEG/SKD | 14+11+9+9+8+7+5+4 |
-| NMMB | 519 | | | | | | |
+| NMMB | 519 | | | | | SCH/VCP/YAT/BUR/BHS/STC/BOP/MCI | 3+3+3+2+2+2+1+1 |
+
+(First edition of this table omitted the last 8 codes / 17 attributions — corrected per the cross-family verifier; tail-cell sums: 14+11+9+9+8+7+5+4 = 67, 3+3+3+2+2+2+1+1 = 17; grand total 42,035.)
 
 Reading: the mass is **post-2019 csl-orig headword supply** — dictionaries added to the Cologne install after CORRECTIONS-gen was frozen (LRV 2022 · ABCH/ACPH/ACSJ 2023 · FRI 2025 · NMMB 2026, plus ARMH/PWKVN/LAN-class 2020 additions that the 2019-era `san_spc_dicts`/`dictyear` lists in CORRECTIONS `sanhw1.py` never carried), and 2019→2026 correction-wave headword additions to the old core (AP 25,142 · PW 2,382 · AP90 1,146 · MW 177 · GRA 713).
 
 ### 2b. In-CORRECTIONS-gen-only keys (896), by dictionary attribution
 
-Top: MW 234 · SHS 151 · MW72 97 · AP 68 · PUI 67 · YAT 42 · AP90 41 · INM 32 · PW 29 · VCP 20 · GRA 19 · (tail 14 more dicts).
+Top: MW 234 · SHS 151 · MW72 97 · AP 68 · PUI 67 · YAT 42 · AP90 41 · INM 32 · PW 29 · VCP 20 · GRA 19 · (16 more dicts, 27 codes total).
 
 Reading: these are **2019-era spellings since renamed/deleted upstream** — sample `akaraRA`, `akaruRA`, `akarRA`, `akarRADAra`, `akArRAvezwakika`, `akroSanIya`, `akzaRA`, `akzIyamAna` (vocalic-R / kṣ-class alternates that the post-2019 correction waves normalized away). They are genuinely absent from hwnorm1-gen; listed here so nothing is silently dropped.
 
@@ -63,36 +65,36 @@ CORRECTIONS-gen keeps its role as the 2019 historical snapshot (its 896-only key
 
 ## 4. Corrupted-row triage — verdict per row (no row silently dropped)
 
-Mission named 8 verdict units. Evidence layers: hwnorm1-gen line numbers (this regen), the reorganized `csl-orig` install clone (`v02/<dict>/`), and git history of both repos.
+Mission named 8 verdict units. Evidence layers: hwnorm1-gen line numbers (this regen), the reorganized `csl-orig` install (`v02/<dict>/`, upstream HEAD), and git history of both repos.
 
 ### V1 — FRI corpus class (FRI-only garbage): **KNOWN-BAD — annotate; upstream fix owed**
 - FRI = **Friš, Олдржих — Sanskrit Reader / Sanskrtská čítanka (Москва: АБВ, 2015, T. 2)**, digitized Feb-2025 (hwnorm1 `sanhw1.py`: `dictyear["FRI"]="2025"`; repo `sanskrit-lexicon/FRI`).
 - Census: **7,775** rows attribute FRI; **928** are FRI-only keys (`grep -c ':FRI$'`). Shape census of the 928: 629 carry uppercase letters (Russian/Czech OCR mis-maps — `atiBrama`, `aDIte`, `aDomastaka`, `atisOhArda`…), 109 implausible-SLP1, 190 plain-plausible.
-- Named garbage keys present: `Aptor..:FRI`, `cOs.:FRI` (dotted), `IV:FRI` (see V3).
-- Source-verbatim check: `Aptor`/`cOs.`/`IV`/`???` are **absent from `csl-orig/v02/fri/fri.txt`** (the reorganized corpus has no `<key>` elements at all — the `<dict>hw2.txt` build layer that `sanhw1.py` actually reads lives in the Cologne-server install layout, not in this clone). The garbage therefore enters in the FRI hw2-build layer.
-- Verdict: known-bad at the corpus layer (~738 garbage-shaped FRI-only rows + V3/V7). **Fix owed upstream** (FRI hw2 build / sanskrit-lexicon/FRI digitization) — out of this handoff's edit scope. CORRECTIONS-gen carries **0** FRI rows by design (its 2019 dictionary list predates FRI), so no CORRECTIONS data fix applies.
+- Named garbage keys present: `Aptor..:FRI` (line 142027), `cOs.:FRI` (line 216424, dotted), `IV:FRI` (line 149353; see V3).
+- Source check: upstream `csl-orig/v02/fri/fri.txt` **carries the garbage in its key supply** — `Aptor..` at line 5443, `cOs.` at :28936, `IV` at :39235, held as `<k1>`/`<k2>` elements (0 `<key>` elements, 8,155 `<k1>`/`<k2>` pairs — per the deepseek cross-family verifier over upstream HEAD); only `???:IEG` has no upstream source line. An earlier check against a **stale local clone** of `fri.txt` wrongly reported absence — corrected here. The garbage is therefore **source-carried** in the FRI `<k1>`/`<k2>` digitization and passes through the hw2 build into the corpus.
+- Verdict: known-bad **at the source layer** (FRI `<k1>`/`<k2>` digitization garbage; ~738 garbage-shaped FRI-only corpus rows + V3/V7). **Fix owed upstream** (sanskrit-lexicon/FRI digitization / its hw2 build) — out of this handoff's edit scope. CORRECTIONS-gen carries **0** FRI rows by design (its 2019 dictionary list predates FRI), so no CORRECTIONS data fix applies.
 - Mission fact drift: "FRI (1,461 rows)" **does not reproduce** — 928 FRI-only / 7,775 FRI-attributed, identical at both the 09-08-2026 (`4a80a35`) and 10-12-2026 snapshots. No natural census yields 1,461.
 
 ### V2 — `???:IEG`: **KNOWN-BAD — annotate**
-- 1 row, key is a literal placeholder string; attributed to IEG (Indian Epigraphical Glossary). Placeholder survived the hw2 build. Upstream IEG build fix owed; annotate; no CORRECTIONS edit (0 `???` rows there).
+- 1 row (hwnorm1-gen line 3), key is a literal placeholder string; attributed to IEG (Indian Epigraphical Glossary); **no upstream source line found** (absent from the upstream IEG key supply per the verifier). Placeholder survived the hw2 build. Upstream IEG build fix owed; annotate; no CORRECTIONS edit (0 `???` rows there).
 
 ### V3 — `IV:FRI`: **KNOWN-BAD — annotate**
-- 1 row; roman-numeral key inside the V1 FRI class (a reader's volume/section marker leaking into the key set). Same disposition as V1.
+- 1 row (line 149353); roman-numeral key inside the V1 FRI class; **source-carried** (upstream `fri.txt:39235`). Same disposition as V1.
 
 ### V4 — `durb˚:BEN` (the mission's "durb-ring"): **SOURCE-CONVENTION KEY — annotate known-bad-as-key**
-- The mission transcribed the **ring-above character (˚, U+02DA)** as "-ring". 1 row in hwnorm1-gen, 0 in CORRECTIONS-gen (`grep -c '˚'` = 1 / 0). Benfey's own abbreviation convention (durb˚ = reference to durbh-), i.e. faithful to the source's headword style, but non-SLP1 as a corpus key.
+- The mission transcribed the **ring-above character (˚, U+02DA)** as "-ring". 1 row (line 245030) in hwnorm1-gen, 0 in CORRECTIONS-gen (`grep -c '˚'` = 1 / 0). Benfey's own abbreviation convention (durb˚ = reference to durbh-), i.e. faithful to the source's headword style, but non-SLP1 as a corpus key.
 - Disposition: belongs to the non-SLP1 pass-through lane — cross-ref the sibling handoffs **H9338** (non-SLP1 pass-through invariant) and **H9339** (non-SLP1 census row in DATA_STATEMENT). No edit here.
 
-### V5 — `rASi_udaya:ABCH`: **SOURCE-VERBATIM — faithful pass-through; annotate non-SLP1**
+### V5 — `rASi_udaya:ABCH` (line 360913): **SOURCE-VERBATIM — faithful pass-through; annotate non-SLP1**
 - Evidence: `csl-orig/v02/abch/abch.txt:935` — `<eid>433<syns><s>lagna-klI,rASi_udaya-puM</s>` — the underscore spelling is ABCH's own compound notation. The corpus row is a faithful pass-through, non-SLP1-as-key. Same lane as V4 (H9338/H9339). No edit.
 
-### V6 — `savitf_pAripArSvaka:ABCH`: **SOURCE-VERBATIM — faithful pass-through; annotate non-SLP1**
+### V6 — `savitf_pAripArSvaka:ABCH` (line 439963): **SOURCE-VERBATIM — faithful pass-through; annotate non-SLP1**
 - Evidence: `csl-orig/v02/abch/abch.txt:826` — `<eid>395<syns><s>savitf_pAripArSvaka-puM</s>`. Same verdict as V5. These are the **only** 2 underscore keys in the whole 470,843-row corpus (`grep -c '_'` = 2) — a bounded, enumerated class.
 
 ### V7 — `SEla,SElI:FRI` (line 415083): **KNOWN-BAD build artifact — annotate**
-- Dual-key comma row attributed FRI-only; the real headwords exist separately with full attribution (`SEla:ABCH,AP,AP90,ARMH,BEN,BHS,BOP,BUR,CAE,CCS,IEG,INM,LRV,MD,MW,MW72,NMMB,PW,PWG,PWKVN,SCH,SHS,STC,VCP,WIL,YAT`; `SElI:AP,AP90,CAE,CCS,LRV,MD,MW,MW72,PW,PWG,SKD,STC,VCP`). The FRI hw2 build collapsed a comma-joined entry into one key. V1 class; the only comma-key ending `:FRI$` (`grep -c ',.*:FRI$'` = 1). No CORRECTIONS edit.
+- Dual-key comma row attributed FRI-only; the real headwords exist separately with full attribution (`SEla:ABCH,AP,AP90,ARMH,BEN,BHS,BOP,BUR,CAE,CCS,IEG,INM,LRV,MD,MW,MW72,NMMB,PW,PWG,PWKVN,SCH,SHS,STC,VCP,WIL,YAT` at line 415082; `SElI:AP,AP90,CAE,CCS,LRV,MD,MW,MW72,PW,PWG,SKD,STC,VCP` at line 415257). The FRI hw2 build collapsed a comma-joined entry into one key. V1 class; the only comma-key ending `:FRI$` (`grep -c ',.*:FRI$'` = 1). No CORRECTIONS edit.
 
-### V8 — 2 leading-space NMMB rows: **SOURCE-CARRIED WHITESPACE — faithful pass-through; annotate**
+### V8 — 2 leading-space NMMB rows (lines 1–2): **SOURCE-CARRIED WHITESPACE — faithful pass-through; annotate**
 - Rows: ` apPala:NMMB` (leading space), ` vinetf:NMMB` (line 1 of the file). Evidence: the whitespace is **verbatim in the NMMB source** — `csl-orig/v02/nmmb/nmmb.txt:1073` `…, apPala-puM,abAla-puM,…` and `:286` `<eid>68<syns> vinetf-puM,…`. ` vinetf` duplicates the clean 12-dict row `vinetf:AP,AP90,BEN,CAE,LRV,MW,MW72,SHS,STC,VCP,WIL,YAT` (hwnorm1-gen line 384780); ` apPala` has no clean twin (NMMB-only key). CORRECTIONS-gen has 0 leading-space rows.
 - Verdict: known-bad formatting, faithful to source; upstream fix = whitespace strip in the NMMB build (`sanhw1.py` reading layer would also do); annotate; no edit here.
 
@@ -100,9 +102,9 @@ Mission named 8 verdict units. Evidence layers: hwnorm1-gen line numbers (this r
 
 | # | Row/class | Count | Verdict | Fix owed |
 |---|---|---|---|---|
-| V1 | FRI-only garbage (incl. `Aptor..`, `cOs.`) | 928 FRI-only (~738 garbage-shaped) | known-bad | upstream FRI hw2 build |
+| V1 | FRI-only garbage (incl. `Aptor..`, `cOs.`) | 928 FRI-only (~738 garbage-shaped) | known-bad, source-carried | upstream FRI `<k1>`/`<k2>` digitization / hw2 build |
 | V2 | `???:IEG` | 1 | known-bad placeholder | upstream IEG build |
-| V3 | `IV:FRI` | 1 | known-bad (V1) | upstream FRI hw2 build |
+| V3 | `IV:FRI` | 1 | known-bad (V1, source-carried) | upstream FRI digitization |
 | V4 | `durb˚:BEN` | 1 | source-convention, non-SLP1 | H9338/H9339 lane |
 | V5 | `rASi_udaya:ABCH` | 1 | source-verbatim, non-SLP1 | H9338/H9339 lane |
 | V6 | `savitf_pAripArSvaka:ABCH` | 1 | source-verbatim, non-SLP1 | H9338/H9339 lane |
@@ -118,8 +120,18 @@ Mission named 8 verdict units. Evidence layers: hwnorm1-gen line numbers (this r
 
 ## 6. Residuals (routed to GTD, dated 24-12-2026)
 
-1. **@DO** — file upstream issue on `sanskrit-lexicon/FRI` (or the Cologne correction queue): FRI hw2-build garbage keys (~738 rows incl. `Aptor..`, `cOs.`, `IV`, `???`, `SEla,SElI`) citing this note as evidence.
+1. **@DO** — file upstream issue on `sanskrit-lexicon/FRI` (or the Cologne correction queue): FRI `<k1>`/`<k2>` digitization garbage (~738 rows incl. `Aptor..` fri.txt:5443, `cOs.` :28936, `IV` :39235, `SEla,SElI`) citing this note as evidence.
 2. **@DO** — file upstream issue for NMMB leading-space keys (` apPala`, ` vinetf`) — one-line strip in the nmmb build.
+
+## 7. Cross-family verification record (added 24-12-2026)
+
+Independent cross-family verification (deepseek/deepseek-flash, PAID5 run 3, own fetches over raw.githubusercontent primaries, zero executor artifacts imported) **confirmed the core census exactly** — 470,843 / 431,510 / Δ39,333; 40,229 vs 896 keys; FRI greps 928 / 7,775 / 0; underscore=2, ring=1, leading-space=2; every cited source line — and returned **verdict FAIL with three defects in this note's first edition**, all corrected in the follow-up PR:
+
+- (a) V1 wrongly reported `Aptor..`/`cOs.`/`IV` absent from upstream `fri.txt` (checked against a stale local clone; upstream carries them as `<k1>`/`<k2>` at lines 5443/28936/39235 — only `???` is source-absent);
+- (b) §2b said "tail 14 more dicts" — actual 16 (27 codes);
+- (c) §2a omitted 8 codes / 17 attributions (table sum 42,018 vs exact 42,035).
+
+Verifier artifact: `VERIFY_deepseek_run3_24-12-2026.json` (referenced from the H9340 close record).
 
 ---
 _By GLM (`glm-5.3-flash`) on the OxAlpha lane, 24-12-2026. Numbers regenerate from the one-liners in §2; re-verify against the live snapshots before quoting further._
