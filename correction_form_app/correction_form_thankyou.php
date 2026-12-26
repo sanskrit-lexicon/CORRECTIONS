@@ -22,7 +22,7 @@
 <!--
  <a class="ss-bottom-link" onclick = "window.close();">Thank you</a>
 -->
- <a  href="http://www.sanskrit-lexicon.uni-koeln.de">
+ <a href="https://www.sanskrit-lexicon.uni-koeln.de" rel="noopener noreferrer">
   <img id="unilogo" src="/images/cologne_univ_seal.gif"
            alt="University of Cologne" width="60" height="60" />
  </a>

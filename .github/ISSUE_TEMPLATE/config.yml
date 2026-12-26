@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Submit a new Sanskrit dictionary correction (csl-corrections)
+    url: https://github.com/sanskrit-lexicon/csl-corrections/issues/new/choose
+    about: CORRECTIONS holds the 2014-2019 archive. Active correction intake and monthly batches live in sanskrit-lexicon/csl-corrections.
+  - name: Report a headword normalization issue (hwnorm1)
+    url: https://github.com/sanskrit-lexicon/hwnorm1/issues
+    about: Production headword lists live in sanskrit-lexicon/hwnorm1, not the 2019 snapshot here.

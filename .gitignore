@@ -1,12 +1,14 @@
-# Emacs backup
+# Emacs backups and autosaves
 *~
-# Emacs . #history.txt#  - NOte this does NOT work
 *[#]*[#]
 *[#]*
-#cfr.tsv
-pw_dhaval\abbrvoutput\*.txt
-E:\C_drive\xampp\htdocs\CORRECTIONS\ngram\allngramtxt.txt
-# 20170714 - ejf.. Don't track 'temp' files
-temp*
-__pycache__
 
+# Generated / temporary artifacts
+pw_dhaval/abbrvoutput/*.txt
+ngram/allngramtxt.txt
+temp*
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
