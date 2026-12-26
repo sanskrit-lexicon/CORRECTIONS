@@ -94,6 +94,21 @@ def check_defusedxml_in_english_error(errors):
         errors.append("english_error/find_english_errors.py: must use defusedxml.ElementTree")
 
 
+def check_no_stdlib_xml_in_transcoders(errors):
+    for p in sorted(ROOT.rglob("transcoder.py")):
+        text = p.read_text(encoding="utf-8")
+        if "xml.etree.ElementTree" in text:
+            errors.append(f"{p.relative_to(ROOT)}: must not import xml.etree.ElementTree")
+
+
+def check_cfr_tsv_no_emails(errors):
+    email_re = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
+    lines = (ROOT / "cfr.tsv").read_text(encoding="utf-8").splitlines()[1:]
+    hits = sum(1 for line in lines if len(line.split("\t")) >= 8 and email_re.search(line.split("\t")[7]))
+    if hits:
+        errors.append(f"cfr.tsv: found {hits} unredacted email(s) in column 8")
+
+
 def check_known_dicts_covers_folders(errors):
     sys.path.insert(0, str(ROOT))
     import cfr_adj  # noqa: PLC0415
@@ -116,6 +131,8 @@ def main():
     check_https_daily_scripts(errors)
     check_no_pickle_in_english(errors)
     check_defusedxml_in_english_error(errors)
+    check_no_stdlib_xml_in_transcoders(errors)
+    check_cfr_tsv_no_emails(errors)
     check_known_dicts_covers_folders(errors)
     if errors:
         for err in errors:

@@ -7,6 +7,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- `scripts/transcoder.py`: single canonical Python 3 + `defusedxml` transcoder module (consolidating 14 legacy copies).
+- `scripts/fetch_assets.py`: on-demand downloader + SHA-256 verifier for large assets hosted in GitHub Release `archive-assets-v0.2.0`.
+- `tests/test_wave3.py`: unit tests covering canonical `transcoder.py`, legacy shims, `fetch_assets.py`, and external-asset skip/`--strict` modes in `verify_assets.py`.
+
+### Changed
+- **PII redaction in HEAD (`@DECIDE-1`):** redacted 581 email addresses in `cfr.tsv` column 8 using `scripts/redact_cfr_pii.py` (`redacted-<sha256-8>`, 0 `EMAIL_RE` remaining), rebuilt `cfr.zip` from redacted `cfr.tsv` (0 `EMAIL_RE`), and redacted 1 status-line email in `correctionform.txt`. (Git history was not rewritten.)
+- **Large-asset migration (`@DECIDE-3`):** uploaded all 12 tracked assets >= 5 MB (~221 MB total) to GitHub Release `archive-assets-v0.2.0`, recorded exact URLs and SHA-256 checksums in `docs/LARGE_ASSETS_MANIFEST_2026-12-26.json`, removed them from git HEAD, and added them to `.gitignore`.
+- **Transcoder consolidation (`@DECIDE-5`):** replaced all 14 duplicated `transcoder.py` copies with thin shims forwarding to `scripts/transcoder.py` (`defusedxml.ElementTree`), eliminating the final 14 Semgrep `use-defused-xml` alerts (20 -> 0).
+- Closed 5 verified-fixed open issues with `csl-orig` evidence comments: `#5`, `#22`, `#353`, `#355`, `#356`.
+
 ## [0.2.0] - 2026-12-26
 
 ### Added
