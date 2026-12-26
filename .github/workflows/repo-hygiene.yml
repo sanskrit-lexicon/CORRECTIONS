@@ -21,8 +21,8 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Install requests for daily uploader tests
-        run: python -m pip install --quiet requests
+      - name: Install Python test dependencies
+        run: python -m pip install --quiet requests defusedxml
 
       - name: Run repository hygiene checks
         run: python scripts/check_repo_hygiene.py
