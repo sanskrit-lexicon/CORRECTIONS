@@ -21,7 +21,7 @@ EMAIL_RE = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
 
 def redact_email_token(email):
     digest = hashlib.sha256(email.strip().lower().encode("utf-8")).hexdigest()[:8]
-    return f"redacted-{digest}@redacted.invalid"
+    return f"redacted-{digest}"
 
 
 def redact_col8(value):

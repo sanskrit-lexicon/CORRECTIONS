@@ -73,11 +73,11 @@ July 18, 2019 Corrections of c-cedilla to Ś/ś in STC.
 
 Tracked transparently in [docs/ROADMAP_2027_2031.md](docs/ROADMAP_2027_2031.md):
 
-- **PII in archive:** 582 rows in `cfr.tsv` contain `@` in column 8 (historical email addresses). Dry-run redaction helper: [scripts/redact_cfr_pii.py](scripts/redact_cfr_pii.py); executing redaction requires explicit maintainer sign-off (`@DECIDE-1`).
-- **Python 2 debt:** 57 of 101 `.py` files (primarily under `dictionaries/*/issue-*`, `dhaval/`, `afem/`, `abnormending/`, `ngram/`) still use Python 2 syntax (`cfr_adj.py`, `daily/*.py`, `english/abnormEnglish.py`, and `english_error/find_english_errors.py` are Python 3).
-- **Semgrep baseline:** Wave 2 clears `dynamic-urllib-use-detected` (3, via `requests.get`), `avoid-pickle` (2, via `en_trigrams.json`), and 1 `use-defused-xml` (`find_english_errors.py`). The remaining **14** alerts are all `use-defused-xml` in duplicated legacy `transcoder.py` copies (`@DECIDE-5`).
-- **Repo footprint:** 12 tracked assets >= 5 MB totaling 221.14 MB ([LARGE_ASSETS_MANIFEST_2026-12-26.json](docs/LARGE_ASSETS_MANIFEST_2026-12-26.json); verified by `scripts/verify_assets.py`).
-- **Mixed script licenses:** the repository is licensed CC-BY-SA-4.0, while 14 vendored `transcoder.py` copies carry legacy GPL / CC-BY-NC-SA-3.0 headers.
+- **PII in HEAD:** Redacted in Wave 3 (`cfr.tsv`: 581 email replacements via [scripts/redact_cfr_pii.py](scripts/redact_cfr_pii.py), 0 `EMAIL_RE` remaining; `cfr.zip` rebuilt from redacted `cfr.tsv`; 1 status-line email redacted in `correctionform.txt`). Earlier commits in git history are unchanged unless rewritten.
+- **Python 2 debt:** Remaining legacy Python 2 scripts live under `dictionaries/*/issue-*`, `dhaval/`, `afem/`, `abnormending/`, and `ngram/` (`cfr_adj.py`, `daily/*.py`, `english/abnormEnglish.py`, `english_error/find_english_errors.py`, and canonical `scripts/transcoder.py` are Python 3).
+- **Semgrep baseline:** Wave 1–3 cleared **all 20 alerts** (3 `dynamic-urllib-use-detected`, 2 `avoid-pickle`, 15 `use-defused-xml` including 14 duplicated `transcoder.py` copies consolidated into `scripts/transcoder.py`).
+- **Large assets:** All 12 assets >= 5 MB (~221 MB total) are hosted in GitHub Release **[`archive-assets-v0.2.0`](https://github.com/sanskrit-lexicon/CORRECTIONS/releases/tag/archive-assets-v0.2.0)** and indexed with SHA-256 checksums in [LARGE_ASSETS_MANIFEST_2026-12-26.json](docs/LARGE_ASSETS_MANIFEST_2026-12-26.json). Restore locally with `python3 scripts/fetch_assets.py`.
+- **Mixed script licenses:** the repository is licensed CC-BY-SA-4.0, while canonical `scripts/transcoder.py` retains its original GPL / CC-BY-NC-SA-3.0 notice.
 
 ## Data format
 

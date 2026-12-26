@@ -29,7 +29,8 @@ class TestWave2(unittest.TestCase):
         self.assertEqual(count, 1)
         self.assertNotIn("alice@example.org", new_val)
         self.assertTrue(new_val.endswith(": Corrected 09/11/2017"))
-        self.assertIn("@redacted.invalid", new_val)
+        self.assertIn("redacted-", new_val)
+        self.assertNotIn("@", new_val)
 
     def test_redact_col8_handles_pending_and_no_email(self):
         new_val, count = redact_pii_call("bob")
@@ -81,12 +82,12 @@ class TestWave2(unittest.TestCase):
                 ),
                 encoding="utf-8",
             )
-            errs, count = verify_assets.verify_manifest(manifest, root=root)
+            errs, verified, skipped = verify_assets.verify_manifest(manifest, root=root)
             self.assertEqual(errs, [])
-            self.assertEqual(count, 1)
+            self.assertEqual((verified, skipped), (1, 0))
 
             asset.write_bytes(b"tampered!!!")
-            errs2, _ = verify_assets.verify_manifest(manifest, root=root)
+            errs2, _, _ = verify_assets.verify_manifest(manifest, root=root)
             self.assertEqual(len(errs2), 1)
             self.assertIn("SHA256 MISMATCH", errs2[0])
 

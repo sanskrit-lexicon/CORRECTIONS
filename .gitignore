@@ -5,8 +5,22 @@
 
 # Generated / temporary artifacts
 pw_dhaval/abbrvoutput/*.txt
-ngram/allngramtxt.txt
 temp*
+
+# Large archived assets moved to GitHub Release archive-assets-v0.2.0
+# Fetch with: python3 scripts/fetch_assets.py
+ngram/allngramtxt.txt
+SanDicDB.zip
+dict-de_de-1901_oldspell_2014-02-21/thes_de_DE_v2/th_de_DE_v2.dat
+spreadsheets/PWG-abbreviations-RegEx-full-tags.xlsx
+sanhw2/sanhw2.txt
+PWG-2075-fehlerhaft.xml
+Broken link report 2020.htm
+english_error/sanskrit_dict.txt
+sanhw1/sanhw1.txt
+spreadsheets/PWG-abbreviations-RegEx.xlsx
+nochange/testedfiles/AllvsMW.html
+correctionform.txt
 
 # Python cache
 __pycache__/
