@@ -1,119 +1,98 @@
-""" python upload_github_issue1.py  ejf 21 April 2025
-    Adapted from app/correction_response/upload_github_issue.py 
-     Dr. Dhaval Patel
-     19 October 2019
+"""python3 upload_github_issue1.py <cfr_YYYYMMDD.txt>  (ejf 21 April 2025)
+Adapted from app/correction_response/upload_github_issue.py (Dr. Dhaval Patel, 2019).
+
+Dec 26, 2026: Switch from deprecated Basic Auth to Bearer token header,
+require CLI filename argument instead of hardcoded date, add HTTP timeout.
 """
-from __future__ import print_function
-import re
-import sys
 import os
-import codecs
+import sys
+
 import requests
-import json
+
+API_ISSUES_URL = "https://api.github.com/repos/sanskrit-lexicon/csl-orig/issues"
+HTTP_TIMEOUT_SECONDS = 30
+
 
 def read_lines(filein):
- with codecs.open(filein,encoding='utf-8',mode='r') as f:
-  lines = [x.rstrip('\r\n') for x in f]
- print(len(lines),"read from",filein)
- return lines
+    with open(filein, encoding="utf-8", mode="r") as f:
+        lines = [x.rstrip("\r\n") for x in f]
+    print(len(lines), "read from", filein)
+    return lines
+
 
 def read_pending_entries(tsvfile, lastcfrline):
-    lst = int(codecs.open(lastcfrline, 'r', 'utf-8').read())
-    print('lst=',lst)
+    with open(lastcfrline, "r", encoding="utf-8") as f:
+        lst = int(f.read().strip())
+    print("lst=", lst)
     counter = 0
     result = []
-    pending_lines = [] # the lines and counter values corresponding to result
-    #f = codecs.open(tsvfile, 'r', 'utf-8',errors="ignore")
-    #f = codecs.open(tsvfile, 'r', 'utf-8')
-    f = open(tsvfile, mode='r', encoding='utf-8')
-    try:      
-     for iline,line in enumerate(f):
-        #print('iline=',iline)
-        entry = line.rstrip().split('\t')
-        if counter < lst:
-            pass
-        elif not ':' in entry[-1]:
-            #print('case : not in entry[-1]',len(entry))
-            print(entry[0])
-            date = entry[0]
-            dictionary = entry[1].lower()
-            lnum = entry[2].lstrip().rstrip()
-            headword = entry[3]
-            old = entry[4]
-            new = entry[5]
-            comment = entry[6]
-            #print('comment=',comment)
-            bodytxt = 'date:\t' + date + '\n' + 'dict:\t' + dictionary + '\n' + 'Lnum:\t'+ lnum + '\n' + 'hw:\t'+ headword + '\n' + 'old:\t' + old + '\n' + 'new:\t' + new + '\n' + 'comm:\t' + comment
-            title=dictionary + ':' + lnum
-            #print('bodytxt computed')
-            #result.append({'body': bodytxt,'title':title})
-            result.append({'body': bodytxt,'title':title,'date':date})
-            #print('result computed')
-            pending_line = (counter,line)
-            #print('pendline_line computed')
-            pending_lines.append(pending_line)
-            #print(pending_line) # dbg
-        else:
-         print('counter=',counter)
-        counter += 1
-    except Exception as e:
-     print('read_pending_entries error: iline=',iline)
-     print("exception=",e)
-     print('error at entry date=',date)
-     print('len(entry) = ',len(entry))
-     #print('line=',line)
-     #print('entry=',entry)
-     exit(1)
-        
-    #print('ending counter=',counter)
-    #codecs.open(lastcfrline, 'w', 'utf-8').write(str(counter))  #Do this in create_issue
-    return pending_lines,result
+    pending_lines = []
+    with open(tsvfile, mode="r", encoding="utf-8") as f:
+        for iline, line in enumerate(f):
+            entry = line.rstrip("\r\n").split("\t")
+            if len(entry) < 8:
+                raise ValueError(f"Line {iline + 1} has {len(entry)} fields (expected 8)")
+            if counter < lst:
+                pass
+            elif ":" not in entry[-1]:
+                date = entry[0]
+                dictionary = entry[1].lower()
+                lnum = entry[2].strip()
+                headword = entry[3]
+                old = entry[4]
+                new = entry[5]
+                comment = entry[6]
+                bodytxt = (
+                    f"date:\t{date}\n"
+                    f"dict:\t{dictionary}\n"
+                    f"Lnum:\t{lnum}\n"
+                    f"hw:\t{headword}\n"
+                    f"old:\t{old}\n"
+                    f"new:\t{new}\n"
+                    f"comm:\t{comment}"
+                )
+                title = f"{dictionary}:{lnum}"
+                result.append({"body": bodytxt, "title": title, "date": date})
+                pending_lines.append((counter, line))
+            counter += 1
+    return pending_lines, result
 
-
-def prev_create_issue(entry):
-    username = os.environ['GITHUB_USER']
-    #password = os.environ['GITHUB_PASSWORD']
-    token = os.environ['GITHUB_ACCESS_TOKEN']
-    #print(username,password)
-    #print('entry=',entry)
-    s = requests.Session()
-    #s.auth = (username, password)
-    s.auth = (username, token)
-    r = s.post('https://api.github.com/repos/sanskrit-lexicon/csl-orig/issues', json.dumps(entry))
-    #print('status code returns:',r.status_code)
-    #if r.status_code == requests.codes.created:
-    #    print(r.text)
-    return r.status_code
 
 def create_issue(entry):
-    username = os.environ['GITHUB_USER']
-    token = os.environ['GITHUB_ACCESS_TOKEN']
-    s = requests.Session()
-    s.auth = (username, token)
-    urlbase = 'https://api.github.com/repos/sanskrit-lexicon/csl-orig'
-    #urlbase = 'https://api.github.com/repos/funderburkjim/testing'
-
-    url = '%s/issues' % urlbase
-    r = s.post(url, json.dumps(entry))
-    print('status code = ',r.status_code)
-    if r.status_code == requests.codes.created:
-        print('uploaded issue %s to \n%s' %(entry['title'],url))
+    token = os.environ.get("GITHUB_ACCESS_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    if not token:
+        raise RuntimeError("Set GITHUB_ACCESS_TOKEN (or GITHUB_TOKEN) before uploading issues.")
+    headers = {
+        "Authorization": f"Bearer {token}",
+        "Accept": "application/vnd.github+json",
+    }
+    response = requests.post(
+        API_ISSUES_URL,
+        headers=headers,
+        json=entry,
+        timeout=HTTP_TIMEOUT_SECONDS,
+    )
+    print("status code =", response.status_code)
+    if response.status_code == requests.codes.created:
+        print(f"uploaded issue {entry['title']} to {API_ISSUES_URL}")
     else:
-        print('problem uploading issue %s to \n%s' %(entry['title'],url))
-    return r.status_code
+        print(
+            f"problem uploading issue {entry['title']} to {API_ISSUES_URL}",
+            file=sys.stderr,
+        )
+    return response.status_code
+
 
 def upload_cfr(filein):
-    with codecs.open(filein,encoding='utf-8',mode='r') as f:
+    with open(filein, encoding="utf-8", mode="r") as f:
         bodytxt = f.read()
-    result = []
-    title = filein
-    bodytxt1 = "```\n%s\n```" % bodytxt
-    entry = {'body': bodytxt1, 'title':title}
-    create_issue(entry)
-    
+    entry = {"body": f"```\n{bodytxt}\n```", "title": os.path.basename(filein)}
+    return create_issue(entry)
+
+
 if __name__ == "__main__":
-    filein = 'cfr_20250419.txt'
-    upload_cfr(filein)
-    
- 
- 
+    if len(sys.argv) != 2:
+        print("Usage: python3 upload_github_issue1.py <cfr_YYYYMMDD.txt>", file=sys.stderr)
+        sys.exit(2)
+    status = upload_cfr(sys.argv[1])
+    sys.exit(0 if status == requests.codes.created else 1)

@@ -65,8 +65,8 @@ in a day or two.
 <h1 class="ss-form-title" dir="ltr">Sanskrit-Lexicon Correction Form </h1>
 <h3>For typographical errors</h3>
 <div class="ss-form-desc ss-no-ignore-whitespace"> 
-<a href="http://www.sanskrit-lexicon.uni-koeln.de/doc/corrections/help.html"
- target="CorrectionHelp">Instructions</a>. (Also help via tooltips).
+ <a href="https://www.sanskrit-lexicon.uni-koeln.de/doc/corrections/help.html"
+ target="CorrectionHelp" rel="noopener noreferrer">Instructions</a>. (Also help via tooltips).
 </div>
 
 <hr class="ss-email-break" style="display:none;">
@@ -94,7 +94,7 @@ onsubmit="submitted=true;">
    Leave 'name' field unchanged from the one originally used by Google
 */
  //$val = "<input type=\"text\" name=\"entry.1072768805\" value=\"$dict\" class=\"ss-q-short\" id=\"entry_1072768805\" dir=\"auto\" aria-label=\"Which Dictionary?  \" aria-required=\"true\" required=\"\" style=\"width:80px;position:relative;left:50px;\"  ></input>";
- $val = "<input type=\"text\" name=\"entry_dict\" value=\"" . htmlspecialchars($dict, ENT_QUOTES) . "\" class=\"ss-q-short\" id=\"entry_dict\" dir=\"auto\" aria-label=\"Which Dictionary?  \" aria-required=\"true\" required=\"\" style=\"width:80px;position:relative;left:50px;\"  ></input>";
+ $val = "<input type=\"text\" name=\"entry_dict\" value=\"" . htmlspecialchars($dict, ENT_QUOTES, 'UTF-8') . "\" class=\"ss-q-short\" id=\"entry_dict\" dir=\"auto\" aria-label=\"Which Dictionary?  \" aria-required=\"true\" required=\"\" style=\"width:80px;position:relative;left:50px;\"></input>";
  echo $val;
 ?>
 <div class="error-message"></div>
@@ -112,16 +112,8 @@ onsubmit="submitted=true;">
   <div class="ss-q-help ss-secondary-text" dir="ltr" style="display:none;">This is number appears on the display as L=1234.</div>
  </label>
 &nbsp;&nbsp;
-<input type="text" name="entry_L" 
- value="
-<?php
- if ($dict == 'APES'){
-  echo "0(NA)";
- }else {
-  echo "";
- }
-?>
- " 
+<input type="text" name="entry_L"
+ value="<?php echo ($dict === 'APES') ? '0(NA)' : ''; ?>"
  class="ss-q-short" id="entry_L" dir="auto" aria-label="Which L code?  " aria-required="true" required="" title="" style="width:80px;position:relative;left:70px;">
 <div class="error-message"></div>
 <div class="required-message" style="display:none;">This is a required question</div>
@@ -180,8 +172,8 @@ onsubmit="submitted=true;">
 <div dir="ltr" class="ss-item  ss-paragraph-text"><div class="ss-form-entry"><label aria-hidden="true" class="ss-q-item-label" for="entry_email"><div class="ss-q-title" title="Your Email Address or Name; Optional"
 >Your Name or e-mail ID?
 </div>
-<div class="ss-q-help ss-secondary-text" dir="ltr" style="display:none;">Optional, if you with to be notified when the correction is made</div></label>
-<textarea name="entry_email" rows="1" cols="40" class="ss-q-long" id="entry_email" dir="auto" aria-label="Your Email Address Optional, if you with to be notified when the correction is made "></textarea>
+<div class="ss-q-help ss-secondary-text" dir="ltr" style="display:none;">Optional, if you wish to be notified when the correction is made</div></label>
+<textarea name="entry_email" rows="1" cols="40" class="ss-q-long" id="entry_email" dir="auto" aria-label="Your Email Address Optional, if you wish to be notified when the correction is made "></textarea>
 <div class="error-message"></div>
 <div class="required-message" style="display:none;">This is a required question</div>
 
@@ -199,9 +191,6 @@ onsubmit="submitted=true;">
 
 <div id="docs-aria-speakable" class="docs-a11y-ariascreenreader-speakable docs-offscreen" aria-live="assertive" role="region" aria-atomic></div></div>
 
-<script type='text/javascript' src='/static/forms/client/js/2161195797-formviewer_prd.js'></script>
-<script type="text/javascript">H5F.setup(document.getElementById('ss-form'));_initFormViewer(
-          "[100,\x22#ccc\x22,[]\n]\n");
-      </script></div>
+</div>
 </body>
 </html>
