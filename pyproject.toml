@@ -1,0 +1,32 @@
+[project]
+name = "cdsl-corrections-archive"
+version = "0.2.0"
+description = "CDSL 2014-2019 historical corrections archive, verification utilities, and anomaly-detection reference"
+readme = "README.md"
+license = { text = "CC-BY-SA-4.0" }
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+english-error = [
+    "defusedxml>=0.7.1",
+    "pyenchant>=3.2",
+    "indic-transliteration>=2.3",
+]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+include = [
+    "cfr_adj.py",
+    "daily/*.py",
+    "english/abnormEnglish.py",
+    "english_error/find_english_errors.py",
+    "scripts/*.py",
+    "tests/*.py",
+]
+
+[tool.ruff.lint]
+select = ["E9", "F63", "F7", "F8"]

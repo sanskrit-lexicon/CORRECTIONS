@@ -15,13 +15,20 @@ REQUIRED_FILES = [
     "SECURITY.md",
     "DATA_DICTIONARY.md",
     "CITATION.cff",
+    "pyproject.toml",
     "docs/ROADMAP_2027_2031.md",
     "docs/ISSUE_TRIAGE_AUDIT_2026-12-26.md",
+    "docs/CASE_24441_AND_BUG_ISSUES_VERIFY_2026-12-26.md",
+    "docs/BENCHMARK_SCHEMA_V0.md",
+    "docs/LARGE_ASSETS_MANIFEST_2026-12-26.json",
+    "english/en_trigrams.json",
 ]
 
 MAINTAINED_PY_GLOBS = [
     "cfr_adj.py",
     "daily/*.py",
+    "english/abnormEnglish.py",
+    "english_error/find_english_errors.py",
     "scripts/*.py",
     "tests/*.py",
 ]
@@ -69,8 +76,22 @@ def check_https_daily_scripts(errors):
         text = (ROOT / rel).read_text(encoding="utf-8")
         if "http://" in text:
             errors.append(f"{rel}: contains plain http:// URL")
-        if "https://www.sanskrit-lexicon.uni-koeln.de" not in text and "ALLOWED_HOST" not in text:
+        if "urllib.request.urlopen" in text:
+            errors.append(f"{rel}: uses urllib.request.urlopen instead of requests.get")
+        if "ALLOWED_HOST" not in text:
             errors.append(f"{rel}: missing HTTPS host allow-list")
+
+
+def check_no_pickle_in_english(errors):
+    text = (ROOT / "english" / "abnormEnglish.py").read_text(encoding="utf-8")
+    if "import pickle" in text or "pickle.load" in text:
+        errors.append("english/abnormEnglish.py: still uses pickle")
+
+
+def check_defusedxml_in_english_error(errors):
+    text = (ROOT / "english_error" / "find_english_errors.py").read_text(encoding="utf-8")
+    if "xml.etree.ElementTree" in text or "defusedxml.ElementTree" not in text:
+        errors.append("english_error/find_english_errors.py: must use defusedxml.ElementTree")
 
 
 def check_known_dicts_covers_folders(errors):
@@ -93,6 +114,8 @@ def main():
     check_maintained_python_compiles(errors)
     check_gitignore_portable(errors)
     check_https_daily_scripts(errors)
+    check_no_pickle_in_english(errors)
+    check_defusedxml_in_english_error(errors)
     check_known_dicts_covers_folders(errors)
     if errors:
         for err in errors:

@@ -4,16 +4,17 @@
 Author - drdhaval2785@gmail.com
 Date - 01 January 2021
 
-Usage - python3 find_english_errors.py
+Usage - python3 find_english_errors.py [--cologne-dir PATH] [--output-dir PATH]
 
 Prerequisites -
-1. Cologne dictionaries are installed in local installation at /var/www/html/cologne e.g. /var/www/html/cologne/mw
-2. CORRECTIONS repository is placed at /var/www/html/cologne/CORRECTIONS.
+1. Cologne dictionaries are installed in a local directory (default: /var/www/html/cologne).
+2. Python packages: defusedxml, pyenchant, indic_transliteration.
 """
+import argparse
 import re
 import os
 import codecs
-import xml.etree.ElementTree as ET
+import defusedxml.ElementTree as ET
 import enchant
 from indic_transliteration import sanscript
 
@@ -273,18 +274,26 @@ def prepare_sanskrit_dict(fileins, fileout):
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Find potential errors in English dictionary descriptions.")
+    parser.add_argument(
+        "--cologne-dir",
+        default="/var/www/html/cologne",
+        help="Path to local Cologne dictionary installation.",
+    )
+    parser.add_argument(
+        "--output-dir",
+        default="output",
+        help="Directory for generated <dict>_error.txt logs.",
+    )
+    args = parser.parse_args()
+    os.makedirs(args.output_dir, exist_ok=True)
     # Prepare a dictionary with en_UK from pyenchant
     # and sanskrit_dict.txt (which houses headwords in SLP1 and itrans)
     base_dict = enchant.DictWithPWL('en_UK', 'sanskrit_dict.txt')
     # For each dictionary,
     for code in dictsWithEnglish:
-        # find out  xxx.xml
-        xmlfile = os.path.join('/var/www/html/cologne', code, 'pywork', code + '.xml')
-        # Create a file to store the output.
-        logfile = os.path.join('output', code + '_error.txt')
-        # Find out tags to exclude for that dictionary.
+        xmlfile = os.path.join(args.cologne_dir, code, 'pywork', code + '.xml')
+        logfile = os.path.join(args.output_dir, code + '_error.txt')
         tagsToExclude = sanskritTags[code]
-        # Find out identifier from which content starts 'body' tag of xml.
         identifier = startIdentifier[code]
-        # Find abnormal english words from xmlfile and store in logfile
         result = find_abnormal_english_words(xmlfile, logfile)

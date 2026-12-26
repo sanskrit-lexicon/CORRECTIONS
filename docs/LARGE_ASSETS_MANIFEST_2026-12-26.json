@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "generated_on": "2026-12-26",
+  "threshold_bytes": 5242880,
+  "source_commit": "c3ddd9d",
+  "total_assets": 12,
+  "total_bytes": 231886590,
+  "total_mb": 221.14,
+  "assets": [
+    {
+      "path": "ngram/allngramtxt.txt",
+      "size_bytes": 75611411,
+      "size_mb": 72.11,
+      "sha256": "536018bbb69bed5329931d35de8c349361db2699123e3b8c4507dc246f7f524c"
+    },
+    {
+      "path": "SanDicDB.zip",
+      "size_bytes": 39796446,
+      "size_mb": 37.95,
+      "sha256": "b7855842ec4a3b07a7179228d66fd2d9e9d6e75b8c61bb0b34616efbf623f92d"
+    },
+    {
+      "path": "dict-de_de-1901_oldspell_2014-02-21/thes_de_DE_v2/th_de_DE_v2.dat",
+      "size_bytes": 19278404,
+      "size_mb": 18.39,
+      "sha256": "19f6e45f62d572fc38cd12faf6684d28d8bead56e9abc37337696911c3a1a5ff"
+    },
+    {
+      "path": "spreadsheets/PWG-abbreviations-RegEx-full-tags.xlsx",
+      "size_bytes": 19196840,
+      "size_mb": 18.31,
+      "sha256": "8b5669d2292de5916210effbc10c1c28186db7ba51fdf90c355f26e1e74d16f4"
+    },
+    {
+      "path": "sanhw2/sanhw2.txt",
+      "size_bytes": 16279217,
+      "size_mb": 15.53,
+      "sha256": "10809a2a8736927e9d4b5708a9911576acdb13e10f9ff5799f2789b99269c832"
+    },
+    {
+      "path": "PWG-2075-fehlerhaft.xml",
+      "size_bytes": 11981932,
+      "size_mb": 11.43,
+      "sha256": "f5ab1c576660135d2ef12241b96fe875bda9a9628016ea1746eaaa721eb95c82"
+    },
+    {
+      "path": "Broken link report 2020.htm",
+      "size_bytes": 10661471,
+      "size_mb": 10.17,
+      "sha256": "b770f9951a237dbd7b517844eb6ade7276e86bfe17a2e71b41f4d5e742f96127"
+    },
+    {
+      "path": "english_error/sanskrit_dict.txt",
+      "size_bytes": 10064595,
+      "size_mb": 9.6,
+      "sha256": "4718c62d200ce7cfe15fd3bc8bd886845be40d568db8d4c5f4bb6f8abc1b04ee"
+    },
+    {
+      "path": "sanhw1/sanhw1.txt",
+      "size_bytes": 9299918,
+      "size_mb": 8.87,
+      "sha256": "4013211c350b7cb15d172045793d66a59dd738792fa36d61fd5784c02164292e"
+    },
+    {
+      "path": "spreadsheets/PWG-abbreviations-RegEx.xlsx",
+      "size_bytes": 8291450,
+      "size_mb": 7.91,
+      "sha256": "3e00718bcd4ca73a15157012b84706264ddcadcc052247f0c1ab074ca221eadc"
+    },
+    {
+      "path": "nochange/testedfiles/AllvsMW.html",
+      "size_bytes": 5780383,
+      "size_mb": 5.51,
+      "sha256": "b48f0ef184f7d01dc9859f9f17e21c0bb1c47caed2f781c0719db1649c664eba"
+    },
+    {
+      "path": "correctionform.txt",
+      "size_bytes": 5644523,
+      "size_mb": 5.38,
+      "sha256": "19f29aedca99120ed1992cd8543645e2dbc04c29099a5772b0e342d97ef2be4e"
+    }
+  ]
+}
