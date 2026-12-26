@@ -3,9 +3,9 @@
 # NOTE: Active correction intake lives in https://github.com/sanskrit-lexicon/csl-corrections
 from datetime import datetime
 import sys
-import urllib.error
 import urllib.parse
-import urllib.request
+
+import requests
 
 import cfr_adj1
 
@@ -70,6 +70,13 @@ def partition(lines):
     return good, bad
 
 
+def fetch_cfr_lines(url):
+    response = requests.get(url, timeout=HTTP_TIMEOUT_SECONDS)
+    response.raise_for_status()
+    response.encoding = "utf-8"
+    return [line.rstrip("\r\n") for line in response.text.splitlines()]
+
+
 def main(argv):
     if len(argv) != 2:
         print("Usage: python3 download_only_cfr_ymd.py <YYYYMMDD>", file=sys.stderr)
@@ -87,13 +94,9 @@ def main(argv):
     url = build_cfr_url(ymd)
     print(f"Downloading {urlfile}")
 
-    lines = []
     try:
-        req = urllib.request.Request(url, method="GET")
-        with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT_SECONDS) as response:
-            for raw in response:
-                lines.append(raw.decode("utf-8").rstrip("\r\n"))
-    except (urllib.error.URLError, OSError, UnicodeDecodeError) as exc:
+        lines = fetch_cfr_lines(url)
+    except (requests.RequestException, UnicodeDecodeError) as exc:
         print(f"Error downloading {url}: {exc}", file=sys.stderr)
         return 1
 

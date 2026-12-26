@@ -16,7 +16,9 @@ Guidance for AI agents and contributors working in `sanskrit-lexicon/CORRECTIONS
 Maintained Python 3 files:
 - `cfr_adj.py` (uses `KNOWN_DICTS`, stdlib only)
 - `daily/*.py` (`dailydown.py`, `download_cfr_ymd.py`, `download_only_cfr_ymd.py`, `cfr_adj1.py`, `upload_github_issue1.py`)
-- `scripts/*.py` (`changelog_duplicate_bullets.py`, `changelog_released_headings.py`, `check_repo_hygiene.py`)
+- `english/abnormEnglish.py` (uses `english/en_trigrams.json`, stdlib only)
+- `english_error/find_english_errors.py` (uses `defusedxml`, CLI `--cologne-dir` / `--output-dir`)
+- `scripts/*.py` (`changelog_duplicate_bullets.py`, `changelog_released_headings.py`, `check_repo_hygiene.py`, `redact_cfr_pii.py`, `verify_assets.py`)
 - `tests/*.py`
 
 Run before opening a PR:

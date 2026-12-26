@@ -20,6 +20,9 @@ Today this repo serves two clear purposes:
 |---|---|---|
 | [docs/ROADMAP_2027_2031.md](docs/ROADMAP_2027_2031.md) | 5-year strategic roadmap (2027–2031), KPIs, risks, and maintainer decision forks | Active |
 | [docs/ISSUE_TRIAGE_AUDIT_2026-12-26.md](docs/ISSUE_TRIAGE_AUDIT_2026-12-26.md) | Audit and disposition buckets for all 83 open issues | Active |
+| [docs/CASE_24441_AND_BUG_ISSUES_VERIFY_2026-12-26.md](docs/CASE_24441_AND_BUG_ISSUES_VERIFY_2026-12-26.md) | Live `csl-orig` verification of Case 24441 and 8 open issues | Active |
+| [docs/BENCHMARK_SCHEMA_V0.md](docs/BENCHMARK_SCHEMA_V0.md) | Draft harmonized benchmark schema (Year 3) | Active |
+| [docs/LARGE_ASSETS_MANIFEST_2026-12-26.json](docs/LARGE_ASSETS_MANIFEST_2026-12-26.json) | SHA-256 manifest for 12 tracked assets >= 5 MB (`scripts/verify_assets.py`) | Active |
 | [dictionaries/](dictionaries/) | 35 per-dictionary folders (`ACC`–`YAT`, incl. `PGN`) with `<DICT>_correctionform.txt` logs and issue-prep scripts | Historical (2014–2019) |
 | [cfr.tsv](cfr.tsv) / [cfr.zip](cfr.zip) / [correctionform.txt](correctionform.txt) | 24,441 correction-form records (`3/18/2014`–`07/21/2019`, 1 pending) | Historical snapshot |
 | [cfr_adj.py](cfr_adj.py) | Converts `cfr.tsv` into `correctionform.txt` and per-dict logs (Python 3) | Maintained |
@@ -70,10 +73,10 @@ July 18, 2019 Corrections of c-cedilla to Ś/ś in STC.
 
 Tracked transparently in [docs/ROADMAP_2027_2031.md](docs/ROADMAP_2027_2031.md):
 
-- **PII in archive:** 582 rows in `cfr.tsv` contain `@` in column 8 (historical email addresses). Redaction / history-rewrite requires explicit maintainer sign-off.
-- **Python 2 debt:** 58 of 95 `.py` files (primarily under `dictionaries/*/issue-*`, `dhaval/`, `afem/`, `abnormending/`, `ngram/`) still use Python 2 syntax (`cfr_adj.py` and `daily/*.py` are Python 3).
-- **Semgrep baseline:** 20 open code-scanning alerts as of 26-12-2026 (15 `use-defused-xml` — 14 in duplicated `transcoder.py` copies plus `english_error/find_english_errors.py`, 2 `avoid-pickle` in `english/abnormEnglish.py`, and 3 `dynamic-urllib-use-detected` in `daily/` addressed in the Dec 2026 hardening pass).
-- **Repo footprint:** ~185 MB on GitHub (`ngram/allngramtxt.txt` 72.1 MB, `SanDicDB.zip` 38.0 MB, `spreadsheets/` 27.6 MB, `dict-de_de-1901_oldspell_2014-02-21/` 24.3 MB).
+- **PII in archive:** 582 rows in `cfr.tsv` contain `@` in column 8 (historical email addresses). Dry-run redaction helper: [scripts/redact_cfr_pii.py](scripts/redact_cfr_pii.py); executing redaction requires explicit maintainer sign-off (`@DECIDE-1`).
+- **Python 2 debt:** 57 of 101 `.py` files (primarily under `dictionaries/*/issue-*`, `dhaval/`, `afem/`, `abnormending/`, `ngram/`) still use Python 2 syntax (`cfr_adj.py`, `daily/*.py`, `english/abnormEnglish.py`, and `english_error/find_english_errors.py` are Python 3).
+- **Semgrep baseline:** Wave 2 clears `dynamic-urllib-use-detected` (3, via `requests.get`), `avoid-pickle` (2, via `en_trigrams.json`), and 1 `use-defused-xml` (`find_english_errors.py`). The remaining **14** alerts are all `use-defused-xml` in duplicated legacy `transcoder.py` copies (`@DECIDE-5`).
+- **Repo footprint:** 12 tracked assets >= 5 MB totaling 221.14 MB ([LARGE_ASSETS_MANIFEST_2026-12-26.json](docs/LARGE_ASSETS_MANIFEST_2026-12-26.json); verified by `scripts/verify_assets.py`).
 - **Mixed script licenses:** the repository is licensed CC-BY-SA-4.0, while 14 vendored `transcoder.py` copies carry legacy GPL / CC-BY-NC-SA-3.0 headers.
 
 ## Data format

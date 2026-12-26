@@ -1,79 +1,69 @@
 # -*- coding: utf-8 -*-
-"""
-Author:
-	Dr. Dhaval Patel, 15 November 2017
-Author:
-	Dr. Dhaval Patel, 06 October 2016
-Expected output:
-	To find out abnormal headwords from dictionaries having English headwords like AE.
-Input:
-	../../Cologne_localcopy/ae/orig/ae.txt
-Output:
-	output/ae_abnorm.txt
+"""Find abnormal English headwords using a JSON trigram reference set.
+
+Original author: Dr. Dhaval Patel (2016-10-06, 2017-11-15).
+Dec 26, 2026: Ported to Python 3 and replaced pickle deserialization with JSON
+(en_trigrams.json) to eliminate CWE-502 / Semgrep avoid-pickle findings.
+
 Usage:
-	python abnormEnglish.py dictname
-	e.g.
-	python abnormEnglish.py AE
+    python3 abnormEnglish.py <dictname>
 """
+import json
+from pathlib import Path
+import sys
 
-import sys, re
-import codecs
-import enchant
-from ngram import NGram
-import nltk.corpus
-import pickle
+HERE = Path(__file__).resolve().parent
+TRIGRAM_JSON = HERE / "en_trigrams.json"
 
-def reHeadword(dictname):
-	if dictname == 'ae':
-		return '^<P>{@([A-Za-z]+)[,.]@}'
-	
-if __name__=="__main__":
-	dictname = sys.argv[1]
-	dictname = dictname.lower()
-	"""
-	print "Step 1. Store the words not found in pyenchant as dictname_abnorm.txt"
-	fin = codecs.open('../../Cologne_localcopy/'+dictname+'/orig/'+dictname+'.txt','r','utf-8')
-	reH = reHeadword(dictname)
-	eng_dict = enchant.Dict('en_GB')
-	fout = codecs.open(dictname+'_abnorm.txt','w','utf-8')
-	for line in fin:
-		matc = re.search(reH,line)
-		if matc:
-			headword = matc.group(1)
-			if not eng_dict.check(headword):
-				print headword
-				fout.write(headword+'\n')
-	fin.close()
-	fout.close()
-	"""
-	
-	# Generate trigrams from NLTK and ngram modules and store in pickle file for future use
-	# If you want to regenerate, please change generateNgram to True
-	generateNgram = False
-	if generateNgram:
-		entrigram = open('en_trigrams.pickle','w')
-		en_word_list = nltk.corpus.abc.words()
-		n = NGram()
-		ngset = set()
-		counter = 0
-		for word in en_word_list:
-			counter += 1
-			word = word.lower()
-			ngset = ngset.union(set(n._split(word)))
-			if counter % 10000 == 0:
-				print counter
-				print len(ngset)
-		pickle.dump(ngset,entrigram)
 
-	print "Step 2. Store the words not found in pyenchant as dictname_abnorm.txt"
-	fin2 = codecs.open(dictname+'_abnorm.txt','r','utf-8')
-	entrigram = open('en_trigrams.pickle')
-	ngset = pickle.load(entrigram)
-	print len(ngset)
-	for line in fin2:
-		line = line.lower()
-		line = line.rstrip()
-		trig = set(NGram()._split(line))
-		dif = trig.difference(ngset)
-		if dif:
-			print line, dif
+def re_headword(dictname):
+    if dictname == "ae":
+        return r"^<P>{@([A-Za-z]+)[,.]@}"
+    return None
+
+
+def char_trigrams(word):
+    """Return unpadded 3-gram set matching en_trigrams.json (from NGram()._split)."""
+    lowered = word.lower()
+    if len(lowered) < 3:
+        return set()
+    return {lowered[i : i + 3] for i in range(len(lowered) - 2)}
+
+
+def load_trigrams(path=TRIGRAM_JSON):
+    with open(path, "r", encoding="utf-8") as f:
+        return set(json.load(f))
+
+
+def find_outliers(words, known_trigrams):
+    outliers = []
+    for raw in words:
+        word = raw.strip().lower()
+        if not word:
+            continue
+        diff = char_trigrams(word) - known_trigrams
+        if diff:
+            outliers.append((word, sorted(diff)))
+    return outliers
+
+
+def main(argv):
+    if len(argv) != 2:
+        print("Usage: python3 abnormEnglish.py <dictname>", file=sys.stderr)
+        return 2
+    dictname = argv[1].lower()
+    abnorm_path = HERE / f"{dictname}_abnorm.txt"
+    if not abnorm_path.is_file():
+        print(f"Missing input file: {abnorm_path}", file=sys.stderr)
+        return 1
+    known_trigrams = load_trigrams()
+    print(len(known_trigrams))
+    with open(abnorm_path, "r", encoding="utf-8") as f:
+        words = f.readlines()
+    for word, diff in find_outliers(words, known_trigrams):
+        print(word, set(diff))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))
