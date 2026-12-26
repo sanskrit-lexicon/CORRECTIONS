@@ -1,6 +1,6 @@
 # TRIAGE — sanhw1 corpus-generation reconciliation + corrupted-row verdicts
 
-_Dated: 24-12-2026 · Handoff: H9340 (OxAlpha lane, executor GLM `glm-5.3-flash`) · Scope: this note only; no data rows edited; no hwnorm1 index regeneration._
+_Dated: 24-12-2026 · Corrected: 26-12-2026 (v3, V1 shape census — see §8) · Handoff: H9340 (OxAlpha lane, executor GLM `glm-5.3-flash`) · Scope: this note only; no data rows edited; no hwnorm1 index regeneration._
 
 _Exec claim: `refs/heads/claims/H9340.20261224T0413Z`. Mission: [Uprava/handoffs/H9340](https://github.com/gasyoun/Uprava/blob/main/handoffs/H9340-OxAlpha_CORRECTIONS_sanhw1-corpus-reconciliation_23.12.26.md)._
 
@@ -59,7 +59,7 @@ Reading: these are **2019-era spellings since renamed/deleted upstream** — sam
 
 1. **It is the production base.** The hwnorm1 pipeline reads exactly this file: `python3 sanhw1.py sanhw1.txt` → `python3 hwnorm1c.py sanhw1.txt hwnorm1c.txt` (hwnorm1 `sanhw1/readme.txt`), feeding `hwnorm1c.sqlite` → `csl-apidev/simple-search`.
 2. **It is current; CORRECTIONS-gen is a 7.5-year-old frozen snapshot** (last data commit 09-07-2019). Switching production to CORRECTIONS-gen would silently drop ~39.3k lines of current csl-orig headword supply, including the whole LRV/ABCH/ACPH/ACSJ/FRI/NMMB dictionary supply.
-3. **Every corpus-level defect found in hwnorm1-gen is enumerated in §4** (8 verdicts; all small: 928 FRI-only rows of which ~738 are garbage-shaped, 1 placeholder, 1 roman numeral, 1 ring-above key, 2 underscore keys, 1 dual-comma key, 2 whitespace rows) and none of them requires a generation switch — they are triaged in place and owed to upstream source/build fixes.
+3. **Every corpus-level defect found in hwnorm1-gen is enumerated in §4** (8 verdicts; all small: 928 FRI-only rows of which 4 carry non-SLP1 `<k1>` keys — the remaining 924 are valid-SLP1 headwords — 1 placeholder, 1 roman numeral, 1 ring-above key, 2 underscore keys, 1 dual-comma key, 2 whitespace rows) and none of them requires a generation switch — they are triaged in place and owed to upstream source/build fixes.
 
 CORRECTIONS-gen keeps its role as the 2019 historical snapshot (its 896-only keys document the pre-2019 spelling surface); it should not be fed to hwnorm1c production.
 
@@ -69,10 +69,10 @@ Mission named 8 verdict units. Evidence layers: hwnorm1-gen line numbers (this r
 
 ### V1 — FRI corpus class (FRI-only garbage): **KNOWN-BAD — annotate; upstream fix owed**
 - FRI = **Friš, Олдржих — Sanskrit Reader / Sanskrtská čítanka (Москва: АБВ, 2015, T. 2)**, digitized Feb-2025 (hwnorm1 `sanhw1.py`: `dictyear["FRI"]="2025"`; repo `sanskrit-lexicon/FRI`).
-- Census: **7,775** rows attribute FRI; **928** are FRI-only keys (`grep -c ':FRI$'`). Shape census of the 928: 629 carry uppercase letters (Russian/Czech OCR mis-maps — `atiBrama`, `aDIte`, `aDomastaka`, `atisOhArda`…), 109 implausible-SLP1, 190 plain-plausible.
-- Named garbage keys present: `Aptor..:FRI` (line 142027), `cOs.:FRI` (line 216424, dotted), `IV:FRI` (line 149353; see V3).
+- Census: **7,775** rows attribute FRI; **928** are FRI-only keys (`grep -c ':FRI$'`). **Corrected 26-12-2026 (v3):** of the 928, **4** carry non-SLP1 characters — `Aptor..`, `cOs.`, `IV`, `SEla,SElI`; the other **924** are all-SLP1-letter strings. Uppercase is normal SLP1 (87.0% of all 470,843 corpus keys carry uppercase; 625 of the 629 uppercase-carrying FRI-only keys use only SLP1 letters and their IAST gloss lines match: `atiBrama` = atibhrama fri.txt:811, `aDIte` = adhīte :6136, `aDomastaka` = adhomastaka :1315, `atisOhArda` = atisauhārda :859) — the v2 sentence calling 629 uppercase keys OCR mis-maps and the "~738 garbage-shaped" count were wrong (see §8).
+- Named non-SLP1 keys present: `Aptor..:FRI` (line 142027), `cOs.:FRI` (line 216424, dotted), `IV:FRI` (line 149353; see V3), `SEla,SElI:FRI` (line 415083; see V7).
 - Source check: upstream `csl-orig/v02/fri/fri.txt` **carries the garbage in its key supply** — `Aptor..` at line 5443, `cOs.` at :28936, `IV` at :39235, held as `<k1>`/`<k2>` elements (0 `<key>` elements, 8,155 `<k1>`/`<k2>` pairs — per the deepseek cross-family verifier over upstream HEAD); only `???:IEG` has no upstream source line. An earlier check against a **stale local clone** of `fri.txt` wrongly reported absence — corrected here. The garbage is therefore **source-carried** in the FRI `<k1>`/`<k2>` digitization and passes through the hw2 build into the corpus.
-- Verdict: known-bad **at the source layer** (FRI `<k1>`/`<k2>` digitization garbage; ~738 garbage-shaped FRI-only corpus rows + V3/V7). **Fix owed upstream** (sanskrit-lexicon/FRI digitization / its hw2 build) — out of this handoff's edit scope. CORRECTIONS-gen carries **0** FRI rows by design (its 2019 dictionary list predates FRI), so no CORRECTIONS data fix applies.
+- Verdict: **4 non-SLP1 `<k1>` keys known-bad at the source layer** (`Aptor..` fri.txt:5443, `cOs.` :28936, `IV` :39235, `SEla,SElI` :40135) + V3/V7; all other FRI-only keys are valid SLP1 headwords. **Fix owed upstream** (sanskrit-lexicon/FRI digitization / its hw2 build) — filed as [sanskrit-lexicon/FRI#29](https://github.com/sanskrit-lexicon/FRI/issues/29) 26-12-2026; out of this handoff's edit scope. CORRECTIONS-gen carries **0** FRI rows by design (its 2019 dictionary list predates FRI), so no CORRECTIONS data fix applies.
 - Mission fact drift: "FRI (1,461 rows)" **does not reproduce** — 928 FRI-only / 7,775 FRI-attributed, identical at both the 09-08-2026 (`4a80a35`) and 10-12-2026 snapshots. No natural census yields 1,461.
 
 ### V2 — `???:IEG`: **KNOWN-BAD — annotate**
@@ -102,7 +102,7 @@ Mission named 8 verdict units. Evidence layers: hwnorm1-gen line numbers (this r
 
 | # | Row/class | Count | Verdict | Fix owed |
 |---|---|---|---|---|
-| V1 | FRI-only garbage (incl. `Aptor..`, `cOs.`) | 928 FRI-only (~738 garbage-shaped) | known-bad, source-carried | upstream FRI `<k1>`/`<k2>` digitization / hw2 build |
+| V1 | FRI-only non-SLP1 `<k1>` keys (incl. `Aptor..`, `cOs.`) | 928 FRI-only; 4 non-SLP1 keys (924 valid SLP1) | 4 known-bad, source-carried | upstream FRI `<k1>`/`<k2>` digitization / hw2 build (filed: FRI#29) |
 | V2 | `???:IEG` | 1 | known-bad placeholder | upstream IEG build |
 | V3 | `IV:FRI` | 1 | known-bad (V1, source-carried) | upstream FRI digitization |
 | V4 | `durb˚:BEN` | 1 | source-convention, non-SLP1 | H9338/H9339 lane |
@@ -120,7 +120,7 @@ Mission named 8 verdict units. Evidence layers: hwnorm1-gen line numbers (this r
 
 ## 6. Residuals (routed to GTD, dated 24-12-2026)
 
-1. **@DO** — file upstream issue on `sanskrit-lexicon/FRI` (or the Cologne correction queue): FRI `<k1>`/`<k2>` digitization garbage (~738 rows incl. `Aptor..` fri.txt:5443, `cOs.` :28936, `IV` :39235, `SEla,SElI`) citing this note as evidence.
+1. **@DO — FILED 26-12-2026:** [sanskrit-lexicon/FRI#29](https://github.com/sanskrit-lexicon/FRI/issues/29) — the FRI `<k1>` non-SLP1 key class (4 keys: `Aptor..` fri.txt:5443, `cOs.` :28936, `IV` :39235, `SEla,SElI` :40135; see §4 V1 / §8).
 2. **@DO** — file upstream issue for NMMB leading-space keys (` apPala`, ` vinetf`) — one-line strip in the nmmb build.
 
 ## 7. Cross-family verification record (added 24-12-2026)
@@ -132,6 +132,20 @@ Independent cross-family verification (deepseek/deepseek-flash, PAID5 run 3, own
 - (c) §2a omitted 8 codes / 17 attributions (table sum 42,018 vs exact 42,035).
 
 Verifier artifact: `VERIFY_deepseek_run3_24-12-2026.json` (referenced from the H9340 close record).
+
+## 8. Correction record — v3, 26-12-2026 (V1 shape census)
+
+_A live re-check after filing [sanskrit-lexicon/FRI#29](https://github.com/sanskrit-lexicon/FRI/issues/29) refuted the v2 V1 shape-census characterization (uppercase = OCR mis-map) and the "~738 garbage-shaped" count; this section records the correction. §1–§3, §4 V2–V8 and §7 are unaffected._
+
+- **Recheck basis:** hwnorm1-gen `sanhw1/sanhw1.txt` @ `1a743c3` (470,843 rows) and `csl-orig/v02/fri/fri.txt` @ `6f6842f` (blob `01abad67b0cce3d6e7a22141cf3fce781b0c5262`, 47,478 lines, 8,155 `<k1>`/`<k2>` pairs, 7,775 distinct `<k1>` keys, 0 `<key>` elements).
+- **Findings:**
+  1. Of the 928 FRI-only keys, exactly **4** carry characters outside the SLP1 alphabet (`aAiIuUfFxXeEoOkKgGNcCjJYwWqQRtTdDnpPbBmyrlvSzshLMH`): `Aptor..` (fri.txt:5443), `cOs.` (:28936), `IV` (:39235), `SEla,SElI` (:40135). The same 4 are the only non-SLP1 keys among all 7,775 FRI-attributed rows; all 928 FRI-only keys exist as `<k1>` in fri.txt.
+  2. The other **924** FRI-only keys consist only of SLP1 letters. Uppercase is normal SLP1 (aspirates, retroflexes, ś, long vowels): 409,519 of 470,843 corpus keys (87.0%) carry uppercase. 625 of the 629 uppercase-carrying FRI-only keys are all-SLP1-letter strings, and the v2 examples (`atiBrama`, `aDIte`, `aDomastaka`, `atisOhArda`) are regular SLP1 headwords whose IAST lines sit directly below them in fri.txt (`atibhrama` :811, `adhīte` :6136, `adhomastaka` :1315, `atisauhārda` :859).
+  3. Therefore "629 carry uppercase letters (Russian/Czech OCR mis-maps)" and "~738 garbage-shaped" in the v2 V1 text are **retracted**; the actionable upstream defect class is the 4 non-SLP1 `<k1>` keys (V1 + V3 + V7), filed as [sanskrit-lexicon/FRI#29](https://github.com/sanskrit-lexicon/FRI/issues/29) on 26-12-2026.
+- **Unchanged:** FRI-only total 928; FRI-attributed rows 7,775; delta/census numbers in §1–§3 and §4 V2–V8; #2837 previously closed `Aptor..` as print-faithful (two dots in print), noted in FRI#29 without re-litigating.
+
+---
+_Correction v3, 26-12-2026: DeepSeek V4.1 Flash (`opencode-go/deepseek-v4.1-flash`) — V1 shape census retracted per §8; upstream issue FRI#29 filed._
 
 ---
 _By GLM (`glm-5.3-flash`) on the OxAlpha lane, 24-12-2026. Numbers regenerate from the one-liners in §2; re-verify against the live snapshots before quoting further._
