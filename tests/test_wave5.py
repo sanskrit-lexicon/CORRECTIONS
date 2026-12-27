@@ -1,5 +1,8 @@
 """Unit tests for the Wave 5 email guard."""
+import os
 from pathlib import Path
+import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -37,6 +40,26 @@ class TestWave5EmailGuard(unittest.TestCase):
     def test_accepts_redacted_token_and_skips_pycache(self):
         self.assertEqual(self._run("dictionaries/MW/a.txt", "user=redacted-0123abcd\n"), [])
         self.assertEqual(self._run("dictionaries/MW/__pycache__/a.pyc", "someone@example.org"), [])
+
+
+@unittest.skipIf(os.name == "nt", "needs a POSIX shell")
+class TestWave5DownloadRedacts(unittest.TestCase):
+    def test_download_scripts_never_write_raw_emails(self):
+        row = "\t".join(["d", "MW", "1", "hw", "old", "new", "c", "someone@example.org:Corrected"])
+        for name in ("redo_cfr.sh", "cfr_download.sh"):
+            with tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                shutil.copytree(ROOT / "scripts", root / "scripts")
+                shutil.copy(ROOT / name, root / name)
+                (root / "cfr_adj.py").write_text("", encoding="utf-8")
+                stub = root / "curl"
+                stub.write_text("#!/bin/sh\nprintf 'header\\n%s\\n' '" + row + "' > \"$3\"\n", encoding="utf-8")
+                stub.chmod(0o755)
+                env = dict(os.environ, PATH=f"{root}{os.pathsep}{os.environ['PATH']}")
+                subprocess.run(["bash", name, "--force"], cwd=root, env=env, check=True, capture_output=True)
+                out = (root / "cfr.tsv").read_text(encoding="utf-8")
+                self.assertNotIn("someone@example.org", out, name)
+                self.assertIn("redacted-", out, name)
 
 
 if __name__ == "__main__":
