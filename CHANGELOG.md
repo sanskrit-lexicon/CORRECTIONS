@@ -1,4 +1,4 @@
-_Created: 11-07-2026 · Last updated: 26-12-2026_
+_Created: 11-07-2026 · Last updated: 27-12-2026_
 
 # Changelog
 
@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- `BUGHUNT-FINDINGS-CORRECTIONS-27.12.2026.md`: nightly bug-hunt report — 1 HIGH (silent drop of lowercase dict codes from per-dict outputs, 197 records; fixed same run), 3 MEDIUM (no sorttime sort + no header skip in `daily/cfr_adj1.py`; legacy `stripold()` char-set over-strip in `nochange/`), 3 LOW (dead downloaders code, missing past-date guard, duplicate-issue rerun), with live evidence at HEAD `e858131`.
 - `scripts/transcoder.py`: single canonical Python 3 + `defusedxml` transcoder module (consolidating 14 legacy copies).
 - `scripts/fetch_assets.py`: on-demand downloader + SHA-256 verifier for large assets hosted in GitHub Release `archive-assets-v0.2.0`.
 - `tests/test_wave3.py`: unit tests covering canonical `transcoder.py`, legacy shims, `fetch_assets.py`, and external-asset skip/`--strict` modes in `verify_assets.py`.
