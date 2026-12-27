@@ -52,10 +52,7 @@ def redact_lines(lines):
     out = []
     rows_redacted = 0
     replacements = 0
-    for idx, line in enumerate(lines):
-        if idx == 0:
-            out.append(line)
-            continue
+    for line in lines:
         parts = line.split("\t")
         if len(parts) < 8:
             out.append(line)

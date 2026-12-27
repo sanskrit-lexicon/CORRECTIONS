@@ -46,14 +46,15 @@ class TestWave5EmailGuard(unittest.TestCase):
 class TestWave5DownloadRedacts(unittest.TestCase):
     def test_download_scripts_never_write_raw_emails(self):
         row = "\t".join(["d", "MW", "1", "hw", "old", "new", "c", "someone@example.org:Corrected"])
-        for name in ("redo_cfr.sh", "cfr_download.sh"):
+        cases = [(n, h) for n in ("redo_cfr.sh", "cfr_download.sh") for h in ("header\\n", "")]
+        for name, header in cases:
             with tempfile.TemporaryDirectory() as tmp:
                 root = Path(tmp)
                 shutil.copytree(ROOT / "scripts", root / "scripts")
                 shutil.copy(ROOT / name, root / name)
                 (root / "cfr_adj.py").write_text("", encoding="utf-8")
                 stub = root / "curl"
-                stub.write_text("#!/bin/sh\nprintf 'header\\n%s\\n' '" + row + "' > \"$3\"\n", encoding="utf-8")
+                stub.write_text("#!/bin/sh\nprintf '" + header + "%s\\n' '" + row + "' > \"$3\"\n", encoding="utf-8")
                 stub.chmod(0o755)
                 env = dict(os.environ, PATH=f"{root}{os.pathsep}{os.environ['PATH']}")
                 subprocess.run(["bash", name, "--force"], cwd=root, env=env, check=True, capture_output=True)

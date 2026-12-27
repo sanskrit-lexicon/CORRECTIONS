@@ -104,7 +104,7 @@ def check_no_stdlib_xml_in_transcoders(errors):
 
 def check_cfr_tsv_no_emails(errors):
     email_re = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
-    lines = (ROOT / "cfr.tsv").read_text(encoding="utf-8").splitlines()[1:]
+    lines = (ROOT / "cfr.tsv").read_text(encoding="utf-8").splitlines()
     hits = sum(1 for line in lines if len(line.split("\t")) >= 8 and email_re.search(line.split("\t")[7]))
     if hits:
         errors.append(f"cfr.tsv: found {hits} unredacted email(s) in column 8")
