@@ -109,6 +109,32 @@ def check_cfr_tsv_no_emails(errors):
         errors.append(f"cfr.tsv: found {hits} unredacted email(s) in column 8")
 
 
+def check_core_doc_links(errors):
+    link_re = re.compile(r"\]\(([^)#]+)(?:#[^)]*)?\)")
+    docs = [
+        "README.md",
+        "CLAUDE.md",
+        "CONTRIBUTING.md",
+        "DATA_DICTIONARY.md",
+        "docs/ROADMAP_2027_2031.md",
+        "docs/ISSUE_TRIAGE_AUDIT_2026-12-26.md",
+        "docs/CASE_24441_AND_BUG_ISSUES_VERIFY_2026-12-26.md",
+        "docs/BENCHMARK_SCHEMA_V0.md",
+    ]
+    for rel in docs:
+        doc_path = ROOT / rel
+        if not doc_path.is_file():
+            continue
+        text = doc_path.read_text(encoding="utf-8")
+        for m in link_re.finditer(text):
+            target = m.group(1).strip()
+            if not target or target.startswith(("http://", "https://", "mailto:")):
+                continue
+            resolved = (doc_path.parent / target.replace("%20", " ")).resolve()
+            if not resolved.exists():
+                errors.append(f"{rel}: broken relative link -> {target}")
+
+
 def check_known_dicts_covers_folders(errors):
     sys.path.insert(0, str(ROOT))
     import cfr_adj  # noqa: PLC0415
@@ -133,6 +159,7 @@ def main():
     check_defusedxml_in_english_error(errors)
     check_no_stdlib_xml_in_transcoders(errors)
     check_cfr_tsv_no_emails(errors)
+    check_core_doc_links(errors)
     check_known_dicts_covers_folders(errors)
     if errors:
         for err in errors:

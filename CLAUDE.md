@@ -1,4 +1,4 @@
-_Created: 15-05-2026 · Last updated: 26-12-2026_
+_Created: 15-05-2026 · Last updated: 27-12-2026_
 
 # CLAUDE.md
 
@@ -15,7 +15,7 @@ Guidance for AI agents and contributors working in `sanskrit-lexicon/CORRECTIONS
 
 Maintained Python 3 files:
 - `cfr_adj.py` (uses `KNOWN_DICTS`, stdlib only)
-- `daily/*.py` (`dailydown.py`, `download_cfr_ymd.py`, `download_only_cfr_ymd.py`, `cfr_adj1.py`, `upload_github_issue1.py`)
+- `daily/*.py` (`dailydown.py`, `download_cfr_ymd.py`, `download_only_cfr_ymd.py`, `cfr_adj1.py`, `upload_github_issue1.py`) — note `daily/cfr_adj1.py` handles both headered and headerless daily TSVs and sorts valid records by `sorttime`; `upload_github_issue1.py` skips duplicate issue titles by default (`--allow-duplicate` to override)
 - `english/abnormEnglish.py` (uses `english/en_trigrams.json`, stdlib only)
 - `english_error/find_english_errors.py` (uses `defusedxml`, CLI `--cologne-dir` / `--output-dir`)
 - `scripts/*.py` (`changelog_duplicate_bullets.py`, `changelog_released_headings.py`, `check_repo_hygiene.py`, `fetch_assets.py`, `redact_cfr_pii.py`, `transcoder.py`, `verify_assets.py`)
@@ -28,7 +28,7 @@ python3 scripts/check_repo_hygiene.py
 python3 scripts/changelog_duplicate_bullets.py
 ```
 
-Legacy directories (`dictionaries/*/issue-*`, `dhaval/`, `afem/`, `abnormending/`, `ngram/`, `english/`) contain 58 Python 2 scripts and 14 duplicated `transcoder.py` copies — see `docs/ROADMAP_2027_2031.md` before refactoring them.
+Legacy directories (`dictionaries/*/issue-*`, `dhaval/`, `afem/`, `abnormending/`, `ngram/`, `nochange/`, `k1k2/`, `sanhw1/`, `sanhw2/`) contain **57** Python 2 scripts (AST parse fails on Python 3). All 14 legacy `transcoder.py` files are now thin shims forwarding to canonical `scripts/transcoder.py` (`defusedxml`). See `docs/ROADMAP_2027_2031.md` before refactoring legacy directories. Note: unredacted historical emails remain in `daily/done/cfr-*.tsv` (41 files, 426 hits) and `dictionaries/` (5 files, 13 hits), plus git history.
 
 ## GitHub Issue Conventions (Actual vs Target)
 

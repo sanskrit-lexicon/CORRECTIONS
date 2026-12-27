@@ -22,13 +22,6 @@ COLOGNE_DICTS = (
 )
 
 
-def read_lines(filein):
-    with open(filein, encoding="utf-8", mode="r") as f:
-        lines = [x.rstrip("\r\n") for x in f]
-    print(len(lines), "read from", filein)
-    return lines
-
-
 def write_lines(fileout, outarr, print_flag=False):
     with open(fileout, "w", encoding="utf-8") as f:
         for out in outarr:
@@ -83,8 +76,13 @@ def main(argv):
         print("Usage: python3 dailydown.py <YYYYMMDD>", file=sys.stderr)
         return 2
     ymd = argv[1]
+    cur_ymd = datetime.now().strftime("%Y%m%d")
     if not check_ymd(ymd):
         print("Invalid date. Expect date in format yyyymmdd", file=sys.stderr)
+        return 1
+    # Allow today's file (unlike prior-day download_cfr_ymd.py), but reject future dates.
+    if ymd > cur_ymd:
+        print("Date should be <=", cur_ymd, file=sys.stderr)
         return 1
 
     urlfile = f"cfr-{ymd}.tsv"

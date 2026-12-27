@@ -10,12 +10,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- `scripts/check_repo_hygiene.py`: `check_core_doc_links()` guard detecting broken relative Markdown links across core docs (`README.md`, `CLAUDE.md`, `CONTRIBUTING.md`, `DATA_DICTIONARY.md`, `docs/*.md`).
 - `BUGHUNT-FINDINGS-CORRECTIONS-27.12.2026.md`: nightly bug-hunt report — 1 HIGH (silent drop of lowercase dict codes from per-dict outputs, 197 records; fixed same run), 3 MEDIUM (no sorttime sort + no header skip in `daily/cfr_adj1.py`; legacy `stripold()` char-set over-strip in `nochange/`), 3 LOW (dead downloaders code, missing past-date guard, duplicate-issue rerun), with live evidence at HEAD `e858131`.
 - `scripts/transcoder.py`: single canonical Python 3 + `defusedxml` transcoder module (consolidating 14 legacy copies).
 - `scripts/fetch_assets.py`: on-demand downloader + SHA-256 verifier for large assets hosted in GitHub Release `archive-assets-v0.2.0`.
 - `tests/test_wave3.py`: unit tests covering canonical `transcoder.py`, legacy shims, `fetch_assets.py`, and external-asset skip/`--strict` modes in `verify_assets.py`.
+- `tests/test_wave4.py`: unit tests covering `daily/cfr_adj1.py` sorting/header/dict-case/pending-count fixes, `daily/upload_github_issue1.py` duplicate-issue guard and header handling, `daily/dailydown.py` future-date guard, `nochange/` `stripold()` prefix stripping, and `check_core_doc_links()`.
+
+### Fixed
+- **Bughunt MEDIUM-1, MEDIUM-2, LOW-1 (`daily/cfr_adj1.py`):** sort valid records chronologically by `sorttime` (keeping any `BAD INPUT` rows at the end), detect and skip optional TSV header rows without dropping real headerless daily files (like `daily/done/cfr-20250529.tsv`), normalize dict codes to upper-case before alias mapping, and return the real `npending` count.
+- **Bughunt MEDIUM-3 (`nochange/dictdatafetcher.py`, `nochange/nochangegenerator.py`):** replace `text.lstrip("old = ")` (character-set strip) with exact prefix removal (`startswith` / slice), compatible with both Python 2 and Python 3.
+- **Bughunt LOW-1, LOW-2, LOW-3 (`daily/*.py`):** remove dead `read_lines()` from all 4 daily scripts; reject future dates in `daily/dailydown.py` while keeping today allowed; skip header rows in `daily/upload_github_issue1.py:read_pending_entries()`; add duplicate-issue check (`issue_exists()` / `--allow-duplicate`) to `daily/upload_github_issue1.py:upload_cfr()`.
+- Fixed 4 broken relative links in `README.md` (`correctionform.txt`, `SanDicDB.zip`, `PWG-2075-fehlerhaft.xml`, `Broken link report 2020.htm`) left after Wave 3 Release migration by pointing them to `archive-assets-v0.2.0` URLs.
 
 ### Changed
+- **Roadmap & docs refresh (`docs/ROADMAP_2027_2031.md`, `README.md`, `CLAUDE.md`):** updated verified baseline snapshot to 27-12-2026 (0 Semgrep alerts, 78 open issues, 57 Py2 scripts, 130.40 MB working tree, 1+14 `transcoder.py` shims), documented newly audited residual HEAD emails (`daily/done/cfr-*.tsv`: 41 files / 426 hits; `dictionaries/`: 5 files / 13 hits), and added `@DECIDE-6` (per-dict regen after HIGH-1).
 - **PII redaction in HEAD (`@DECIDE-1`):** redacted 581 email addresses in `cfr.tsv` column 8 using `scripts/redact_cfr_pii.py` (`redacted-<sha256-8>`, 0 `EMAIL_RE` remaining), rebuilt `cfr.zip` from redacted `cfr.tsv` (0 `EMAIL_RE`), and redacted 1 status-line email in `correctionform.txt`. (Git history was not rewritten.)
 - **Large-asset migration (`@DECIDE-3`):** uploaded all 12 tracked assets >= 5 MB (~221 MB total) to GitHub Release `archive-assets-v0.2.0`, recorded exact URLs and SHA-256 checksums in `docs/LARGE_ASSETS_MANIFEST_2026-12-26.json`, removed them from git HEAD, and added them to `.gitignore`.
 - **Transcoder consolidation (`@DECIDE-5`):** replaced all 14 duplicated `transcoder.py` copies with thin shims forwarding to `scripts/transcoder.py` (`defusedxml.ElementTree`), eliminating the final 14 Semgrep `use-defused-xml` alerts (20 -> 0).
