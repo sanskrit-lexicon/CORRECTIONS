@@ -19,7 +19,8 @@ Today this repo serves two clear purposes:
 | Path | Contents | Status |
 |---|---|---|
 | [docs/ROADMAP_2027_2031.md](docs/ROADMAP_2027_2031.md) | 5-year strategic roadmap (2027–2031), KPIs, risks, and maintainer decision forks | Active |
-| [docs/ISSUE_TRIAGE_AUDIT_2026-12-26.md](docs/ISSUE_TRIAGE_AUDIT_2026-12-26.md) | Audit and disposition buckets for the pre-Wave-3 83 open issues (78 open after Wave 3 closures) | Active |
+| [docs/ISSUE_TRIAGE_AUDIT_2026-12-26.md](docs/ISSUE_TRIAGE_AUDIT_2026-12-26.md) | Pre-cleanup audit of all 83 open issues (all resolved in Waves 3 & 5) | Archived |
+| [docs/BATCH_ISSUE_VERIFICATION_2026-12-27.md](docs/BATCH_ISSUE_VERIFICATION_2026-12-27.md) | Verification & closure record for all 78 Wave 5 issues (`#447` → `csl-corrections#527`, 13 → `#528`, 3 fixed, 61 archived) | Active |
 | [docs/CASE_24441_AND_BUG_ISSUES_VERIFY_2026-12-26.md](docs/CASE_24441_AND_BUG_ISSUES_VERIFY_2026-12-26.md) | Live `csl-orig` verification of Case 24441 and 8 open issues | Active |
 | [docs/BENCHMARK_SCHEMA_V0.md](docs/BENCHMARK_SCHEMA_V0.md) | Draft harmonized benchmark schema (Year 3) | Active |
 | [docs/LARGE_ASSETS_MANIFEST_2026-12-26.json](docs/LARGE_ASSETS_MANIFEST_2026-12-26.json) | SHA-256 manifest for 12 tracked assets >= 5 MB (`scripts/verify_assets.py`) | Active |
@@ -73,10 +74,12 @@ July 18, 2019 Corrections of c-cedilla to Ś/ś in STC.
 
 Tracked transparently in [docs/ROADMAP_2027_2031.md](docs/ROADMAP_2027_2031.md):
 
-- **PII in HEAD:** Redacted in `cfr.tsv` (581 email replacements via [scripts/redact_cfr_pii.py](scripts/redact_cfr_pii.py); 0 `EMAIL_RE` remaining — the sole `@` in col 8 is CDSL markup `<P>({@X),@}` on line 248), `cfr.zip` rebuilt from redacted `cfr.tsv`, and 1 status-line email redacted in `correctionform.txt`. **Residual unredacted emails remain in:** `daily/done/cfr-*.tsv` (41 files, 426 email hits) and `dictionaries/` (5 files, 13 hits), plus git history.
+- **PII in HEAD:** **0 `EMAIL_RE` matches** across `cfr.tsv` (581 redacted via [scripts/redact_cfr_pii.py](scripts/redact_cfr_pii.py); sole `@` in col 8 on line 248 is CDSL markup `<P>({@X),@}`), `cfr.zip`, `correctionform.txt`, `daily/done/` (41 files / 426 redacted in Wave 5), and `dictionaries/` (4 `*_printchange.txt` / 12 redacted + regenerated `AP90_correctionform.txt`). Enforced by `scripts/check_repo_hygiene.py`. Git history was not rewritten (`@DECIDE-1b`, Option A).
 - **Python 2 debt:** **57** legacy Python 2 scripts fail Python 3 AST parse (`dictionaries/`: 35, `dhaval/`: 8, `ngram/`: 8, `nochange/`: 2, `afem/`: 1, `k1k2/`: 1, `sanhw1/`: 1, `sanhw2/`: 1). Maintained Python 3 utilities: `cfr_adj.py`, `daily/*.py`, `english/abnormEnglish.py`, `english_error/find_english_errors.py`, and `scripts/*.py` (including canonical `scripts/transcoder.py`).
-- **Per-dict archive outputs pending regen:** Bughunt HIGH-1 (`#468`) fixed lowercase dict-code normalization in `cfr_adj.py`, recovering 197 records (`mw` × 196, `ap` × 1); committed `dictionaries/*/DICT_correctionform.txt` files still reflect the pre-fix counts (MW 1201 vs 1397, AP 494 vs 495) until maintainer authorizes `redo_cfr.sh --force`.
+- **Per-dict archive outputs:** Regenerated in Wave 5 from redacted `cfr.tsv` via `cfr_adj.py` after `#468` (**MW = 1,397**, **AP = 495**, **AP90 = 415** — all 197 previously dropped lowercase-dict records restored).
+- **Issue backlog:** **0 open issues** (83 → 0 across Waves 3 & 5; active & live items routed to [`csl-corrections#527`](https://github.com/sanskrit-lexicon/csl-corrections/issues/527) and [`csl-corrections#528`](https://github.com/sanskrit-lexicon/csl-corrections/issues/528)).
 - **Semgrep baseline:** **0 open alerts** (all 20 cleared in Waves 1–3).
+- **Repo governance:** Writable through the Year 3 benchmark (2029), then re-evaluated for read-only archive at Year 5 (`@DECIDE-2`, Option A).
 - **Large assets & working tree:** All 12 assets >= 5 MB (221.30 MB total) are hosted in GitHub Release **[`archive-assets-v0.2.0`](https://github.com/sanskrit-lexicon/CORRECTIONS/releases/tag/archive-assets-v0.2.0)** and indexed with SHA-256 checksums in [LARGE_ASSETS_MANIFEST_2026-12-26.json](docs/LARGE_ASSETS_MANIFEST_2026-12-26.json). Restore locally with `python3 scripts/fetch_assets.py`. Current HEAD working tree is **130.4 MB** (`dhaval/` 36.0 MB, `dictionaries/` 29.0 MB, `abnormending/` 26.3 MB, `ngram/` 13.4 MB).
 - **Mixed script licenses:** the repository is licensed CC-BY-SA-4.0, while canonical `scripts/transcoder.py` retains its original GPL / CC-BY-NC-SA-3.0 notice.
 

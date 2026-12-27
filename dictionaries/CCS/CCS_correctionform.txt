@@ -1,42 +1,42 @@
 Sanskrit Lexicon Correction Form History for CCS
-As of July 22, 2019
+As of December 27, 2026
 2229 correction records, with 0 PENDING
 
-Case 24439: 07/18/2019 dict=CCS, L= 4057, hw=eva, user=frank.ziesing
+Case 24439: 07/18/2019 dict=CCS, L= 4057, hw=eva, user=redacted-3edb1e57
 old = 1. eva evā Adv. son,
 new = 1. eva evā Adv. so,
 comment = Typo, wrong: "son", correct "so"
 status = Corrected 07/18/2019
 ------------------------------------------------------------------------
 
-Case 24434: 07/08/2019 dict=CCS, L=19272 , hw=medhā, user=frank.ziesing
+Case 24434: 07/08/2019 dict=CCS, L=19272 , hw=medhā, user=redacted-3edb1e57
 old = medhā f. Weinsheit, 
 new = medhā f. Weisheit, 
 comment = Typo "n" wrong
 status = Corrected 07/17/2019
 ------------------------------------------------------------------------
 
-Case 24408: 05/02/2019 dict=CCS, L= 1810, hw=artha, user=frank.ziesing
+Case 24408: 05/02/2019 dict=CCS, L= 1810, hw=artha, user=redacted-3edb1e57
 old = artha n. (m.) Streben, Arbeit, Ziel, Zweck, Grund, Sinn, Bedeutung; vorteil, Glück, Nutzen von (Instr.), Lohn, Erwerb, Reichtum, Besitz, Vermögen, geld, Dind;
 new = artha n. (m.) Streben, Arbeit, Ziel, Zweck, Grund, Sinn, Bedeutung; vorteil, Glück, Nutzen von (Instr.), Lohn, Erwerb, Reichtum, Besitz, Vermögen, Geld, Ding;
 comment = Typo, wrong: ", geld, Dind;" correct: ", Geld, Ding;"
 status = Corrected 07/17/2019
 ------------------------------------------------------------------------
 
-Case 24243: 10/23/2018 dict=CCS, L=25146, hw=zram, user=h.c.jahr
+Case 24243: 10/23/2018 dict=CCS, L=25146, hw=zram, user=redacted-6ef7eef9
 old = 1) müde b werden LB 2) sich abhmühen LB 3) kastein
 new = 1) müde werden LB 2) sich abmühen LB 3) kasteien
 status =  Corrected 11/28/2018
 ------------------------------------------------------------------------
 
-Case 24186: 05/29/2018 dict=CCS, L= ID=7870, hw=jJA, user=h.c.jahr
+Case 24186: 05/29/2018 dict=CCS, L= ID=7870, hw=jJA, user=redacted-6ef7eef9
 old = bestätgen
 new = bestätigen
 comment = Typo LB [Page140-1]
 status =  Corrected 09/13/2018
 ------------------------------------------------------------------------
 
-Case 24185: 05/29/2018 dict=CCS, L= ID=6568, hw=ghaT, user=h.c.jahr
+Case 24185: 05/29/2018 dict=CCS, L= ID=6568, hw=ghaT, user=redacted-6ef7eef9
 old = außchlagen (Buch)
 new = aufschlagen (Buch).
 comment = Typo LB Printed book page 115-1a
@@ -92,7 +92,7 @@ comment = typo
 status =  Corrected 09/12/2017
 ------------------------------------------------------------------------
 
-Case 23325: 06/08/2016 dict=CCS, L= 28624, hw=sthAna, user=jochen.kraemer
+Case 23325: 06/08/2016 dict=CCS, L= 28624, hw=sthAna, user=redacted-cdaa35bc
 old = eintretebder
 new = eintretender
 status =  Corrected 07/06/2016
@@ -12033,7 +12033,7 @@ comment = typo
 status =  Corrected 11/30/2015
 ------------------------------------------------------------------------
 
-Case 4953: 9/7/2015 dict=CCS, L= L=5403, hw=keSakeSi, user=tanuja
+Case 4953: 9/7/2015 dict=CCS, L= L=5403, hw=keSakeSi, user=redacted-d7c89b41
 old = keSakeSi
 new = keSAkeSi
 status =  Corrected 09/19/2015
@@ -14751,7 +14751,7 @@ new = akanizWa
 status =  Corrected 03/18/2015
 ------------------------------------------------------------------------
 
-Case 3584: 2/15/2015 dict=CCS, L=27523, hw=siddha, user=jochen.kraemer
+Case 3584: 2/15/2015 dict=CCS, L=27523, hw=siddha, user=redacted-cdaa35bc
 old = vollommen
 new = vollkommen
 comment = Typo, wrong page reference? 497 -> 496

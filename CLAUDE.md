@@ -28,7 +28,7 @@ python3 scripts/check_repo_hygiene.py
 python3 scripts/changelog_duplicate_bullets.py
 ```
 
-Legacy directories (`dictionaries/*/issue-*`, `dhaval/`, `afem/`, `abnormending/`, `ngram/`, `nochange/`, `k1k2/`, `sanhw1/`, `sanhw2/`) contain **57** Python 2 scripts (AST parse fails on Python 3). All 14 legacy `transcoder.py` files are now thin shims forwarding to canonical `scripts/transcoder.py` (`defusedxml`). See `docs/ROADMAP_2027_2031.md` before refactoring legacy directories. Note: unredacted historical emails remain in `daily/done/cfr-*.tsv` (41 files, 426 hits) and `dictionaries/` (5 files, 13 hits), plus git history.
+Legacy directories (`dictionaries/*/issue-*`, `dhaval/`, `afem/`, `abnormending/`, `ngram/`, `nochange/`, `k1k2/`, `sanhw1/`, `sanhw2/`) contain **57** Python 2 scripts (AST parse fails on Python 3). All 14 legacy `transcoder.py` files are now thin shims forwarding to canonical `scripts/transcoder.py` (`defusedxml`). All HEAD emails across `cfr.tsv`, `daily/done/`, and `dictionaries/` are redacted (enforced by `scripts/check_repo_hygiene.py`); git history was intentionally not rewritten (`@DECIDE-1b`, Option A). Repo remains writable through the Year 3 benchmark (`@DECIDE-2`, Option A). See `docs/ROADMAP_2027_2031.md`.
 
 ## GitHub Issue Conventions (Actual vs Target)
 

@@ -1,5 +1,5 @@
 Sanskrit Lexicon Correction Form History for BUR
-As of July 22, 2019
+As of December 27, 2026
 693 correction records, with 0 PENDING
 
 Case 24387: 03/28/2019 dict=BUR, L= 2739, hw=Iza, user=Caujolle
@@ -4776,7 +4776,7 @@ new = avabuDye
 status =  Corrected 02/06/2015
 ------------------------------------------------------------------------
 
-Case 94: 8/3/2014 dict=BUR, L= [L=7829], hw=tasmAt, user=o.caujolle
+Case 94: 8/3/2014 dict=BUR, L= [L=7829], hw=tasmAt, user=redacted-24bc57a8
 old = tal (tasmāt [L=7829] [p= 288,2]  tasmāt adv. (ab. de tal) pour cela, c'est pourquoi.)
 new = tat (tasmāt [L=7829] [p= 288,2]  tasmāt adv. (ab. de tat) pour cela, c'est pourquoi.)
 status =  Corrected 8/24/2014

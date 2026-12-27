@@ -1,40 +1,40 @@
 Sanskrit Lexicon Correction Form History for BOR
-As of July 22, 2019
+As of December 27, 2026
 7 correction records, with 0 PENDING
 
-Case 23519: 08/29/2016 dict=BOR, L= 8401, hw=fmiliar, user=bikelis
+Case 23519: 08/29/2016 dict=BOR, L= 8401, hw=fmiliar, user=redacted-13b2ea29
 old = fmiliar
 new = familiar
 comment = Typo in the original text
 status =  Corrected 09/16/2016
 ------------------------------------------------------------------------
 
-Case 23518: 08/29/2016 dict=BOR, L= 8406, hw=family, user=bikelis
+Case 23518: 08/29/2016 dict=BOR, L= 8406, hw=family, user=redacted-13b2ea29
 old = kṛlam
 new = kulam
 status =  Corrected 09/16/2016
 ------------------------------------------------------------------------
 
-Case 4933: 8/9/2015 dict=BOR, L=21530, hw=stone, user=bikelis
+Case 4933: 8/9/2015 dict=BOR, L=21530, hw=stone, user=redacted-13b2ea29
 old = aśaman, and later: aśamāpi, and also: tāmrāśaman
 new = aśman, aśmāpi, tāmrāśman
 status =  Corrected 08/29/2015
 ------------------------------------------------------------------------
 
-Case 1062: 11/23/2014 dict=BOR, L=3359, hw=CERTAINLY, user=bikelis
+Case 1062: 11/23/2014 dict=BOR, L=3359, hw=CERTAINLY, user=redacted-13b2ea29
 old = dhravaṁ jayāḥ 
 new = dhruvaṁ jayāḥ 
 comment = Typo... seems to be in the original book, not a transliteration error
 status =  Corrected 11/25/2014
 ------------------------------------------------------------------------
 
-Case 1061: 11/22/2014 dict=BOR, L=13333, hw=LEAF, user=bikelis
+Case 1061: 11/22/2014 dict=BOR, L=13333, hw=LEAF, user=redacted-13b2ea29
 old = parṇānāmapyamijñaḥ
 new = parṇānāmapyabhijñaḥ
 status =  Corrected 11/25/2014
 ------------------------------------------------------------------------
 
-Case 968: 11/22/2014 dict=BOR, L=3586, hw=CHINA, user=bikelis
+Case 968: 11/22/2014 dict=BOR, L=3586, hw=CHINA, user=redacted-13b2ea29
 old = corange
 new = c. orange
 status =  Corrected 11/25/2014

@@ -1,8 +1,8 @@
 Sanskrit Lexicon Correction Form History for SKD
-As of July 22, 2019
+As of December 27, 2026
 325 correction records, with 0 PENDING
 
-Case 24437: 07/16/2019 dict=SKD, L=20965, hw=पाचकः, user=chandrasekharanr
+Case 24437: 07/16/2019 dict=SKD, L=20965, hw=पाचकः, user=redacted-b73b9947
 old = ण्वुल्ं
 new = ण्वुल्
 status = Corrected 07/17/2019
@@ -14,20 +14,20 @@ new = शुल्लम्
 status = :Corrected 07/17/2019
 ------------------------------------------------------------------------
 
-Case 24380: 03/16/2019 dict=SKD, L= 22625, hw=प्रजा, user=chandrasekharanr
+Case 24380: 03/16/2019 dict=SKD, L= 22625, hw=प्रजा, user=redacted-b73b9947
 old = प्र जानां
 new = प्रजानां
 comment = no space between प्र and जानां
 status =  Corrected 07/05/2019
 ------------------------------------------------------------------------
 
-Case 24374: 03/08/2019 dict=SKD, L=30059, hw=लक्ष्मणः, user=chandrasekharanr
+Case 24374: 03/08/2019 dict=SKD, L=30059, hw=लक्ष्मणः, user=redacted-b73b9947
 old = त्ततुर्द्दशवर्ष
 new = चतुर्द्दशवर्ष
 status =  Corrected 07/05/2019
 ------------------------------------------------------------------------
 
-Case 24369: 02/26/2019 dict=SKD, L= 22610, hw=प्रच्छ, user=chandrasekharanr
+Case 24369: 02/26/2019 dict=SKD, L= 22610, hw=प्रच्छ, user=redacted-b73b9947
 old = तृदा
 new = तुदा
 status =  Corrected 07/05/2019
@@ -40,14 +40,14 @@ comment = typo
 status =  Corrected 09/12/2017
 ------------------------------------------------------------------------
 
-Case 23764: 07/30/2017 dict=SKD, L= 16160, hw=nairghRRiNya, user=tn1133
+Case 23764: 07/30/2017 dict=SKD, L= 16160, hw=nairghRRiNya, user=redacted-e26bd3ca
 old = n
 new = nairghRRiNya
 comment = Transliteration. 16160 is just given to reach you. This word in ITRANS is displayed as 'न्'. But MW72 shows correctly
 status =  Don't know what to correct. 01/02/2018
 ------------------------------------------------------------------------
 
-Case 23520: 08/30/2016 dict=SKD, L= 9367, hw=क्लेशा, user=radimnavyan
+Case 23520: 08/30/2016 dict=SKD, L= 9367, hw=क्लेशा, user=redacted-17aef4fc
 old = क्लेशा
 new = क्लेशः
 status =  Corrected 09/16/2016
@@ -1424,7 +1424,7 @@ comment = typo
 status =  Corrected 12/15/2015
 ------------------------------------------------------------------------
 
-Case 9044: 12/14/2015 dict=SKD, L= [L=32978], hw=vimuKaH, user=anuja
+Case 9044: 12/14/2015 dict=SKD, L= [L=32978], hw=vimuKaH, user=redacted-601cb3b7
 old = musvaM
 new = muKaM
 status =  Corrected 01/10/2016
@@ -1471,20 +1471,20 @@ new =
 status = 12/07/2015 Cannot correct. Not enough information.
 ------------------------------------------------------------------------
 
-Case 4924: 7/28/2015 dict=SKD, L=12135, hw=candraH, user=tanuja
+Case 4924: 7/28/2015 dict=SKD, L=12135, hw=candraH, user=redacted-d7c89b41
 old = candrasAH
 new = candramAH
 comment = Typo (in SLP)
 status =  Corrected 08/02/2015
 ------------------------------------------------------------------------
 
-Case 4918: 7/11/2015 dict=SKD, L=3874, hw=आशिर्व्वादः, user=radimnavyan
+Case 4918: 7/11/2015 dict=SKD, L=3874, hw=आशिर्व्वादः, user=redacted-17aef4fc
 old = वाद्रः
 new = वादः
 status =  Corrected 08/02/2015
 ------------------------------------------------------------------------
 
-Case 4916: 7/10/2015 dict=SKD, L= L=924, hw=अध्वा, user=radimnavyan
+Case 4916: 7/10/2015 dict=SKD, L= L=924, hw=अध्वा, user=redacted-17aef4fc
 old = मेदिनो
 new = मेदिनी
 status =  Corrected 08/02/2015
@@ -2090,7 +2090,7 @@ new = बहुवचनान्तयावच्छब्दार्थक�
 status =  Corrected 10/7/2014
 ------------------------------------------------------------------------
 
-Case 180: 9/23/2014 dict=SKD, L= HK, hw=tri, user=hnbhat01
+Case 180: 9/23/2014 dict=SKD, L= HK, hw=tri, user=redacted-72dbb461
 old = omission of the word. unless it is misspelt.
 new = "tridaza" त्रिदश should be added, if it is misspelt. 
 comment = missing
@@ -2140,7 +2140,7 @@ new = घटोत्कचः (visarga needs to be added in head word. But घ 
 status =  Corrected 5/8/2014
 ------------------------------------------------------------------------
 
-Case 48: 4/12/2014 dict=SKD, L= HK, hw=sarpa, user=hnbhat01
+Case 48: 4/12/2014 dict=SKD, L= HK, hw=sarpa, user=redacted-72dbb461.
 old = missing word
 new = sarpa
 comment = missing

@@ -1,139 +1,139 @@
 Sanskrit Lexicon Correction Form History for PW
-As of July 22, 2019
+As of December 27, 2026
 11776 correction records, with 0 PENDING
 
-Case 24440: 07/19/2019 dict=PW, L=122815, hw=saha , user=frank.ziesing
+Case 24440: 07/19/2019 dict=PW, L=122815, hw=saha , user=redacted-3edb1e57
 old = — a) die Erde. In Verbindung mit lokadhātu bei den Buddhisten die Menschen bewohnte Welt
 new = — a) die Erde. In Verbindung mit lokadhātu bei den Buddhisten die von Menschen bewohnte Welt
 comment = Typo: the word "von" is missing between "bei den Buddhisten die" and "Menschen bewohnte Welt"
 status =  Corrected 07/21/2019
 ------------------------------------------------------------------------
 
-Case 24433: 07/07/2019 dict=PW, L= 80202, hw=bhU, user=h.c.jahr
+Case 24433: 07/07/2019 dict=PW, L= 80202, hw=bhU, user=redacted-6ef7eef9
 old = aus (Ahl.  64,22  )
 new = aus (Abl.  64,22  )
 status = Corrected 07/17/2019
 ------------------------------------------------------------------------
 
-Case 24432: 07/07/2019 dict=PW, L= 80202, hw=bhU, user=h.c.jahr
+Case 24432: 07/07/2019 dict=PW, L= 80202, hw=bhU, user=redacted-6ef7eef9
 old = die Sachen ist ja klar
 new = die Sache ist ja klar
 status = Corrected 07/17/2019
 ------------------------------------------------------------------------
 
-Case 24429: 06/23/2019 dict=PW, L= 116967, hw=saṃsṛti, user=frank.ziesing
+Case 24429: 06/23/2019 dict=PW, L= 116967, hw=saṃsṛti, user=redacted-3edb1e57
 old = saṃsṛti f. = saṃsārra
 new = saṃsṛti f. = saṃsāra
 comment = Typo one "r" too much
 status = Corrected 07/17/2019
 ------------------------------------------------------------------------
 
-Case 24427: 06/20/2019 dict=PW, L=23118, hw=ka, user=frank.ziesing
+Case 24427: 06/20/2019 dict=PW, L=23118, hw=ka, user=redacted-3edb1e57
 old = — d) it api (noch nicht bei  MANU  )
 new = — d) mit api (noch nicht bei  MANU  )
 comment = Typo "m" missing
 status = Corrected 07/17/2019
 ------------------------------------------------------------------------
 
-Case 24426: 06/17/2019 dict=PW, L= 43318, hw=jñā, user=frank.ziesing
+Case 24426: 06/17/2019 dict=PW, L= 43318, hw=jñā, user=redacted-3edb1e57
 old = Mit einer Negation Nichts wissen von auch so v.a. keine Rücksicht nehmen auf und nicht theilhaftig werden.
 new = Mit einer Negation Nichts wissen von [/i] auch so v.a. [i] keine Rücksicht nehmen auf und nicht theilhaftig werden.
 comment = Typo: the phrase "auch so v.a." should not be in italics as it is just an explanatory addition, not a translation.
 status = Corrected 07/17/2019
 ------------------------------------------------------------------------
 
-Case 24425: 06/17/2019 dict=PW, L=63144, hw=para, user=frank.ziesing
+Case 24425: 06/17/2019 dict=PW, L=63144, hw=para, user=redacted-3edb1e57
 old = — γ) die weitere Bedeutung eines Wortes. paṇiśabdo bāhaparaḥ so v.a. das Wort Wortes. pāṇiśabdo bāhuparaḥ so v.a. das Wort Hand bezeichnet in weiterer Bedeutung den Arm.
 new = — γ) die weitere Bedeutung eines Wortes. pāṇiśabdo bāhuparaḥ so v.a. das Wort Hand bezeichnet in weiterer Bedeutung den Arm.
 comment = Typo: The phrase "paṇiśabdo bāhaparaḥ so v.a. das Wort Wortes." is a duplication. As it made no sense I checked with the scan and it isn't there. 
 status = Corrected 07/17/2019
 ------------------------------------------------------------------------
 
-Case 24424: 06/16/2019 dict=PW, L= 102686, hw=vidyādhara, user=frank.ziesing
+Case 24424: 06/16/2019 dict=PW, L= 102686, hw=vidyādhara, user=redacted-3edb1e57
 old = — a) Bez. einer Klasse von Luftgenien , die im Gefolge Śīva's erscheinen , im Himālaya ihren Sitz habend
 new = — a) Bez. einer Klasse von Luftgenien , die im Gefolge Śīva's erscheinen , im Himālaya ihren Sitz haben
 comment = Typo correct "haben" wrong "habend"
 status = Corrected 07/17/2019
 ------------------------------------------------------------------------
 
-Case 24419: 06/04/2019 dict=PW, L= 58866, hw=nirañjana, user=frank.ziesing
+Case 24419: 06/04/2019 dict=PW, L= 58866, hw=nirañjana, user=redacted-3edb1e57
 old = — a) Bein. Śvia's. 
 new = — a) Bein. Śiva's. 
 comment = Typo, wrong "Śvia", correct "Śiva"
 status = Corrected 07/17/2019
 ------------------------------------------------------------------------
 
-Case 24409: 05/03/2019 dict=PW, L= 111981, hw=śās, user=frank.ziesing
+Case 24409: 05/03/2019 dict=PW, L= 111981, hw=śās, user=redacted-3edb1e57
 old = [Page6228-3] LB gebildet , wohlgesittet ; m. ein gebildeter Mann , ein geistig un sittlich hochstehender Mann.
 new = [Page6228-3] LB gebildet , wohlgesittet ; m. ein gebildeter Mann , ein geistig und sittlich hochstehender Mann.
 comment = Typo "d" missing, wrong: "un" correct: "und"
 status = Corrected 07/17/2019
 ------------------------------------------------------------------------
 
-Case 24403: 04/28/2019 dict=PW, L= 79885, hw=bhiṣaj, user=frank.ziesing
+Case 24403: 04/28/2019 dict=PW, L= 79885, hw=bhiṣaj, user=redacted-3edb1e57
 old = 1. bhiṣaj , niṣakti heilen.
 new = 1. bhiṣaj , bhiṣakti heilen.
 comment = Typo: wrong: "n" correct: "bh"
 status = Corrected 07/17/2019
 ------------------------------------------------------------------------
 
-Case 24402: 04/26/2019 dict=PW, L= 78866, hw=bhara, user=frank.ziesing
+Case 24402: 04/26/2019 dict=PW, L= 78866, hw=bhara, user=redacted-3edb1e57
 old = — 1) Adj. am Ende eines Comp. tragen ;
 new = — 1) Adj. am Ende eines Comp. tragend ;
 comment = Typo: "d" missing
 status = Corrected 07/17/2019
 ------------------------------------------------------------------------
 
-Case 24399: 04/23/2019 dict=PW, L= 67261, hw=pī, user=frank.ziesing
+Case 24399: 04/23/2019 dict=PW, L= 67261, hw=pī, user=redacted-3edb1e57
 old = 1. pī , pīyate Trinken.
 new = 1. pī , pīyate trinken.
 comment = Typo: t should be in lower case
 status = Corrected 07/17/2019
 ------------------------------------------------------------------------
 
-Case 24395: 04/15/2019 dict=PW, L=62713 , hw=pad, user=frank.ziesing
+Case 24395: 04/15/2019 dict=PW, L=62713 , hw=pad, user=redacted-3edb1e57
 old = — 1) zu Fall kommen , abfallen , ausfallen , dahinfallen , umkommen. pann ausgefallen.
 new = — 1) zu Fall kommen , abfallen , ausfallen , dahinfallen , umkommen. panna ausgefallen.
 comment = Typo final "a" missing in panna
 status = Corrected 07/17/2019
 ------------------------------------------------------------------------
 
-Case 24394: 04/15/2019 dict=PW, L=86572 , hw=mālin, user=frank.ziesing
+Case 24394: 04/15/2019 dict=PW, L=86572 , hw=mālin, user=redacted-3edb1e57
 old = — f) ein siebenjähriges Mädchen , welches bei der Feier der Durgā diess Göttin darstellt.
 new = — f) ein siebenjähriges Mädchen , welches bei der Feier der Durgā diese Göttin darstellt.
 comment = Typo, wrong: "diess", correct: "diese"
 status = Corrected 07/17/2019
 ------------------------------------------------------------------------
 
-Case 24393: 04/15/2019 dict=PW, L=80950, hw=bhairava, user=frank.ziesing
+Case 24393: 04/15/2019 dict=PW, L=80950, hw=bhairava, user=redacted-3edb1e57
 old = — b) ein zwölfjähriges Mädchen , welches bei der Durgā-Feier dieses Göttin vertritt.
 new = — b) ein zwölfjähriges Mädchen , welches bei der Durgā-Feier diese Göttin vertritt.
 comment = Typo: there should be no "s" at the end of "diese"
 status = Corrected 07/17/2019
 ------------------------------------------------------------------------
 
-Case 24388: 03/30/2019 dict=PW, L= , hw=-, user=frank.ziesing
+Case 24388: 03/30/2019 dict=PW, L= , hw=-, user=redacted-3edb1e57
 old = 
 new = 
 comment = Sorry, not a typographical error, -- however a little problem searching words containing ñ. LB If you set the input or the list display to standard romanization, a click on any entry containing the letter ñ will result in the error message "not found". This does not occur when input or list are set to devanagari display. I guess there may be a bug in the java script for the treatment of ñ.
 status =  Corrected 07/20/2019
 ------------------------------------------------------------------------
 
-Case 24285: 12/02/2018 dict=PW, L= 79236, hw=bhA, user=h.c.jahr
+Case 24285: 12/02/2018 dict=PW, L= 79236, hw=bhA, user=redacted-6ef7eef9
 old = bhati
 new = bhAti
 comment = wrong vocal, long A instead of short a
 status =  Corrected 01/15/2019
 ------------------------------------------------------------------------
 
-Case 24271: 11/20/2018 dict=PW, L= 119776, hw=sama, user=frank.ziesing
+Case 24271: 11/20/2018 dict=PW, L= 119776, hw=sama, user=redacted-3edb1e57
 old = — g) neutral , nicht Freund und nicht Feind. LB — h) harmlos , gut , ehrlich zu Werke gehend. 
 new = — g) [i]neutral , nicht Freund und nicht Feind.[/i] LB — h) [i]harmlos , gut , ehrlich zu Werke gehend.[/]
 comment = Typo: typeface should be italic 
 status =  Corrected 11/27/2018
 ------------------------------------------------------------------------
 
-Case 24246: 10/26/2018 dict=PW, L= 105632, hw=visarga, user=frank.ziesing
+Case 24246: 10/26/2018 dict=PW, L= 105632, hw=visarga, user=redacted-3edb1e57
 old = — 11) das Schöpfen , Erzeugen.  LB — 12) secundäre Schöpfung , die Schöpfung im Einzelnen durch Pruṣa.
 new = — 11) [i] das Schöpfen , Erzeugen. [/i]  LB — 12) secundäre Schöpfung , die Schöpfung im Einzelnen durch  [/i] Puruṣa.
 comment = Typo entry 11 should be in italics, In entry 12 the last word should be Puruṣa and not in italics
@@ -146,35 +146,35 @@ new = die Bewohner des Westens
 status =  Corrected 05/21/2018
 ------------------------------------------------------------------------
 
-Case 24029: 12/09/2017 dict=PW, L= 52045, hw=dṛś, user=frank.ziesing
+Case 24029: 12/09/2017 dict=PW, L= 52045, hw=dṛś, user=redacted-3edb1e57
 old = dṛś (Nom. dak , *ved. dṛṅ) 
 new = dṛś (Nom. dṛk , *ved. dṛṅ) 
 comment = Typo wrong: "a" correct: "ṛ"
 status = Corrected 12/20/2017
 ------------------------------------------------------------------------
 
-Case 23972: 10/17/2017 dict=PW, L= 81503, hw=maNgala, user=frank.ziesing
+Case 23972: 10/17/2017 dict=PW, L= 81503, hw=maNgala, user=redacted-105d11bb
 old = — b) Alles was zum Glück , zu einem glücklich Ausgang einer Sache verhilft , ein gutes Omen für das Gelingen einer Sache verhilft , ein gutes Omen für das Gelingen einer Sachen ist Glückwunsch ,
 new = — b) Alles was zum Glück , zu einem glücklich Ausgang einer Sache verhilft , ein gutes Omen für das Gelingen einer Sache ist : Glückwunsch ,
 comment = Typo: somehow a part of the phrase has been doubled in the scanning process. Just delete:  LB " verhilft , ein gutes Omen für das Gelingen einer Sachen" and add  ":" before "Glückwunsch"
 status =  Corrected 11/10/2017
 ------------------------------------------------------------------------
 
-Case 23965: 10/14/2017 dict=PW, L= 14596, hw=ādhyāpaka, user=frank.ziesing
+Case 23965: 10/14/2017 dict=PW, L= 14596, hw=ādhyāpaka, user=redacted-3edb1e57
 old = *ādhyāpaka m. = ādhyāpaka Lehrer.
 new = *ādhyāpaka m. = adhyāpaka Lehrer.
 comment = Typo after the "=" there should be a short a
 status =  Corrected 11/10/2017
 ------------------------------------------------------------------------
 
-Case 23964: 10/14/2017 dict=PW, L=83667, hw=marḍ, user=frank.ziesing
+Case 23964: 10/14/2017 dict=PW, L=83667, hw=marḍ, user=redacted-3edb1e57
 old = marḍ , mṛdati
 new = marḍ , mṛḍati
 comment = Typo "ḍ" of mṛḍati should be reflexive
 status =  Corrected 11/10/2017
 ------------------------------------------------------------------------
 
-Case 23953: 10/02/2017 dict=PW, L= 77011, hw=bindu, user=frank.ziesing
+Case 23953: 10/02/2017 dict=PW, L= 77011, hw=bindu, user=redacted-3edb1e57
 old = (durch do Biss eines Verliebten).
 new = (durch den Biss eines Verliebten).
 comment = Typo "den" instead of "do"
@@ -279,84 +279,84 @@ comment = typo
 status =  Corrected 09/12/2017
 ------------------------------------------------------------------------
 
-Case 23795: 09/04/2017 dict=PW, L= 123281, hw=sahita, user=frank.ziesing
+Case 23795: 09/04/2017 dict=PW, L= 123281, hw=sahita, user=redacted-3edb1e57
 old =  — d) in der Anstr. in Conjunction stehend mit
 new =  — d) in der Astr. in Conjunction stehend mit
 comment = Typo: "n" in Anstr. should be deleted, as "Astr"ology is meant
 status =  Corrected 11/10/2017
 ------------------------------------------------------------------------
 
-Case 23793: 09/02/2017 dict=PW, L= 44264, hw=tathā, user=frank.ziesing
+Case 23793: 09/02/2017 dict=PW, L= 44264, hw=tathā, user=redacted-3edb1e57
 old = — 10) tataiva eben so ,
 new = — 10) tathaiva eben so ,
 comment = Typo: "h" missing
 status =  Corrected 11/10/2017
 ------------------------------------------------------------------------
 
-Case 23788: 08/29/2017 dict=PW, L=43620, hw=jrambh, user=frank.ziesing
+Case 23788: 08/29/2017 dict=PW, L=43620, hw=jrambh, user=redacted-3edb1e57
 old = — Mit pra zu gähnen anfangen. Mit vi
 new = — Mit pra zu gähnen anfangen.  LB — Mit vi
 comment = Typo "Mit vi" should start a new line
 status =  Corrected 11/09/2017
 ------------------------------------------------------------------------
 
-Case 23771: 08/09/2017 dict=PW, L= 46265, hw=tundibha, user=frank.ziesing
+Case 23771: 08/09/2017 dict=PW, L= 46265, hw=tundibha, user=redacted-3edb1e57
 old = — 2) einen hervorstehen den Nabel habend.
 new = — 2) einen hervorstehenden Nabel habend.
 comment = Typo: "hervorstehenden" is one word 
 status =  Corrected 08/19/2017
 ------------------------------------------------------------------------
 
-Case 23770: 08/09/2017 dict=PW, L= 81180, hw=bhram, user=frank.ziesing
+Case 23770: 08/09/2017 dict=PW, L= 81180, hw=bhram, user=redacted-3edb1e57
 old = — 6) bhrānt
 new = — 6) bhrānta
 comment = Typo "a" missing
 status =  Corrected 08/19/2017
 ------------------------------------------------------------------------
 
-Case 23768: 08/07/2017 dict=PW, L= 82617, hw=madhyadina, user=frank.ziesing
+Case 23768: 08/07/2017 dict=PW, L= 82617, hw=madhyadina, user=redacted-3edb1e57
 old = fehlerhaft für madhyṁdina.
 new = fehlerhaft für madhyaṁdina.
 comment = Typo: "a" missing
 status =  Corrected 08/19/2017
 ------------------------------------------------------------------------
 
-Case 23762: 07/22/2017 dict=PW, L= 49183, hw=darh, user=frank.ziesing
+Case 23762: 07/22/2017 dict=PW, L= 49183, hw=darh, user=redacted-3edb1e57
 old = — 5) daḍha , daḷha
 new = — 5) dṛḍha , daḷha
 comment = Typo: replace wrong "a" by correct "ṛ"
 status =  Corrected 08/19/2017
 ------------------------------------------------------------------------
 
-Case 23761: 07/22/2017 dict=PW, L= 49183, hw=darh, user=frank.ziesing
+Case 23761: 07/22/2017 dict=PW, L= 49183, hw=darh, user=redacted-3edb1e57
 old = — a) fest. dṛḍhataram recht , fest.
 new = — a) fest. dṛḍhataram recht fest.
 comment = Typo: there should be no comma between "recht" and "fest"
 status =  Corrected 08/19/2017
 ------------------------------------------------------------------------
 
-Case 23753: 07/02/2017 dict=PW, L= 46155, hw=tu, user=frank.ziesing
+Case 23753: 07/02/2017 dict=PW, L= 46155, hw=tu, user=redacted-3edb1e57
 old = — 6) kiṁ ru
 new = — 6) kiṁ tu
 comment = Typo "r" is wrong, should be "t"
 status =  Corrected 07/13/2017
 ------------------------------------------------------------------------
 
-Case 23745: 06/20/2017 dict=PW, L= 72618, hw=prabhāva, user=frank.ziesing
+Case 23745: 06/20/2017 dict=PW, L= 72618, hw=prabhāva, user=redacted-3edb1e57
 old = prabhāvatas lassen sich oft durch [i]mittels , in Folge von , durch Wiedergeben.[/i]
 new = prabhāvatas lassen sich oft durch [i]mittels , in Folge von , durch[/i] wiedergeben.
 comment = Typo: the word "wiedergeben" should in roman type and lower case
 status =  Corrected 07/13/2017 
 ------------------------------------------------------------------------
 
-Case 23702: 05/12/2017 dict=PW, L= 132155, hw=svap, user=frank.ziesing
+Case 23702: 05/12/2017 dict=PW, L= 132155, hw=svap, user=redacted-3edb1e57
 old = — 3) prasuptta
 new = — 3) prasupta
 comment = Typo one t too much
 status =  Corrected 07/13/2017 
 ------------------------------------------------------------------------
 
-Case 23657: 03/20/2017 dict=PW, L= 55032, hw=dhā, user=frank.ziesing
+Case 23657: 03/20/2017 dict=PW, L= 55032, hw=dhā, user=redacted-3edb1e57
 old = — 6) °yavahita
 new = — 6) vyavahita
 comment = Typo: must be "v" instead of "°", seems to be an OCR error as devanagari v looks a bit similar to °
@@ -370,76 +370,76 @@ comment = Typo: the word "und" should not be in italics, as it is not part of th
 status =  corrected 03/16/2017
 ------------------------------------------------------------------------
 
-Case 23651: 03/07/2017 dict=PW, L= 32538, hw=kṣip, user=frank.ziesing
+Case 23651: 03/07/2017 dict=PW, L= 32538, hw=kṣip, user=redacted-3edb1e57
 old = 4) an sich ziehen , ~ reissen , mit sich fortreissen , anziehen (in übertr. Bed.) , fesseln  323,15.  ekaviṣayakṣiptacitta  Adj. 
 new = 4) an sich ziehen , ~ reissen , mit sich fortreissen , anziehen (in übertr. Bed.) , fesseln  323,15.  ekaviṣayākṣiptacitta  Adj. 
 comment = Typo: there must be a long ā in "ekaviṣayākṣiptacitta", as it is under ā+√kṣip  
 status =  corrected 03/16/2017
 ------------------------------------------------------------------------
 
-Case 23638: 02/18/2017 dict=PW, L= 67608, hw=puṇya , user=frank.ziesing
+Case 23638: 02/18/2017 dict=PW, L= 67608, hw=puṇya , user=redacted-3edb1e57
 old =  — b) richtig beschaffen , schön gut , brav , bonus.
 new =  — b) richtig beschaffen , schön , gut , brav , bonus.
 comment = Typo: there should be a comma between "schön" and "gut"
 status =  Corrected 02/21/2017
 ------------------------------------------------------------------------
 
-Case 23630: 02/03/2017 dict=PW, L= 58675, hw=nibandhana, user=frank.ziesing
+Case 23630: 02/03/2017 dict=PW, L= 58675, hw=nibandhana, user=redacted-3edb1e57
 old = — 3)  f.  ī band , Fessel (auch in übertragener Bed.)
 new = — 3)  f.  ī Band , Fessel (auch in übertragener Bed.)
 comment = Typo "B" in "Band" should be capital letter
 status =  Corrected 02/21/2017
 ------------------------------------------------------------------------
 
-Case 23629: 02/03/2017 dict=PW, L= 50773, hw=duḥkha, user=frank.ziesing
+Case 23629: 02/03/2017 dict=PW, L= 50773, hw=duḥkha, user=redacted-3edb1e57
 old = — 3) duḥkham. und duḥkha° mit [/i]Mühe , [i]schwer , 
 new = — 3) duḥkham. und duḥkha° mit Mühe , schwer , 
 comment = Typo The Word "Mühe" is in roman, should be in italics
 status =  Corrected 02/21/2017
 ------------------------------------------------------------------------
 
-Case 23624: 01/25/2017 dict=PW, L= 76257, hw=bahu, user=frank.ziesing
+Case 23624: 01/25/2017 dict=PW, L= 76257, hw=bahu, user=redacted-3edb1e57
 old = yad - tadvahu so v.a. das will viel sagen , dass ;
 new = yad - tadbahu so v.a. das will viel sagen , dass ;
 comment = Typo "v" (tadvahu) wrong, "b" (tadbahu) correct 
 status =  Corrected 01/25/2017
 ------------------------------------------------------------------------
 
-Case 23609: 01/07/2017 dict=PW, L= 82097, hw=mad, user=frank.ziesing
+Case 23609: 01/07/2017 dict=PW, L= 82097, hw=mad, user=redacted-3edb1e57
 old = mādvati (intrans.) LB — Caus. mādauyati
 new = mādyati (intrans.) LB — Caus. mādayati
 comment = Typo v should be corrected to y (first line)  LB the causative has got a superfluous u 
 status =  Corrected 01/25/2017
 ------------------------------------------------------------------------
 
-Case 23602: 12/22/2016 dict=PW, L= 9475, hw=arthay, user=frank.ziesing
+Case 23602: 12/22/2016 dict=PW, L= 9475, hw=arthay, user=redacted-3edb1e57
 old = — 1) begehren , ~ verlangen nach ( Acc. ) , Jmd ( Acc. ) um Etwas ( Acc.  oder  Loc. ) angehen , sich Etwas erbitfen von ( Abl. ) , begehren zu (Inf.) , Jmd bitten zu (Inf.) , werben um (einn Mädchen)  291,14.324,17.  
 new = — 1) begehren , ~ verlangen nach ( Acc. ) , Jmd ( Acc. ) um Etwas ( Acc.  oder  Loc. ) [i]angehen , sich Etwas erbitfen von [/i]( Abl. ) , [i]begehren zu [/i](Inf.) , [i]Jmd bitten zu [/i](Inf.) , [i]werben um [/i](ein Mädchen)  291,14.324,17.  
 comment = Typo Translations in this line should be in italics, + 1 n too much in "ein Mädchen"
 status =  Corrected 01/05/2017
 ------------------------------------------------------------------------
 
-Case 23590: 12/15/2016 dict=PW, L= 2249, hw=atyanta, user=frank.ziesing
+Case 23590: 12/15/2016 dict=PW, L= 2249, hw=atyanta, user=redacted-3edb1e57
 old = — 2) atyantagn und atyanta°
 new = — 2) atyantam und atyanta°
 comment = Typo gn is wrong, correct is m
 status =  Corrected 01/05/2017
 ------------------------------------------------------------------------
 
-Case 23582: 12/10/2016 dict=PW, L= 23533, hw=kaṭhakālāpa, user=frank.ziesing
+Case 23582: 12/10/2016 dict=PW, L= 23533, hw=kaṭhakālāpa, user=redacted-3edb1e57
 old = die Schule des Kaṭha und Kalâpain.
 new = die Schule des Kaṭha und Kalâpin.
 comment = Typo: superfluous a
 status =  Corrected 01/05/2017
 ------------------------------------------------------------------------
 
-Case 23579: 12/01/2016 dict=PW, L= 110844, hw=śalabha, user=thomaskintaert
+Case 23579: 12/01/2016 dict=PW, L= 110844, hw=śalabha, user=redacted-48801ecd
 old = Insection
 new = Insecten
 status =  Corrected 12/08/2016
 ------------------------------------------------------------------------
 
-Case 23575: 11/20/2016 dict=PW, L= 13103, hw=ahata, user=thomaskintaert
+Case 23575: 11/20/2016 dict=PW, L= 13103, hw=ahata, user=redacted-48801ecd
 old = Keleid
 new = Kleid
 status =  Corrected 12/08/2016
@@ -487,13 +487,13 @@ new = ebnen .
 status =  Corrected 10/16/2016
 ------------------------------------------------------------------------
 
-Case 23427: 07/08/2016 dict=PW, L= 48426, hw=dakṣiṇa, user=thomaskintaert
+Case 23427: 07/08/2016 dict=PW, L= 48426, hw=dakṣiṇa, user=redacted-48801ecd
 old = ursprünglich eines Kuh 
 new = ursprünglich eine Kuh 
 status =  Corrected 07/28/2016
 ------------------------------------------------------------------------
 
-Case 23411: 06/24/2016 dict=PW, L= 87041, hw=miṣ, user=frank.ziesing
+Case 23411: 06/24/2016 dict=PW, L= 87041, hw=miṣ, user=redacted-3edb1e57
 old = bhiṣati 
 new = miṣati 
 comment = Typo must be "m" instead of "bh"
@@ -514,28 +514,28 @@ comment = typo  no virAma on 'c'
 status =  Corrected 06/07/2016
 ------------------------------------------------------------------------
 
-Case 22732: 06/01/2016 dict=PW, L= 6478, hw=api, user=frank.ziesing
+Case 22732: 06/01/2016 dict=PW, L= 6478, hw=api, user=redacted-3edb1e57
 old = api LB — api (oder ca) sowohl - als auch. ye'pi  [Page1.076-2]  LB — te 'pi 
 new = api - api (oder ca) sowohl - als auch. ye'pi  [Page1.076-2] - te 'pi 
 comment = Typo: don't start new paragraphs after api and ye'pi
 status =  Corrected 06/06/2016
 ------------------------------------------------------------------------
 
-Case 22731: 06/01/2016 dict=PW, L= 131015, hw=sthiti, user=frank.ziesing
+Case 22731: 06/01/2016 dict=PW, L= 131015, hw=sthiti, user=redacted-3edb1e57
 old = sections 2), 10), 11),13),14),16). 20), 21). 22) are in roman type
 new = sections 2), 10), 11),13),14),16). 20), 21). 22) should be in italics
 comment = Typo wrong typeface
 status =  Corrected 06/06/2016
 ------------------------------------------------------------------------
 
-Case 22724: 05/29/2016 dict=PW, L= 67280, hw=pīḍ, user=frank.ziesing
+Case 22724: 05/29/2016 dict=PW, L= 67280, hw=pīḍ, user=redacted-3edb1e57
 old = so v.a. Aller der Zelt überlassen.
 new = so v.a. Alles der Zeit überlassen.
 comment = 2 Typos: "Aller" should be "Alles", "Zelt" should be "Zeit" 
 status =  Corrected 06/06/2016
 ------------------------------------------------------------------------
 
-Case 22709: 05/16/2016 dict=PW, L= 42331, hw=jas, user=frank.ziesing
+Case 22709: 05/16/2016 dict=PW, L= 42331, hw=jas, user=redacted-3edb1e57
 old =    ²1) ñasate erschöpft ,
 new =    ²1) jasate erschöpft ,
 comment = Typo "ñ" wrong, "j" correct
@@ -626,27 +626,27 @@ comment = typo
 status =  Corrected 05/11/2016
 ------------------------------------------------------------------------
 
-Case 22546: 05/08/2016 dict=PW, L=35674, hw=guṇa, user=frank.ziesing
+Case 22546: 05/08/2016 dict=PW, L=35674, hw=guṇa, user=redacted-3edb1e57
 old = — 2)  f.  guṇa LB — c) N.pr. eines Fürstin. LB das Schutzsuchen bei einem Stärken.
 new = — 2)  f.  guṇā LB — c) N.pr. einer Fürstin. LB das Schutzsuchen bei einem Stärkern.
 comment = Typo 1) ā instead of a, 2) r instead of s, 3) r missing
 status =  Corrected 06/06/2016
 ------------------------------------------------------------------------
 
-Case 21925: 05/03/2016 dict=PW, L= [L=64907, hw=parvan, user=thomaskintaert
+Case 21925: 05/03/2016 dict=PW, L= [L=64907, hw=parvan, user=redacted-48801ecd
 old = 1) Knoten am Rohr oder an Pflanzen üben.
 new = 1) Knoten am Rohr oder an Pflanzen überh.
 status =  Corrected 05/04/2016
 ------------------------------------------------------------------------
 
-Case 21910: 04/27/2016 dict=PW, L= 63144, hw=para, user=frank.ziesing
+Case 21910: 04/27/2016 dict=PW, L= 63144, hw=para, user=redacted-3edb1e57
 old = — b) zeitlich. LB — a) vergangen , früher. LB — b) zeitlich LB — α) vergangen , früher.
 new = — b) zeitlich LB — α) vergangen , früher.
 comment = Typo lines b) and a) should be deleted, as they are double
 status =  Corrected 05/04/2016
 ------------------------------------------------------------------------
 
-Case 21520: 04/18/2016 dict=PW, L= 43318, hw=jñā, user=frank.ziesing
+Case 21520: 04/18/2016 dict=PW, L= 43318, hw=jñā, user=redacted-3edb1e57
 old = — a) kennen , wissen , bekannt ~ , vertraut sein , Kenntniss haben von , erkennen LB — an ( Instr.   235,19), 
 new = — a) kennen , wissen , bekannt ~ , vertraut sein , Kenntniss haben von , erkennen , ~ an ( Instr.   235,19), 
 comment = Typo "—" should be replaced by " , ~"
@@ -674,21 +674,21 @@ comment = typo SI
 status =  Corrected 04/14/2016
 ------------------------------------------------------------------------
 
-Case 18079: 04/01/2016 dict=PW, L= 2, hw=a, user=frank.ziesing
+Case 18079: 04/01/2016 dict=PW, L= 2, hw=a, user=redacted-3edb1e57
 old = abrāhmaṇa kein Brahman , anadhyāya kein Brahman , anadhyāya kein Lesen , asveda schweisslos , anaṅga körperlos , aśuci unrein , atarha unwürdig , akṛtvā nicht gethan habend , anarcitum (selten) nicht ehren , aspṛhayanti wie Rühr-Soma glänzend. ( Bhâg.p.  Çiç.15,33)  sie begehren nicht.
 new = abrāhmaṇa kein Brahman , anadhyāya kein Lesen , asveda schweisslos , anaṅga körperlos , aśuci unrein , atarha unwürdig , akṛtvā nicht gethan habend , anarcitum (selten) nicht ehren , aspṛhayanti   ( Bhâg.p.  Çiç.15,33)  sie begehren nicht.
 comment = Typo: something got mixed up in this paragraph,  LB double entry: "anadhyāya kein Brahman , " LB phrase not belonging to this paragraph:"wie Rühr-Soma glänzend. "
 status =  Corrected 04/14/2016
 ------------------------------------------------------------------------
 
-Case 18072: 03/23/2016 dict=PW, L= 44752, hw=tara, user=frank.ziesing
+Case 18072: 03/23/2016 dict=PW, L= 44752, hw=tara, user=redacted-3edb1e57
 old = 1)  Adj.  als Beiw. von Çiva etwa rettend. Am Ende eines Comp. übersetzend , hinübergelangend ; überwinden , besiegend.
 new = 1)  Adj.  als Beiw. von Çiva etwa rettend. Am Ende eines Comp. übersetzend , hinübergelangend ; überwindend , besiegend.
 comment = Typo "d" missing at the end of "überwinden"
 status =  Corrected 04/14/2016
 ------------------------------------------------------------------------
 
-Case 18063: 03/17/2016 dict=PW, L= 87575, hw=mudhā, user=frank.ziesing
+Case 18063: 03/17/2016 dict=PW, L= 87575, hw=mudhā, user=redacted-3edb1e57
 old = — 1) umsonst , vergebens , für Nichts und wieder Nichts.
 new = — 1) [italics]umsonst , vergebens , für Nichts und wieder Nichts.[/italics]
 comment = Typo some words should be in italics
@@ -702,42 +702,42 @@ comment = typo   ligatures for 'tn' and 'tr' are similar
 status =  Corrected 03/16/2016
 ------------------------------------------------------------------------
 
-Case 17897: 03/03/2016 dict=PW, L= 118198, hw=satya, user=frank.ziesing
+Case 17897: 03/03/2016 dict=PW, L= 118198, hw=satya, user=redacted-3edb1e57
 old = — c) Gelöbniss , Versprechen , Eid , Schwur. satyaṁ cikīrṣamāṇaḥ das gegebene Wort zu halten wünschend.
 new = — c) [italics]Gelöbniss , Versprechen , Eid , Schwur.[/italics] satyaṁ cikīrṣamāṇaḥ [italics]das gegebene Wort zu halten wünschend.[/italics]
 comment = Typo: a few words should be in italics
 status =  Corrected 03/18/2016
 ------------------------------------------------------------------------
 
-Case 17896: 03/01/2016 dict=PW, L= 27051, hw=kāla, user=frank.ziesing
+Case 17896: 03/01/2016 dict=PW, L= 27051, hw=kāla, user=redacted-3edb1e57
 old = — 9) Endpunct. kālaṁ gacchati LB — 12) die Alles vernichtende Zeit , der Tod. kālam ā i LB 
 new = — 9) [italics]Endpunct.[/italics] kālaṁ gacchati LB — 12) die Alles vernichtende Zeit , der Tod. kālam ā-i
 comment = Typo 9) Endpunct should be in italics LB 12) between ā and i there is a hyphen in the scan
 status =  Corrected 03/18/2016
 ------------------------------------------------------------------------
 
-Case 17895: 03/01/2016 dict=PW, L= 27050, hw=kāla, user=frank.ziesing
+Case 17895: 03/01/2016 dict=PW, L= 27050, hw=kāla, user=redacted-3edb1e57
 old = — γ) *einer Vidjâdeî.
 new = — γ) *einer Vidjâdevî.
 comment = Typo "v" missing
 status =  Corrected 03/18/2016
 ------------------------------------------------------------------------
 
-Case 17894: 02/27/2016 dict=PW, L= 23929, hw=kan, user=frank.ziesing
+Case 17894: 02/27/2016 dict=PW, L= 23929, hw=kan, user=redacted-3edb1e57
 old = , *kanati ( kātnikarman , dīptikāntigatiṣu) 
 new = , *kanati ( kāntikarman , dīptikāntigatiṣu) 
 comment = Typo n and t interchanged
 status =  Corrected 03/18/2016
 ------------------------------------------------------------------------
 
-Case 17889: 02/13/2016 dict=PW, L= 32328, hw=kṣam , user=frank.ziesing
+Case 17889: 02/13/2016 dict=PW, L= 32328, hw=kṣam , user=redacted-3edb1e57
 old = — 21) Jmd. ( Gen. ) Etwas ( Acc. ) gönnen , verstatten , dass (Potent). LB ( Bhâg.p.  
 new = — 21) Jmd. [/italics]( Gen. )[italics] Etwas ( Acc. ) [italics]gönnen , verstatten , dass [/italics] (Potent). LB ( Bhâg.p.  )
 comment = Typo: 3 words should be in italics, and "( Gen.)" should be in roman. Besides there are a few more case names in brackets (in total I see 8), which are falsely in italics. This is easy to spot. LB There is a closing bracket missing after ( Bhâg.p.   LB 
 status =  Corrected 02/18/2016
 ------------------------------------------------------------------------
 
-Case 17888: 02/13/2016 dict=PW, L= 32330, hw=kṣama, user=frank.ziesing
+Case 17888: 02/13/2016 dict=PW, L= 32330, hw=kṣama, user=redacted-3edb1e57
 old = — g) sich zu Etwas eignend , Etwas entsprechend , das geeignete Object von oder für Etwas seltend ; 
 new = — g) sich zu Etwas eignend , Etwas entsprechend , das geeignete Object von oder für Etwas seiend ; 
 comment = Typo: correct: "seiend" wrong "seltend"
@@ -10782,7 +10782,7 @@ comment = typo
 status =  Corrected 01/19/2016
 ------------------------------------------------------------------------
 
-Case 15431: 01/12/2016 dict=PW, L= 119776, hw=sama, user=frank.ziesing
+Case 15431: 01/12/2016 dict=PW, L= 119776, hw=sama, user=redacted-3edb1e57
 old = — b) gleich , ähnlich , gleichartig , aus gleichen Theilen bestehend , gleich viel , gleich an Zahl , der Bedeutung nach gleich , von gleichem Range , gleich stehend , von gleicher Beschaffenheit , homogen , ~ mit ( Instr.  ,  Gen.  ,  Abl.  [nur  Hemâdri.1,512,13  ] oder im Comp. vorangehend. in Bezug auf ( Instr.  , ) °tas  Loc.  oder im Comp. vorangehend).
 new = — b) [italics start]gleich , ähnlich , gleichartig , aus gleichen Theilen bestehend , gleich viel , gleich an Zahl , der Bedeutung nach gleich , von gleichem Range , gleich stehend , von gleicher Beschaffenheit , homogen , ~ mit [italics end]( Instr.  ,  Gen.  ,  Abl.  [nur  Hemâdri.1,512,13  ] oder im Comp. vorangehend[insert closing bracket )]. in Bezug auf ( Instr.  , [here no closing bracket!] °tas [here should be a comma] Loc.  oder im Comp. vorangehend).
 comment = Typo LB first part should be in italics, LB and a closing bracket was in the wrong place, Should be after "vorangehend" and not after "Instr.," LB 1 comma should be added. LB P.S. there seems to be an error with the numbering of paragraphs, i.e. they are mostly numbered "21)" ??? [Firefox and Chrome on Win 8.1]
@@ -37900,7 +37900,7 @@ comment = print error  ,a is part of reference. upcase 'Pandit' for consistency
 status =  Corrected 01/01/2016
 ------------------------------------------------------------------------
 
-Case 11538: 12/26/2015 dict=PW, L= 89314, hw=ya, user=frank.ziesing
+Case 11538: 12/26/2015 dict=PW, L= 89314, hw=ya, user=redacted-3edb1e57
 old = uacca kāmasukhaṁ loke yacca divyaṁ mahatsukham-ṇte LB andho jaiḥ pīṭhasaryī saptatyā sthaviraś yaḥ LB sthaviraś LB ye ca mānuṣāḥ = mānuṣāṁś LB tato devā etaṁ vajraṁ dadaśrayaṁdapaḥ LB durch beim  [Page5.114-1]  Gedanken ``-x-´´ übersetzen LB yastvam , yo jyam , yaḥ saḥ , ay eṣa ; , yojsa , sa yaḥ. asa yaḥ.  LB yaḥ-kaśca LB yaḥ-kaścit LB yaḥ-kaścana
 new = yacca kāmasukhaṁ loke yacca divyaṁ mahatsukham — ete LB andho jaḍaḥ pīṭhasarpī saptatyā sthaviraśca yaḥ LB sthaviraśca LB ye ca mānuṣāḥ = mānuṣāṁśca LB tato devā etaṁ va???ṁ dadṛśuryadapaḥ LB durch beim  [Page5.114-1]  Gedanken "-x-" übersetzen LB yastvam , yo 'yam , yaḥ saḥ , ya eṣaḥ , yo 'sau , sa yaḥ. asau yaḥ.  LB yaḥ — kaśca LB yaḥ — kaścit LB yaḥ — kaścana
 comment = Typo: lots of! LB u > y, - > — LB y > p, ca (missing) LB ca missing LB ca missing LB vajram probably not correct, but I cannot decipher the scan here, a > ṛ, ra > ur, ṁ superfluous LB in this line I'd put simple double quotation marks instead of two single ones (and they are even different before the x and after).  LB j > ', ay > ya, eṣa > eṣaḥ, yojsa > yo 'sau, asa > asau LB - > —  LB - > — LB - > — LB 
@@ -54770,7 +54770,7 @@ comment = typo
 status =  Corrected 12/19/2015
 ------------------------------------------------------------------------
 
-Case 9096: 12/17/2015 dict=PW, L= 115630, hw=śliṣ, user=frank.ziesing
+Case 9096: 12/17/2015 dict=PW, L= 115630, hw=śliṣ, user=redacted-3edb1e57
 old = — 4) saśliṣṭa
 new = — 4) saṃśliṣṭa
 comment = Typo "ṃ" missing
@@ -76057,28 +76057,28 @@ comment = print error  GR2HJAS is elsewhere GR2HJ.
 status =  Corrected 12/09/2015
 ------------------------------------------------------------------------
 
-Case 5992: 12/07/2015 dict=PW, L= 14843, hw=āp, user=frank.ziesing
+Case 5992: 12/07/2015 dict=PW, L= 14843, hw=āp, user=redacted-3edb1e57
 old = 7) in der Gramm. in Folge einer Regel Geltung habend , sich aus einer Regal ergebend 
 new = 7) in der Gramm. in Folge einer Regel Geltung habend , sich aus einer Regel ergebend 
 comment = Typo, correct: Regel, wrong: Regal (If you look closely at the scan, you see an "e" upside down! It's clearly not an a, as the text is in italics and italic a-s cannot look like upside down e-s, whereas roman a-s with a broken tail look like upside down e-s. The original must have been typeset by hand.)
 status =  Corrected 12/08/2015
 ------------------------------------------------------------------------
 
-Case 5991: 12/07/2015 dict=PW, L= 82767, hw=man, user=frank.ziesing
+Case 5991: 12/07/2015 dict=PW, L= 82767, hw=man, user=redacted-3edb1e57
 old = yupmākṁ yadi saṁmatam so v.a. wenn es euch recht ist.
 new = yuṣmākaṁ yadi saṁmatam so v.a. wenn es euch recht ist.
 comment = Typo: wrong:yupmākṁ, correct:yuṣmākaṁ 
 status =  Corrected 12/08/2015
 ------------------------------------------------------------------------
 
-Case 5990: 12/07/2015 dict=PW, L= 118877, hw=sant, user=frank.ziesing
+Case 5990: 12/07/2015 dict=PW, L= 118877, hw=sant, user=redacted-3edb1e57
 old = — b) sich irgendwo ( Loc. ). befinden  28,7.  
 new = — b) sich irgendwo ( Loc. ). befindend  28,7.  
 comment = Typo d missing after befinden
 status =  Corrected 12/08/2015
 ------------------------------------------------------------------------
 
-Case 5989: 12/07/2015 dict=PW, L= 118877, hw=sant, user=frank.ziesing
+Case 5989: 12/07/2015 dict=PW, L= 118877, hw=sant, user=redacted-3edb1e57
 old = — 1)  Adj.  ( f.  datī) 
 new = — 1)  Adj.  ( f.  satī) 
 comment = Typo: should be "s", not "d"
@@ -76323,14 +76323,14 @@ comment = typo
 status =  Corrected 11/29/2015
 ------------------------------------------------------------------------
 
-Case 5833: 11/29/2015 dict=PW, L= 119776, hw=sama 2, user=frank.ziesing
+Case 5833: 11/29/2015 dict=PW, L= 119776, hw=sama 2, user=redacted-3edb1e57
 old = 1) g) + h)  +  2) beta + gamma are n roman type
 new = 1) g) + h)  +  2) beta + gamma should be in italics
 comment = Typo; some lines which should be in italics are in roman
 status =  Corrected 12/08/2015
 ------------------------------------------------------------------------
 
-Case 5832: 11/29/2015 dict=PW, L= 50582, hw=dīpti, user=frank.ziesing
+Case 5832: 11/29/2015 dict=PW, L= 50582, hw=dīpti, user=redacted-3edb1e57
 old = — 1) das Flammen , heller , Glanz.
 new = — 1) das Flammen , heller Glanz.
 comment = Typo: there should be no comma after "heller"
@@ -79340,14 +79340,14 @@ comment = typo
 status =  Corrected 11/27/2015
 ------------------------------------------------------------------------
 
-Case 5330: 11/14/2015 dict=PW, L= 23118, hw=ka, user=frank.ziesing
+Case 5330: 11/14/2015 dict=PW, L= 23118, hw=ka, user=redacted-3edb1e57
 old = Einige. kaścit LB — kaścit , ke cit LB — ke cit 
 new = Einige. kaścit — kaścit , ke cit — ke cit 
 comment = Typo: These words should be on one line. The intention seems to be to give the meaning of repeating kaścit and ke cit.
 status =  Corrected 11/27/2015
 ------------------------------------------------------------------------
 
-Case 5329: 11/14/2015 dict=PW, L= 23118, hw=ka, user=frank.ziesing
+Case 5329: 11/14/2015 dict=PW, L= 23118, hw=ka, user=redacted-3edb1e57
 old = — a) in directer Frage. ke bhavanto 'valambante wer seid ihr , die ihr -x- ?  65,22.  ke varākāstu mnuṣāḥ so 
 new = — a) in directer Frage. ke bhavanto 'valambante wer seid ihr , die ihr -x- ?  65,22.  ke varākāstu mānuṣāḥ so 
 comment = Typo: ā missing in mānuṣāḥ
@@ -80519,35 +80519,35 @@ comment = typo
 status =  Corrected 11/09/2015
 ------------------------------------------------------------------------
 
-Case 5058: 10/16/2015 dict=PW, L=7338, hw=abhitas, user=frank.ziesing
+Case 5058: 10/16/2015 dict=PW, L=7338, hw=abhitas, user=redacted-3edb1e57
 old = — 2) nebenbei , daneben , nahebei , coram  Spr.1269.  in der Näher von ( Gen. ) ;
 new = — 2) nebenbei , daneben , nahebei , coram  Spr.1269.  in der Nähe von ( Gen. ) ;
 comment = Typo: "r" in "Näher" should be deleted. "Nähe" is correct.
 status =  Corrected 10/21/2015
 ------------------------------------------------------------------------
 
-Case 5046: 9/28/2015 dict=PW, L=108971, hw=vraj, user=frank.ziesing
+Case 5046: 9/28/2015 dict=PW, L=108971, hw=vraj, user=redacted-3edb1e57
 old = Dingen) , gehen einen Weg ( Acc. ) , ~ eines Weges ( Instr. ) , eine best. Strecke ( Acc. ) zurücklegen , hingehen zu oder nach 
 new = Dingen) , [i]gehen[/i] einen Weg ( Acc. ) , ~ eines Weges ( Instr. ) , eine best. Strecke ( Acc. ) [i]zurücklegen , hingehen zu[/I] oder [i]nach 
 comment = Typo: the text from "gehen" to "nach" is completely in italics on the website, however after "gehen" the text should be roman etc. as indicated above with [i] and [/i] 
 status =  Corrected 10/06/2015
 ------------------------------------------------------------------------
 
-Case 5007: 9/22/2015 dict=PW, L=134347, hw=hā, user=frank.ziesing
+Case 5007: 9/22/2015 dict=PW, L=134347, hw=hā, user=redacted-3edb1e57
 old = — m) Etwas los werden , sich befreien von entgehen.
 new = — m) Etwas los werden , sich befreien von , entgehen.
 comment = Typo: comma missing after "von"
 status =  Corrected 09/28/2015
 ------------------------------------------------------------------------
 
-Case 5006: 9/22/2015 dict=PW, L= 99299; 99301, hw=vas, user=katrin.einicke
+Case 5006: 9/22/2015 dict=PW, L= 99299; 99301, hw=vas, user=redacted-4f7024dd
 old = 99299: (in the txt-file) #{vas^3} , #{vaªste} ... 99301: (in the txt-file): ¯A7PAST.C2R.7,17,1.6. #{vaªs} {%etwa Wohnsitz ..
 new = 99299: {vas}^3¦ #{vaªste} ... 99301:  (in the txt-file:) ¯A7PAST.C2R.7,17,1. {vas}^6¦ #{vaªs} {%etwa Wohnsitz ...
 comment = false marking: No. 3 and 6 are of the same category as 1, 2, 4, 5, 7, 8. 9 in this lemma In the printed volume (scan) the numbers 3 and 6 follow lines which were filled up to the end; so they were misunderstood.
 status =  Corrected 09/28/2015
 ------------------------------------------------------------------------
 
-Case 5003: 9/19/2015 dict=PW, L=2363, hw=atha, user=frank.ziesing
+Case 5003: 9/19/2015 dict=PW, L=2363, hw=atha, user=redacted-3edb1e57
 old = — 11) atha vā und atha — vā
 new = — 11) atha vā und atha — vā
 comment = Typo: there should be no new line before  "— vā", as here the m-dash seems to mean just any text between atha and vā. The whole line is case 11), being further explained as under a), b), c), ... 
@@ -80668,75 +80668,75 @@ new = atideSya
 status =  Corrected 09/09/2015
 ------------------------------------------------------------------------
 
-Case 4950: 9/2/2015 dict=PW, L=12184, hw=as², user=frank.ziesing
+Case 4950: 9/2/2015 dict=PW, L=12184, hw=as², user=redacted-3edb1e57
 old = Jmd ( Loc.  oder  Gen. ) n Verwahrung geben , anvertrauen.  manasici  [Page1.144-1]  ntātibhāram
 new = Jmd ( Loc.  oder  Gen. ) in Verwahrung geben , anvertrauen.  manasi cintātibhāram
 comment = Typo in 1st line: "i" missing 2nd line: in the scan there is a page break in the middle of the word cintātibhāram. Also there is a space after the word manasi
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 4944: 8/24/2015 dict=PW, L=8751, hw=ayam, user=frank.ziesing
+Case 4944: 8/24/2015 dict=PW, L=8751, hw=ayam, user=redacted-3edb1e57
 old = deva-dattaḥ and makara-ndodyānam
 new = devadattaḥ and makarandodyānam: Corrected 08/29/2015
 comment = Not really a Typo. If you look at the scan you see that these words had to be hyphenated because the end of the line was reached. In digitalization there would be no reason to hyphenate these words, and especially "makara-ndodyānam" doesn't make any sense as it is "makaranda+udyānam". Therefore I propose to take the hyphens out for logical reasons.
 status = Corrected 08/29/2015
 ------------------------------------------------------------------------
 
-Case 4939: 8/18/2015 dict=PW, L=104050, hw=virāma, user=frank.ziesing
+Case 4939: 8/18/2015 dict=PW, L=104050, hw=virāma, user=redacted-3edb1e57
 old = — 4) das die Abwesenheit eines ā anzeigende Zeichen
 new = — 4) das die Abwesenheit eines a anzeigende Zeichen
 comment = Typo should be short "a" and not long "ā"
 status =  Corrected 08/29/2015
 ------------------------------------------------------------------------
 
-Case 4934: 8/10/2015 dict=PW, L=91092, hw=yuj, user=frank.ziesing
+Case 4934: 8/10/2015 dict=PW, L=91092, hw=yuj, user=redacted-3edb1e57
 old = — Caus. auflegen (den Pfeil auf den Bogen). Mit vi
 new = — Caus. auflegen (den Pfeil auf den Bogen).  — Mit vi
 comment = Typo: There should be a new line starting with "Mit vi"
 status =  Corrected 08/29/2015
 ------------------------------------------------------------------------
 
-Case 4928: 7/30/2015 dict=PW, L=51788, hw=dūra, user=frank.ziesing
+Case 4928: 7/30/2015 dict=PW, L=51788, hw=dūra, user=redacted-3edb1e57
 old = — 5) dūre in er Ferne , fern weit weg. 
 new = — 5) dūre in der Ferne , fern , weit weg. 
 comment = Typo: one d missing and one comma
 status =  Corrected 08/02/2015
 ------------------------------------------------------------------------
 
-Case 4922: 7/18/2015 dict=PW, L= [L=25585] , hw=kalp, user=frank.ziesing
+Case 4922: 7/18/2015 dict=PW, L= [L=25585] , hw=kalp, user=redacted-3edb1e57
 old = — 14) klapta — * Desid.  ciklapsati — 3) upaklapta  — Mit samupa , °klapta — Mit pari , °klapta — 1) vor sich ~ , von Statten gehen , gelingen. praklaptam — 2) am Platze sein , seine Richtigkeit haben. °klapta — 3) praklapta — Mit sapra , *saṁpraklapta bereitet. — 1) in richtiger Ordnung sein. saklapta — 3) saṁklapta begehrt. — Mit upasam , upasaṁklapta
 new = — 14) kḷpta — * Desid.  cikḷpsati — 3) upakḷpta  — Mit samupa , °kḷpta — Mit pari , °kḷpta — 1) vor sich ~ , von Statten gehen , gelingen. prakḷptam — 2) am Platze sein , seine Richtigkeit haben. °kḷpta — 3) prakḷpta — Mit sapra , *saṁprakḷpta bereitet. — 1) in richtiger Ordnung sein. sakḷpta — 3) saṁkḷpta begehrt. — Mit upasam , upasaṁkḷpta
 comment = Typo 12 times wrong "la", should be vokalic "ḷ"
 status =  Corrected 08/02/2015
 ------------------------------------------------------------------------
 
-Case 4915: 7/8/2015 dict=PW, L=84046, hw=mah, user=frank.ziesing
+Case 4915: 7/8/2015 dict=PW, L=84046, hw=mah, user=redacted-3edb1e57
 old =  1)  Adj.  ( f.  ebenso und mahaī) 
 new =  1)  Adj.  ( f.  ebenso und mahī) 
 comment = Typo superfluous a
 status =  Corrected 07/09/2015
 ------------------------------------------------------------------------
 
-Case 4914: 7/8/2015 dict=PW, L= 84046], hw=mah, user=frank.ziesing
+Case 4914: 7/8/2015 dict=PW, L= 84046], hw=mah, user=redacted-3edb1e57
 old = 2)  f.  mahuī
 new = 2)  f.  mahī
 comment = Typo, superfluous u
 status =  Corrected 07/09/2015
 ------------------------------------------------------------------------
 
-Case 4903: 6/15/2015 dict=PW, L= L=106434, hw=vRttimant, user=jager
+Case 4903: 6/15/2015 dict=PW, L= L=106434, hw=vRttimant, user=redacted-fe7a0961
 old = Einde
 new = Ende
 status = Corrected 6/26/2015
 ------------------------------------------------------------------------
 
-Case 4874: 5/29/2015 dict=PW, L= L=76969, hw=bAhyatA, user=jager
+Case 4874: 5/29/2015 dict=PW, L= L=76969, hw=bAhyatA, user=redacted-fe7a0961
 old = 10 d)
 new = 1) d)
 status =  Corrected 6/.26/2015
 ------------------------------------------------------------------------
 
-Case 4849: 5/19/2015 dict=PW, L= L=71118, hw=pratinidhi, user=jager
+Case 4849: 5/19/2015 dict=PW, L= L=71118, hw=pratinidhi, user=redacted-fe7a0961
 old = entry 1) in Nagari
 new = Substitution
 status =  Corrected 05/19/2015
@@ -80748,7 +80748,7 @@ new = koweSvaramAhAtmya
 status =  Corrected 05/16/2015
 ------------------------------------------------------------------------
 
-Case 4065: 3/31/2015 dict=PW, L=82602, hw=madhya, user=frank.ziesing
+Case 4065: 3/31/2015 dict=PW, L=82602, hw=madhya, user=redacted-3edb1e57
 old = — °madhya° so v.a. °mathyama und °madhye.  [Page5.018-3]  
 new = — °madhya° so v.a. °madhyam und °madhye.  [Page5.018-3]  
 comment = Typo: °mathyama correct: °madhyam
@@ -80768,7 +80768,7 @@ new = vakraKaqga
 status =  Corrected 03/18/2015
 ------------------------------------------------------------------------
 
-Case 3594: 2/24/2015 dict=PW, L=87422, hw=muc, user=oxygen760
+Case 3594: 2/24/2015 dict=PW, L=87422, hw=muc, user=redacted-f50395f7
 old = ātimokṣate sich retten vor ( Acc. ) ; Mit ādha pass. sich hingezogen fühlen zu ( Acc. ); ādhimukta sich hingezogen fühlend zu ābhi,
 new = atimokṣate sich retten vor ( Acc. ) ; Mit adhi pass. sich hingezogen fühlen zu ( Acc. ); adhimukta sich hingezogen fühlend zu abhi
 comment = kurzes a wird als langes a geschrieben, adhi wird zu ādha falsch geschrieben
@@ -80782,14 +80782,14 @@ comment = enhancement
 status =  Corrected 02/21/2015
 ------------------------------------------------------------------------
 
-Case 3292: 1/29/2015 dict=PW, L= L=60495, hw=nī, user=frank.ziesing
+Case 3292: 1/29/2015 dict=PW, L= L=60495, hw=nī, user=redacted-3edb1e57
 old = auf's Reine bringen , Etwas herausbringen , hinter Etwas kommen , Etwas zur Entscheidung ringen , sich für Etwas entscheiden.
 new = auf's Reine bringen , Etwas herausbringen , hinter Etwas kommen , Etwas zur Entscheidung bringen , sich für Etwas entscheiden.
 comment = Typo, b missing in "zur Entscheidung *b*ringen"
 status =  Corrected 02/21/2015
 ------------------------------------------------------------------------
 
-Case 3277: 1/26/2015 dict=PW, L= L=133951, hw=harṣ, user=frank.ziesing
+Case 3277: 1/26/2015 dict=PW, L= L=133951, hw=harṣ, user=redacted-3edb1e57
 old = — a) starr werden , du Berge stehen von den Haaren des Körpers  [Page7.263-1]  vor Freude oder Schreck. 
 new = — a) starr werden , zu Berge stehen von den Haaren des Körpers  [Page7.263-1]  vor Freude oder Schreck. 
 comment = Typo – wrong: du correct: zu
@@ -80802,14 +80802,14 @@ new = Gelübde
 status =  Corrected 01/28/2015
 ------------------------------------------------------------------------
 
-Case 2833: 1/12/2015 dict=PW, L=86504, hw=māla, user=frank.ziesing
+Case 2833: 1/12/2015 dict=PW, L=86504, hw=māla, user=redacted-3edb1e57
 old = — g) in der Dramatik das Darbringen ( Anbiete ) mehrerer Dinge um das Gewünschte zu erreichen. 
 new = — g) in der Dramatik das Darbringen ( Anbieten ) mehrerer Dinge um das Gewünschte zu erreichen. 
 comment = Typo, n missing in Anbiete*n*
 status =  Corrected 01/17/2015
 ------------------------------------------------------------------------
 
-Case 2832: 1/12/2015 dict=PW, L=18749, hw=udara, user=frank.ziesing
+Case 2832: 1/12/2015 dict=PW, L=18749, hw=udara, user=redacted-3edb1e57
 old = 2) Wasserbauch und überh. Anschwellung des Leibes (Bez. einer best. Krakheitsklasse). 
 new = 2) [i]Wasserbauch[/i] und überh. [i]Anschwellung des Leibes[/i] (Bez. einer best. Krankheitsklasse). 
 comment = Typo, n missing in Kra*n*kheitsklasse, "und überh." shouldn't be italic
@@ -80865,7 +80865,7 @@ new = kowISvaramAhAtmya
 status =  Corrected 12/18/2014
 ------------------------------------------------------------------------
 
-Case 1457: 12/3/2014 dict=PW, L= L=115834, hw=zvAna, user=thomaskintaert
+Case 1457: 12/3/2014 dict=PW, L= L=115834, hw=zvAna, user=redacted-48801ecd
 old = Hand
 new = Hund
 status =  Corrected 12/09/2014
@@ -81238,25 +81238,25 @@ new = Vgl. varttavya
 status =  Corrected 10/14/2014
 ------------------------------------------------------------------------
 
-Case 521: 10/14/2014 dict=PW, L=122111, hw=sarvaSas, user=2014 Frank Ziesing
+Case 521: 10/14/2014 dict=PW, L=122111, hw=sarvaSas, user=2014 Frank redacted-ddc2b6e9
 old = auf irgend eine Weise. 
 new = Text should be italic
 status =  Corrected 10/14/2014
 ------------------------------------------------------------------------
 
-Case 520: 10/14/2014 dict=PW, L=112879, hw=SIGracetana, user=2014, atulya_coffee
+Case 520: 10/14/2014 dict=PW, L=112879, hw=SIGracetana, user=2014, redacted-c37d8213
 old = 2) *m. Hand. 
 new = 2) *m. Hund. 
 status =  Corrected 10/14/2014
 ------------------------------------------------------------------------
 
-Case 519: 10/14/2014 dict=PW, L=76995, hw=biqAla, user=2014, atulya_coffee
+Case 519: 10/14/2014 dict=PW, L=76995, hw=biqAla, user=2014, redacted-c37d8213
 old = 2) f. A und *I f. zu 2)a). 
 new = 2) f. A und *I f. zu 1)a). 
 status =  Corrected 10/14/2014
 ------------------------------------------------------------------------
 
-Case 518: 10/14/2014 dict=PW, L=41019, hw=CAga, user=2014, atulya_coffee
+Case 518: 10/14/2014 dict=PW, L=41019, hw=CAga, user=2014, redacted-c37d8213
 old = 1) m. a) Back. 
 new = 1) m. a) Bock. 
 status =  Corrected 10/14/2014
@@ -81274,7 +81274,7 @@ new = m. = ahargaNa 2).
 status =  Corrected 10/14/2014
 ------------------------------------------------------------------------
 
-Case 515: 10/14/2014 dict=PW, L=73794, hw=prAk, user=2013 punya
+Case 515: 10/14/2014 dict=PW, L=73794, hw=prAk, user=2013 redacted-6e2a1b25
 old = प्रञ्च्
 new = प्राञ्च्
 status =  Corrected 10/14/2014

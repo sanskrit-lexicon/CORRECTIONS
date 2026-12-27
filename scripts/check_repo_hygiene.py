@@ -18,6 +18,7 @@ REQUIRED_FILES = [
     "pyproject.toml",
     "docs/ROADMAP_2027_2031.md",
     "docs/ISSUE_TRIAGE_AUDIT_2026-12-26.md",
+    "docs/BATCH_ISSUE_VERIFICATION_2026-12-27.md",
     "docs/CASE_24441_AND_BUG_ISSUES_VERIFY_2026-12-26.md",
     "docs/BENCHMARK_SCHEMA_V0.md",
     "docs/LARGE_ASSETS_MANIFEST_2026-12-26.json",
@@ -108,6 +109,20 @@ def check_cfr_tsv_no_emails(errors):
     if hits:
         errors.append(f"cfr.tsv: found {hits} unredacted email(s) in column 8")
 
+    # Guard every file under daily/done/ and dictionaries/ against PII regression (Wave 5, @DECIDE-1b).
+    for sub in ("daily/done", "dictionaries"):
+        base = ROOT / sub
+        if not base.is_dir():
+            continue
+        for p in sorted(base.rglob("*")):
+            # __pycache__ is local, git-ignored interpreter output.
+            if not p.is_file() or "__pycache__" in p.parts:
+                continue
+            text = p.read_text(encoding="utf-8", errors="replace")
+            count = len(email_re.findall(text))
+            if count:
+                errors.append(f"{p.relative_to(ROOT)}: found {count} unredacted email(s)")
+
 
 def check_core_doc_links(errors):
     link_re = re.compile(r"\]\(([^)#]+)(?:#[^)]*)?\)")
@@ -118,6 +133,7 @@ def check_core_doc_links(errors):
         "DATA_DICTIONARY.md",
         "docs/ROADMAP_2027_2031.md",
         "docs/ISSUE_TRIAGE_AUDIT_2026-12-26.md",
+        "docs/BATCH_ISSUE_VERIFICATION_2026-12-27.md",
         "docs/CASE_24441_AND_BUG_ISSUES_VERIFY_2026-12-26.md",
         "docs/BENCHMARK_SCHEMA_V0.md",
     ]

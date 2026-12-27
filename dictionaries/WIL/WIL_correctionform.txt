@@ -1,8 +1,8 @@
 Sanskrit Lexicon Correction Form History for WIL
-As of July 22, 2019
+As of December 27, 2026
 1133 correction records, with 0 PENDING
 
-Case 24414: 05/20/2019 dict=WIL, L= 1292, hw=anasūyu, user=czhao
+Case 24414: 05/20/2019 dict=WIL, L= 1292, hw=anasūyu, user=redacted-45a71c62
 old = E. an neg. asūmra to envy, usa aff. 
 new = asūmra -> asūya 
 status = Corrected 07/17/2019
@@ -48,7 +48,7 @@ comment = typo
 status =  Corrected 09/12/2017
 ------------------------------------------------------------------------
 
-Case 23647: 02/27/2017 dict=WIL, L= 27545, hw=बडिशम् , user=arunshankar1234
+Case 23647: 02/27/2017 dict=WIL, L= 27545, hw=बडिशम् , user=redacted-278d572a
 old = Please add the word बडिशम् for the english word "bait". 
 new = 
 comment = This is not an error. This is about adding a new word. 
@@ -213,7 +213,7 @@ comment = print error c
 status =  Corrected 12/16/2015
 ------------------------------------------------------------------------
 
-Case 4898: 6/7/2015 dict=WIL, L=38111, hw=Urdhva, user=jed.forman
+Case 4898: 6/7/2015 dict=WIL, L=38111, hw=Urdhva, user=redacted-b9b7a96c
 old = I can find "Urdhva" by searching on the MW English-Sanksrit for "upright," but if I search for "Urdhva" on this dictionary no entry is found.
 new = 
 comment = Missing entry
@@ -232,7 +232,7 @@ new = ADidEvika
 status =  Corrected 02/21/2015
 ------------------------------------------------------------------------
 
-Case 3128: 1/18/2015 dict=WIL, L= ?, hw={#Cekokti#}, user=Dmitri   dmitrinet
+Case 3128: 1/18/2015 dict=WIL, L= ?, hw={#Cekokti#}, user=Dmitri   redacted-496d5e17
 old = lack of ¦ in source file
 new = add ¦
 comment = entry is not found -- wil_orig_utf8_slp1.txt lacks ¦ for this head
