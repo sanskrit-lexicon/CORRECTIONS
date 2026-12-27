@@ -55,11 +55,17 @@ class CFR:
             if n != 1:
                 raise ValueError(f"Invalid timestamp '{self.time}' on line {n}") from exc
             self.sorttime = f"00000000-000000-{n:06d}"
-        self.dict = oneline(parts[1])
-        if self.dict == "APES":
-            self.dict = "AE"
-        elif self.dict == "PWG2013":
-            self.dict = "PWG"
+        # 27-12-2026 (bughunt HIGH-1): normalize case before alias mapping.
+        # Raw lowercase codes ("mw" x196, "ap" x1 in cfr.tsv) passed the
+        # KNOWN_DICTS check (done on d.upper()) but never matched the
+        # rec.dict == dcode filter, silently vanishing from the
+        # dictionaries/<DICT>/ per-dict outputs.
+        dcode = oneline(parts[1]).upper()
+        if dcode == "APES":
+            dcode = "AE"
+        elif dcode == "PWG2013":
+            dcode = "PWG"
+        self.dict = dcode
         self.lnum = oneline(parts[2])
         self.hw = oneline(parts[3])
         self.old = oneline(parts[4])

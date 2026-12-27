@@ -49,6 +49,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Replaced Windows-specific absolute/backslash paths in `.gitignore` with portable repo-relative POSIX paths.
 
 ### Fixed
+- **Bughunt HIGH-1 (27-12-2026):** `cfr_adj.py` now normalizes dictionary codes to upper-case before alias mapping — raw lowercase codes (`mw` ×196, `ap` ×1 in `cfr.tsv`) passed the `KNOWN_DICTS` check but never matched the per-dict filter, silently vanishing from the `dictionaries/<DICT>/` outputs (MW file 1201 vs 1397 expected). Regression tests added; end-to-end rerun on real `cfr.tsv` gives exact expected counts (MW 1397, AP 495). See `BUGHUNT-FINDINGS-CORRECTIONS-27.12.2026.md`.
 - Fixed Python 2/3 logic bug in `cfr_adj.py` (`eparts >= 2` -> `len(eparts) >= 2`).
 - Fixed per-dict output path construction in `cfr_adj.py` to use `os.path.basename(filename)`.
 - Trimmed stray whitespace inside `entry_L` `value` attribute in `correction_form_app/correction_form.php`.

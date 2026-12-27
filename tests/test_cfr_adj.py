@@ -44,6 +44,41 @@ class TestCFRAdj(unittest.TestCase):
         rec = cfr_adj.CFR(line, 3)
         self.assertEqual(rec.dict, "PWG")
 
+    def test_lowercase_dict_code_normalized(self):
+        # Bughunt HIGH-1 (27-12-2026): raw lowercase codes must reach the
+        # uppercase per-dict outputs instead of silently vanishing.
+        rec = cfr_adj.CFR(
+            "01/09/2017 22:42:20\tmw\t 58998\tkzapA\ta\tb\tTypo\tejf: Corrected", 2
+        )
+        self.assertEqual(rec.dict, "MW")
+        rec_ap = cfr_adj.CFR(
+            "01/10/2017 22:42:20\tap\t9\thw\ta\tb\tTypo\tejf", 3
+        )
+        self.assertEqual(rec_ap.dict, "AP")
+        rec_alias_lc = cfr_adj.CFR(
+            "01/11/2017 22:42:20\tapes\t9\thw\ta\tb\tTypo\tejf", 4
+        )
+        self.assertEqual(rec_alias_lc.dict, "AE")
+
+    def test_lowercase_dict_records_reach_per_dict_output(self):
+        rows = [
+            "\tDict\tL\thw\told\tnew\tcomment\temail",
+            "01/01/2017 00:00:01\tmw\t1\ta\to1\tn1\tTypo\tu1",
+            "02/01/2016 00:00:02\tMW\t2\tb\to2\tn2\tTypo\tu2",
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            tpath = Path(tmp)
+            fin = tpath / "in.tsv"
+            fout = tpath / "out.txt"
+            fin.write_text("\n".join(rows) + "\n", encoding="utf-8")
+
+            cfr_adj.adjust(str(fin), str(fout), base_dir=str(tpath))
+
+            mw_out = tpath / "dictionaries" / "MW" / f"MW_{fout.name}"
+            self.assertTrue(mw_out.is_file())
+            text = mw_out.read_text(encoding="utf-8")
+            self.assertIn("2 correction records", text)
+
     def test_bad_field_count_raises(self):
         with self.assertRaises(ValueError):
             cfr_adj.CFR("only\tfour\tfields\there", 2)
