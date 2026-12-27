@@ -16,7 +16,11 @@ if ! command -v "$PYTHON_BIN" >/dev/null 2>&1; then
 fi
 
 echo "Downloading new cfr.tsv from Cologne..."
-curl -fsSL -o cfr.tsv "https://www.sanskrit-lexicon.uni-koeln.de/php/correction_response/cfr.tsv"
+raw="$(mktemp)"
+trap 'rm -f "$raw"' EXIT
+curl -fsSL -o "$raw" "https://www.sanskrit-lexicon.uni-koeln.de/php/correction_response/cfr.tsv"
+# The live file carries submitter emails; only the redacted copy may reach the tree.
+"$PYTHON_BIN" "$(dirname "$0")/scripts/redact_cfr_pii.py" "$raw" --output cfr.tsv
 echo "Regenerating correctionform.txt..."
 "$PYTHON_BIN" cfr_adj.py cfr.tsv correctionform.txt
 echo "redo_cfr.sh finished."

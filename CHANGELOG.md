@@ -20,6 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `tests/test_wave4.py`: unit tests covering `daily/cfr_adj1.py` sorting/header/dict-case/pending-count fixes, `daily/upload_github_issue1.py` duplicate-issue guard and header handling, `daily/dailydown.py` future-date guard, `nochange/` `stripold()` prefix stripping, and `check_core_doc_links()`.
 
 ### Fixed
+- `redo_cfr.sh` and `cfr_download.sh` now redact the downloaded `cfr.tsv` before it reaches the working tree.
 - **Bughunt MEDIUM-1, MEDIUM-2, LOW-1 (`daily/cfr_adj1.py`):** sort valid records chronologically by `sorttime` (keeping any `BAD INPUT` rows at the end), detect and skip optional TSV header rows without dropping real headerless daily files (like `daily/done/cfr-20250529.tsv`), normalize dict codes to upper-case before alias mapping, and return the real `npending` count.
 - **Bughunt MEDIUM-3 (`nochange/dictdatafetcher.py`, `nochange/nochangegenerator.py`):** replace `text.lstrip("old = ")` (character-set strip) with exact prefix removal (`startswith` / slice), compatible with both Python 2 and Python 3.
 - **Bughunt LOW-1, LOW-2, LOW-3 (`daily/*.py`):** remove dead `read_lines()` from all 4 daily scripts; reject future dates in `daily/dailydown.py` while keeping today allowed; skip header rows in `daily/upload_github_issue1.py:read_pending_entries()`; add duplicate-issue check (`issue_exists()` / `--allow-duplicate`) to `daily/upload_github_issue1.py:upload_cfr()`.
