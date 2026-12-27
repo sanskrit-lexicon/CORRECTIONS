@@ -1,39 +1,39 @@
 Sanskrit Lexicon Correction Form History for AE
-As of July 22, 2019
+As of December 27, 2026
 91 correction records, with 0 PENDING
 
-Case 24187: 06/01/2018 dict=AE, L=5874, hw=Join, user=sanaatani
+Case 24187: 06/01/2018 dict=AE, L=5874, hw=Join, user=redacted-128ef234
 old = -er, s. तक्षकः, रथकारः, सूत्रधारः,  LB तष्टृ, m., तक्षन् m., काष्ठतक्ष् m., वर्धकिः  LB -ery, s. काष्टतक्षणं
 new = Is it alpaprAN or mahAprAN? - काष्ठ/ काष्ट. And why is just 'काष्ठ (for twig)' not listed?
 status =  Corrected 09/13/2018 kAzwatakzaRaM -> kAzWatakzaRaM
 ------------------------------------------------------------------------
 
-Case 23955: 10/02/2017 dict=AE, L= 8947, hw=ride, user=danbalogh
+Case 23955: 10/02/2017 dict=AE, L= 8947, hw=ride, user=redacted-f31b18c4
 old = aśvaārohin 
 new = aśvārohin 
 status =  Corrected 11/10/2017
 ------------------------------------------------------------------------
 
-Case 23954: 10/02/2017 dict=AE, L= 578, hw=assail, user=danbalogh
+Case 23954: 10/02/2017 dict=AE, L= 578, hw=assail, user=redacted-f31b18c4
 old = thing 
 new = king
 comment = Typo?
 status =  Corrected 11/10/2017
 ------------------------------------------------------------------------
 
-Case 23787: 08/28/2017 dict=AE, L= 6399, hw=Magic, user=bikelis
+Case 23787: 08/28/2017 dict=AE, L= 6399, hw=Magic, user=redacted-13b2ea29
 old = aidra-  LB -jālika-
 new = aiṁdra-  LB -jālika-
 status =  Corrected 11/10/2017 (correction previously made)
 ------------------------------------------------------------------------
 
-Case 23786: 08/27/2017 dict=AE, L=9367, hw=sex, user=aprigliano
+Case 23786: 08/27/2017 dict=AE, L=9367, hw=sex, user=redacted-e455fdd4
 old = सीरीपुंस
 new = स्त्रीपुंस
 status =  Corrected 11/10/2017
 ------------------------------------------------------------------------
 
-Case 23785: 08/27/2017 dict=AE, L= 9367, hw=sex, user=aprigliano
+Case 23785: 08/27/2017 dict=AE, L= 9367, hw=sex, user=redacted-e455fdd4
 old = jāt; puṁja tiḥ
 new = jātiḥ; puṁjātiḥ
 status =  Corrected 11/10/2017
@@ -46,31 +46,31 @@ comment = Not a typo. But the head word "Distinct" has become a part of "Disting
 status =  Noted  08/19/2017 (on todo list - alternate headwords)
 ------------------------------------------------------------------------
 
-Case 23633: 02/04/2017 dict=AE, L= 11144, hw=war, user=thomaskintaert
+Case 23633: 02/04/2017 dict=AE, L= 11144, hw=war, user=redacted-48801ecd
 old = vignah [...] sāṁgnāmika-sāmarika
 new = vigrah [...] sāṁgrāmika-sāmarika
 status =  Corrected 02/21/2017
 ------------------------------------------------------------------------
 
-Case 23632: 02/04/2017 dict=AE, L= 11144, hw=war, user=thomaskintaert
+Case 23632: 02/04/2017 dict=AE, L= 11144, hw=war, user=redacted-48801ecd
 old = vignahaḥ, saṁgrahāraḥ
 new = vigrahaḥ, saṁprahāraḥ
 status =  Corrected 02/21/2017
 ------------------------------------------------------------------------
 
-Case 23631: 02/04/2017 dict=AE, L= 11144, hw=war, user=thomaskintaert
+Case 23631: 02/04/2017 dict=AE, L= 11144, hw=war, user=redacted-48801ecd
 old = saṁgnāmaḥ
 new = saṁgrāmaḥ
 status =  Corrected 02/21/2017
 ------------------------------------------------------------------------
 
-Case 23458: 07/29/2016 dict=AE, L=4310, hw=Froth, user=sanaatani
+Case 23458: 07/29/2016 dict=AE, L=4310, hw=Froth, user=redacted-128ef234
 old = Also L 6237, 8886 & 8942 - respectively Linsleywoolsey, restore and rich: the common sanskrit word in these is listed as satva
 new = Should it be sattva?
 status =  Corrected 08/22/2016
 ------------------------------------------------------------------------
 
-Case 23453: 07/26/2016 dict=AE, L=[L=9751] [p= 440], hw=Spirit, user=sanaatani
+Case 23453: 07/26/2016 dict=AE, L=[L=9751] [p= 440], hw=Spirit, user=redacted-128ef234
 old = ब्रह्नवादः
 new = ब्रह्मवादः?
 status =   Corrected 07/28/2016
@@ -89,7 +89,7 @@ comment = typo
 status =  Corrected 06/17/2016
 ------------------------------------------------------------------------
 
-Case 20940: 04/11/2016 dict=AE, L= 3712, hw=every, user=thomaskintaert
+Case 20940: 04/11/2016 dict=AE, L= 3712, hw=every, user=redacted-48801ecd
 old = marvajñaḥ
 new = sarvajñaḥ
 status =  Corrected 04/14/2016.
@@ -143,7 +143,7 @@ new =
 status =  8/24/2014, cannot process
 ------------------------------------------------------------------------
 
-Case 89: 7/27/2014 dict=AE, L=4937, hw=history, user=Shreevatsa <shreevatsa.public
+Case 89: 7/27/2014 dict=AE, L=4937, hw=history, user=Shreevatsa <redacted-429654ad>
 old = इनिहासानुसारेण
 new = इतिहासानुसारेण
 status =  Corrected 8/24/2014
@@ -179,7 +179,7 @@ new =
 status =  : 7/14/2014 cannot process
 ------------------------------------------------------------------------
 
-Case 76: 7/5/2014 dict=AE, L=0(NA) , hw=pumpkin, user=hnbhat01
+Case 76: 7/5/2014 dict=AE, L=0(NA) , hw=pumpkin, user=redacted-72dbb461
 old = Pumpkin, s. बूष्मांडः-डकः, कर्कारुः.
 new = Pumpkin, s.  कूष्माण्डः-डकः, कर्कारुः.
 status =  completed 7/14/2014

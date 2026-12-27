@@ -1,6 +1,6 @@
 Sanskrit Lexicon Correction Form History for MW
-As of July 22, 2019
-1201 correction records, with 1 PENDING
+As of December 27, 2026
+1397 correction records, with 1 PENDING
 
 Case 24441: 07/21/2019 dict=MW, L= 141468, hw=plu, user=
 old = or plāvayati
@@ -28,7 +28,7 @@ new = See upod-balaya.
 status =  Corrected 07/05/2019
 ------------------------------------------------------------------------
 
-Case 24415: 05/27/2019 dict=MW, L= , hw=khaTvA, user=klmankodi
+Case 24415: 05/27/2019 dict=MW, L= , hw=khaTvA, user=redacted-48963d84
 old = khatvAm
 new = khaTvAm
 status =  Corrected 07/05/2019
@@ -41,13 +41,13 @@ comment = Typo, like it is done for ŚBr. or VS. (present on the same page) it i
 status =  07/19/2019 -- no change. Scan doesn't capitalize 'm'.
 ------------------------------------------------------------------------
 
-Case 24405: 04/29/2019 dict=MW, L=162811, hw=paNDita, user=sg52
+Case 24405: 04/29/2019 dict=MW, L=162811, hw=paNDita, user=redacted-50c6fa7d
 old = paNDiza-mAnika
 new = paNDita-mAnika
 status =  Corrected 07/05/2019
 ------------------------------------------------------------------------
 
-Case 24400: 04/23/2019 dict=MW, L= 135727, hw=pramada, user=wujastyk
+Case 24400: 04/23/2019 dict=MW, L= 135727, hw=pramada, user=redacted-8ec5ddb1
 old = not a typo; this applies to all entries
 new = clicking the page number does not bring up a graphic of the page.  I'm using Firefox 66.  This is a long-standing problem.  If I "refresh firefox" then the page-images come up fine ... for a while.  Then the behaviour reverts to the non-display.  This seems to be some interaction between what your server is delivering and some setting in Firefox.  If there's anything you can do, please help!  This is a major nuisance.
 comment = Graphic page-display error
@@ -66,7 +66,7 @@ new = eight > right?
 status =  Corrected 07/05/2019
 ------------------------------------------------------------------------
 
-Case 24381: 03/16/2019 dict=MW, L= 216527, hw=śikshā, user=pcipolla
+Case 24381: 03/16/2019 dict=MW, L= 216527, hw=śikshā, user=redacted-9c1d7eed
 old = two missing commas @ śikshā (b) f. desire of being able to effect anything: ... learning study knowledge, art, skill in 
 new = ... learning, study, knowledge, art, skill in 
 status =  Corrected 07/05/2019
@@ -85,21 +85,21 @@ new = The correct one should be avivaram. Without the -r- before m. I have not f
 status =  Corrected 07/05/2019
 ------------------------------------------------------------------------
 
-Case 24375: 03/10/2019 dict=MW, L=197524, hw=vipAka, user=geymonat
+Case 24375: 03/10/2019 dict=MW, L=197524, hw=vipAka, user=redacted-3bea72ca
 old = digestion conversion of food into a state for assimilation,
 new = digestion, conversion of food into a state for assimilation,
 comment = Typo: a comma is missing between "digestion" and "conversion of food..." (such a big issue!!!)
 status =  Corrected 07/05/2019
 ------------------------------------------------------------------------
 
-Case 24373: 03/04/2019 dict=MW, L= ID=19412, hw=अश्, user=youngsinn.sohn
+Case 24373: 03/04/2019 dict=MW, L= ID=19412, hw=अश्, user=redacted-5c5dc523
 old = 3. pl. आनशुह् (frequently in RV. ) or आशुह् [RV. iv, 33, 4 ]
 new = 3. pl. आनशुः (frequently in RV. ) or आशुः [RV. iv, 33, 4]
 comment = digitizing error
 status =  Corrected 07/05/2019
 ------------------------------------------------------------------------
 
-Case 24372: 03/02/2019 dict=MW, L= 196890, hw=vinā, user=torbium
+Case 24372: 03/02/2019 dict=MW, L= 196890, hw=vinā, user=redacted-d755e3be
 old = natad asti vinā deva yat te virahitaṃ hare
 new = na tad asti vinā deva yat te virahitaṃ hare. NA TAD with a space between
 status =  Corrected 07/05/2019
@@ -112,24 +112,81 @@ comment = ?, there are probably other cases of such "error"
 status =  Corrected 07/19/2019
 ------------------------------------------------------------------------
 
-Case 24366: 02/20/2019 dict=MW, L= 235739, hw=samupe, user=geymonat
+Case 24366: 02/20/2019 dict=MW, L= 235739, hw=samupe, user=redacted-3bea72ca
 old = samupaIti
 new = samupaiti
 comment = Typo: there is a capital i (I) to be corrected into normal i (i) being the second part of ai resulting from a+e
 status =  Corrected 07/05/2019
 ------------------------------------------------------------------------
 
-Case 24362: 02/16/2019 dict=MW, L= 70689, hw=°kṣus. , user=padhana123
+Case 24363: 02/17/2019 dict=MW, L= 209126, hw=vyavahAra, user=ejf
+old = with (saha or comp.)
+new = with (<s>saha</s> or comp.)
+comment = markup
+status =  Corrected 07/12/2019
+------------------------------------------------------------------------
+
+Case 24362: 02/16/2019 dict=MW, L= 70689, hw=°kṣus. , user=redacted-fcbc543c
 old = ṣ (second one)
 new = °kṣus. ->  °kṣus
 status =  No correction required. 07/05/2019
 ------------------------------------------------------------------------
 
-Case 24353: 02/10/2019 dict=MW, L= 16824, hw=alga, user=jneokai
+Case 24361: 02/16/2019 dict=MW, L= 118615.2, hw=parIvfta, user=ejf
+old = H3B
+new = H3 --  And adjust 118615.3, 118615.4 3B -> 3A
+comment = markup
+status =  Corrected 07/19/2019
+------------------------------------------------------------------------
+
+Case 24360: 02/16/2019 dict=MW, L= 211359, hw=Sakuni, user=ejf
+old = counsels ten to misfortune
+new = counsels tend to misfortune
+status =  Corrected 07/05/2019
+------------------------------------------------------------------------
+
+Case 24359: 02/16/2019 dict=MW, L= 199809, hw=vilup, user=ejf
+old = wound, lacerate pull out or up
+new = wound, lacerate, pull out or up  [missing comma]
+status =  Corrected 07/05/2019
+------------------------------------------------------------------------
+
+Case 24357: 02/15/2019 dict=MW, L= 201614, hw=viz, user=ejf
+old = to work as a servant serve,
+new = to work as a servant, serve,
+status =  Corrected 07/05/2019
+------------------------------------------------------------------------
+
+Case 24356: 02/12/2019 dict=MW, L= 94798, hw=dUza, user=ejf
+old = kora-, paNkti
+new = kora-, paNkti-   [final '-' missing]
+status =  Corrected 07/05/2019
+------------------------------------------------------------------------
+
+Case 24354: 02/11/2019 dict=MW, L= 161713, hw=mAtra, user=ejf
+old =  having the measure of i.e. as large 
+new =  having the measure of,  i.e. as large   [missing comma]
+status =  Corrected 07/05/2019
+------------------------------------------------------------------------
+
+Case 24353: 02/10/2019 dict=MW, L= 16824, hw=alga, user=redacted-5bb22846
 old = alga is not dual
 new = it should read:  alga, au, m. du. the groin
 comment = omission:  ,au, is missing
 status =  Corrected 07/19/2019
+------------------------------------------------------------------------
+
+Case 24352: 02/10/2019 dict=MW, L= 262351, hw=hastipa, user=ejf
+old = <ab n="elephants">el*</ab>-keeper
+new = <ab n="elephant">el*</ab>-keeper
+comment = markup
+status =  Corrected 07/05/2019
+------------------------------------------------------------------------
+
+Case 24351: 02/10/2019 dict=MW, L= 234107, hw=samAjYA, user=ejf
+old = Caus. -jnApayati 
+new = Caus. -jYApayati 
+status =  Corrected 07/05/2019
 ------------------------------------------------------------------------
 
 Case 24350: 02/09/2019 dict=MW, L= [ID=175512], hw=rasa, user=Caujolle
@@ -144,62 +201,269 @@ new = <the consonants k, c, ṭ, t, p, g, j, ḍ, d, b>
 status =  Corrected 02/08/2019
 ------------------------------------------------------------------------
 
-Case 24345: 02/03/2019 dict=MW, L= ID=188979, hw=वस्न्य, user=youngsinn.sohn
+Case 24346: 02/04/2019 dict=MW, L= 102621, hw=na, user=gasyoun
+old = cf. a. mā
+new = cf. 1. mā
+status =  Corrected 02/08/2019
+------------------------------------------------------------------------
+
+Case 24345: 02/03/2019 dict=MW, L= ID=188979, hw=वस्न्य, user=redacted-5c5dc523
 old = RV. x, 34, 1
 new = RV. x, 34, 3
 comment = Original Typo. This word is found in RV x.34.3, NOT in RV x.34.1  
 status =  Corrected 02/08/2019
 ------------------------------------------------------------------------
 
-Case 24342: 02/02/2019 dict=MW, L= 153876.1, hw=mā, user=jneokai
+Case 24343: 02/03/2019 dict=MW, L= 211434, hw=SanKA, user=ejf
+old = pApa-SaNkA na katavyA
+new = pApa-SaNkA na kartavyA   (missing 'r')
+status =  Corrected 02/08/2019
+------------------------------------------------------------------------
+
+Case 24342: 02/02/2019 dict=MW, L= 153876.1, hw=mā, user=redacted-5bb22846
 old =  also with sma e.g. mā sva kiṃ cid vaco vada do not speak a word, MBh. ) [ID=161686.10]
 new =  also with sma e.g. mā sma 
 status =   No problem found 02/02/2019
 ------------------------------------------------------------------------
 
-Case 24340: 01/29/2019 dict=MW, L= 173267, hw=racana, user=philipp.a.maas
+Case 24340: 01/29/2019 dict=MW, L= 173267, hw=racana, user=redacted-11424f02
 old = nivāsa-recanā
 new = nivāsa-racanā
 status =  Corrected 02/02/2019
 ------------------------------------------------------------------------
 
-Case 24338: 01/23/2019 dict=MW, L=137295, hw=pravRtti, user=geymonat
+Case 24338: 01/23/2019 dict=MW, L=137295, hw=pravRtti, user=redacted-3bea72ca
 old = ...devoting one's self to, prosecution of. course or tendency towards, inclination...
 new = ...devoting one's self to, prosecution of, course or tendency towards, inclination...
 comment = Typo: between "prosecution of."and "course or tendency towards,"  a comma should be there, not a dot
 status =  Corrected 02/02/2019
 ------------------------------------------------------------------------
 
-Case 24335: 01/21/2019 dict=MW, L= 92542, hw=दिग्नाग, user=giozaccaria02
+Case 24337: 01/22/2019 dict=MW, L= 125903.3, hw=puras, user=ejf
+old = dakṣimataḥpuraḥ,
+new = dakṣiṇataḥ puraḥ,
+status =  Corrected 02/02/2019
+------------------------------------------------------------------------
+
+Case 24336: 01/21/2019 dict=MW, L= 152536, hw=Bftyavarga, user=ejf
+old = one's s°, household
+new = one's s°s, household
+status =  Corrected 02/02/2019
+------------------------------------------------------------------------
+
+Case 24335: 01/21/2019 dict=MW, L= 92542, hw=दिग्नाग, user=redacted-d841032d
 old = H3) [p= 480,1] LB दिग्—नाग See दिन्-. [ID=92542]
 new = H3) [p= 480,1] LB दिग्—नाग See दिङ्- [ID=92542]
 status =  Corrected 02/02/2019
 ------------------------------------------------------------------------
 
-Case 24331: 01/18/2019 dict=MW, L=80518, hw=jñaudanīya, user=nickbajetta
+Case 24334: 01/20/2019 dict=MW, L= 4910, hw=ananuBUta, user=ejf
+old = not experienced unknown
+new = not experienced, unknown
+status =  Corrected 02/02/2019
+------------------------------------------------------------------------
+
+Case 24333: 01/20/2019 dict=MW, L= 227017, hw=saMskAra, user=ejf
+old = embellishment adornment
+new = embellishment, adornment
+status =  Corrected 02/02/2019
+------------------------------------------------------------------------
+
+Case 24332: 01/19/2019 dict=MW, L= 17643, hw=avanDya, user=ejf
+old = a-bandhya2 
+new = <hom>2.</hom a-bandhya 
+comment = markup
+status =  Corrected 02/02/2019
+------------------------------------------------------------------------
+
+Case 24331: 01/18/2019 dict=MW, L=80518, hw=jñaudanīya, user=redacted-00f22d8a
 old = 
 new = 
 comment = It appears that the "list display" of the MW dictionary does not recognise the character "ñ" (this happens with regard to any word containing it, not just jñaudanīya).
 status =  no problem found 02/02/2019
 ------------------------------------------------------------------------
 
-Case 24330: 01/17/2019 dict=MW, L=167121, hw=mṛj, user=torbium
+Case 24330: 01/17/2019 dict=MW, L=167121, hw=mṛj, user=redacted-d755e3be
 old = ind.p. mṛṣvā
 new = ind.p. mṛṣṭvā
 comment = mṛṣṭvā is mentioned in the original text which scan is attached https://www.sanskrit-lexicon.uni-koeln.de/scans/awork/apidev/servepdf.php?dict=MW&page=829 
 status =  Corrected 02/02/2019
 ------------------------------------------------------------------------
 
-Case 24316: 01/08/2019 dict=MW, L=  ID=76419, hw=जघन, user=youngsinn.sohn
+Case 24328: 01/15/2019 dict=MW, L= 68252, hw=gOrI, user=ejf
+old = ‘Vāc or voice of the middle region of the air’,  i, 164, 41  according to, Naigh. i, 11  and, Nir. xi, 40 ) [L=68252]
+new = change so not marked as <bio>
+comment = markup
+status =  1/15/2019  Correction in webtc/disp.php
+------------------------------------------------------------------------
+
+Case 24326: 01/12/2019 dict=MW, L= 104855, hw=nah, user=ejf
+old = nadbihyas
+new = nadbhyas
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24325: 01/11/2019 dict=MW, L= 189253, hw=vah, user=ejf
+old = Uk
+new = Uh
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24324: 01/09/2019 dict=MW, L= 165861, hw=muz, user=ejf
+old = nom. mut
+new = nom. muṭ
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24323: 01/09/2019 dict=MW, L= 126761, hw=puz, user=ejf
+old = vitva-
+new = viSva-
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24322: 01/09/2019 dict=MW, L= 92593, hw=diS, user=ejf
+old = diso 'ntāt
+new = diśo 'ntāt
+comment = Presume print error
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24321: 01/09/2019 dict=MW, L= 92593, hw=diS, user=ejf
+old = diSi, diSi
+new = diSi diSi  (no comma)
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24319: 01/09/2019 dict=MW, L= 92231.1, hw=div, user=ejf
+old = This and several following have 'dyu' printed, and probably erroneous gender information.  
+new = Change so display closer to text
+comment = Typo/markup
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24318: 01/08/2019 dict=MW, L= 5105, hw=anapasPur, user=ejf
+old = án-apasphur ([RV. viii, 69, 10 ]) mf(ā)n. ‘not withdrawing’, 
+new = án-apasphur ([RV. viii, 69, 10 ]) mfn. ‘not withdrawing’, 
+comment = markup -- alternate spellings
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24317: 01/08/2019 dict=MW, L= 93614, hw=dur, user=ejf
+old = only duras acc. nom., and duras. pl.
+new = only duras , acc. nom., and duras., acc. pl.
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24316: 01/08/2019 dict=MW, L=  ID=76419, hw=जघन, user=redacted-5c5dc523
 old =  m. (√ जन्ह्) ([RV. i, 28, 2; v, 61, 3; vi, 75, 13 ])
 new =  m. (√जंह्) ([RV. i, 28, 2; v, 61, 3; vi, 75, 13 ])
 comment = digitizing error
 status =  Corrected 01/15/2019
 ------------------------------------------------------------------------
 
-Case 24301: 12/27/2018 dict=MW, L= 261855, hw= hālāhala, user=philipp.a.maas
+Case 24314: 01/07/2019 dict=MW, L= 198777, hw=vimuKa, user=ejf
+old = putto flight
+new = put to flight
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24313: 01/05/2019 dict=MW, L= 261855, hw=hAlAhala, user=ejf
+old = panic.
+new = <ab n="particular">partic.</ab>
+comment = markup
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24312: 01/02/2019 dict=MW, L= 86163, hw=tulyam, user=ejf
+old = <lex type="inh">n.</lex>
+new = <lex type="inh">ind.</lex>
+comment = markup
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24311: 01/02/2019 dict=MW, L= 50373.1, hw=akiMcid, user=ejf
+old = H4B 
+new = H4 
+comment = markup
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24310: 01/01/2019 dict=MW, L= 52898.2, hw=kulapAMsin, user=ejf
+old = f°amily
+new = <ab n="family">f°</ab>
+comment = markup
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24309: 01/01/2019 dict=MW, L= 167122, hw=mfj, user=ejf
+old = Darma-mfy
+new = Darma-mfj
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24308: 01/01/2019 dict=MW, L= 139212, hw=prAk, user=ejf
+old = mfn
+new = <lex type="inh">ind.</lex>
+comment = markup
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24307: 12/31/2018 dict=MW, L= 26263.1, hw=AruRyopanIzad, user=ejf
+old = AruRyopanIzad
+new = AruRIyopanizad (short 'i')
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24306: 12/30/2018 dict=MW, L= 128827, hw=pfzWa, user=ejf
+old = Raivata Ś°
+new = Raivata <ab n="Sāman">S°</ab>s
+comment = Typo/markup
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24305: 12/30/2018 dict=MW, L= 138246, hw=prastAVa, user=ejf
+old = prasstāvanā
+new = prastāvanā
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24304: 12/30/2018 dict=MW, L= 87045, hw=tEla, user=ejf
+old = <bot>sesamum</bot> oil
+new = sesamum oil
+comment = markup
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24303: 12/28/2018 dict=MW, L= 116648.3, hw=paraspara, user=ejf
+old = ind.
+new = Remove the lex tag; 
+comment = markup
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24302: 12/27/2018 dict=MW, L= 31432, hw=uttara, user=ejf
+old = for 1 see ...
+new = for <hom>1</hom> see ...
+comment = markup
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24301: 12/27/2018 dict=MW, L= 261855, hw= hālāhala, user=redacted-11424f02
 old = at she churning 
 new = at the churning 
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24300: 12/23/2018 dict=MW, L= 142302, hw=baka, user=ejf
+old = <bot> Ardea Nivea (often fig ... circumspection</bot>
+new = <bot> Ardea Nivea</bot> (often fig ... circumspection
+comment = markup
+status =  01/15/2019 correction to display of <bio> tag.
+------------------------------------------------------------------------
+
+Case 24299: 12/22/2018 dict=MW, L= 225095, hw=zaqaDikadaSan, user=ejf
+old = 10 6
+new = 10 + 6
 status =  Corrected 01/15/2019
 ------------------------------------------------------------------------
 
@@ -209,6 +473,19 @@ new =
 status =  01/15/2019 not enough information. no such headword
 ------------------------------------------------------------------------
 
+Case 24296: 12/18/2018 dict=MW, L= 112723, hw=nyaYc, user=ejf
+old = nīci
+new = nīcī
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24295: 12/17/2018 dict=MW, L=, hw=kf, user=Serge A
+old = 7-4, 92 ; Kāś. ]), also carkarīti or carikarīti or carīkarīti or cekrīyate (<!!!>[ib. Sch. Vop. ]<!!!>);    [L=54148]    kṛ   [cf. Hib. caraim, ‘I perform, execute’; ceard, ‘an art,
+new = [ib., Sch.; Vop.] lost punctuation. The meaning is [in the scholia to the previous source ; and also in Vopadeva]
+comment = 
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
 Case 24292: 12/15/2018 dict=MW, L= 92228, hw=div, user=Peter
 old = deyavati
 new = devayati
@@ -216,37 +493,99 @@ comment = Author/editor error in original print version
 status =  Corrected 01/15/2019
 ------------------------------------------------------------------------
 
-Case 24290: 12/05/2018 dict=MW, L= , hw=Help, user=das.jiva
+Case 24290: 12/05/2018 dict=MW, L= , hw=Help, user=redacted-003343b5
 old = 
 new = 
 comment = Internet Error. I use the old version for Capeller (sp?), who has lists of prepositional verbs for most roots; & when I want to search for partial words, and to check for m vs. M. 2 03 3 days ago when I search I get "No dictonary has been selected." have you disconinued the old version? // I could find no other link to report this, which you should prob. pass.on-to the tech people. 
 status =  Cannot Correct 07/22/2019.
 ------------------------------------------------------------------------
 
-Case 24288: 12/05/2018 dict=MW, L=213450, hw=zayyAsana, user=geymonat
+Case 24288: 12/05/2018 dict=MW, L=213450, hw=zayyAsana, user=redacted-3bea72ca
 old = °sayyAs°
 new = zayyAs°
 status =  Corrected 01/15/2019
 ------------------------------------------------------------------------
 
-Case 24284: 12/02/2018 dict=MW, L=ID=123437 , hw=पाषी, user=youngsinn.sohn
+Case 24286: 12/02/2018 dict=MW, L= 231128, hw=sanATa, user=ejf
+old = possessed of. possessing, 
+new = possessed of, possessing, 
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24284: 12/02/2018 dict=MW, L=ID=123437 , hw=पाषी, user=redacted-5c5dc523
 old =  f. = सिला, 
 new =  f. = शिला, 
 comment = digitizing error
 status =  Corrected 01/15/2019
 ------------------------------------------------------------------------
 
-Case 24276: 11/29/2018 dict=MW, L=18389 , hw=avasthA, user=h.c.jahr
+Case 24283: 12/02/2018 dict=MW, L= 23434, hw=Atura, user=ejf
+old = Inf.
+new = <ab>Inf.</ab>
+comment = markup
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24282: 12/01/2018 dict=MW, L= 152993, hw=BErava, user=ejf
+old = Bh°'s,
+new = Bh°,   no apostrophe
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24281: 12/01/2018 dict=MW, L= 186471, hw=vayas, user=ejf
+old = 2. vi
+new = 1. v1
+comment = print error
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24280: 12/01/2018 dict=MW, L= 89389.02, hw=dakziRa, user=ejf
+old = °maṃ√ kṛ
+new = °ṇaṃ √ kṛ
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24278: 11/30/2018 dict=MW, L= 261855, hw=hAlAhala, user=ejf
+old = panic.
+new = <ab>partic.</ab>
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24277: 11/30/2018 dict=MW, L= 123987, hw=pitf, user=ejf
+old = pitriṇām
+new = pitṝṇām
+status =  Corrected 01/15/2019
+------------------------------------------------------------------------
+
+Case 24276: 11/29/2018 dict=MW, L=18389 , hw=avasthA, user=redacted-6ef7eef9
 old = to enter, be absorbed in in (loc.), Mn. vi, 81
 new = to enter, be absorbed in (loc.), Mn. vi, 81
 comment = Duplication of "in"
 status =  Corrected 01/15/2019
 ------------------------------------------------------------------------
 
-Case 24273: 11/24/2018 dict=MW, L= ID=233787, hw=समर्य, user=youngsinn.sohn
+Case 24273: 11/24/2018 dict=MW, L= ID=233787, hw=समर्य, user=redacted-5c5dc523
 old = (for सम्-अर्य See सम्-√ रि)
 new = (for सम्-अर्य See सम्-√ ऋ)
 comment = digitizing error
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24272: 11/23/2018 dict=MW, L= 209272, hw=vyasana, user=ejf
+old = asūyā artha-dūṣaṇa vākpāruṣya
+new = asūyā, artha-dūṣaṇa,vākpāruṣya
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24270: 11/18/2018 dict=MW, L= 138903, hw=prAmARya, user=ejf
+old = established by proof. resting upon authority
+new = established by proof, resting upon authority
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24269: 11/18/2018 dict=MW, L= 164747, hw=mukuwa, user=ejf
+old = kirīt, a being
+new = kirīta being
 status =  Corrected 11/27/2018
 ------------------------------------------------------------------------
 
@@ -256,23 +595,111 @@ new = vapra n. lead, L.  (cf. vardhra). [ID=186393]
 status =  Corrected 11/27/2018
 ------------------------------------------------------------------------
 
+Case 24267: 11/18/2018 dict=MW, L= 227141, hw=saMstuta, user=ejf
+old = acquainted familiar, 
+new = acquainted, familiar, 
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24266: 11/17/2018 dict=MW, L= 98513, hw=dvipa, user=ejf
+old = sc.
+new = Mark as abbreviation for scilicet
+comment = markup
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24265: 11/17/2018 dict=MW, L= 72402, hw=carca, user=ejf
+old = considering deliberation
+new = considering, deliberation
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
 Case 24263: 11/11/2018 dict=MW, L= ID=147007, hw=brahmavAdin, user=Caujolle
 old = (finī., Var.
 new = (inī f., Var.
 status =  Corrected 11/27/2018
 ------------------------------------------------------------------------
 
-Case 24257: 10/31/2018 dict=MW, L= , hw=Srinagar, user=mb4412
+Case 24262: 11/10/2018 dict=MW, L= 182615, hw=lip, user=ejf
+old = alispata
+new = alipata
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24260: 11/05/2018 dict=MW, L= 117687.2, hw=parityajya, user=ejf
+old = she exception 
+new = the exception 
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24259: 11/05/2018 dict=MW, L= 15804, hw=arRava, user=ejf
+old = ta nayitnus
+new = tanayitnus
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24258: 11/03/2018 dict=MW, L= 94428, hw=durga, user=ejf
+old = citadel stronghold
+new = citadel, stronghold
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24257: 10/31/2018 dict=MW, L= , hw=Srinagar, user=redacted-2765131f
 old = Srinagar (city in Kashmir) seeking etymology
 new = 
 comment = Typo - not sure. 
 status =  No correction needed. Sent reply. 11/27/2018
 ------------------------------------------------------------------------
 
-Case 24249: 10/27/2018 dict=MW, L= Cologne record ID=162924, hw=mānasa, user=padana321
+Case 24256: 10/30/2018 dict=MW, L= 186048, hw=vanodBava, user=ejf
+old = vanodBava
+new = vanodBavA.  H3B. Similar change for 186049, 186050
+comment = Typo and markup
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24253: 10/27/2018 dict=MW, L= 70211, hw=ghorākāra , user=ejf
+old = ghorāka°ra-rūpa
+new = gho°ra-rūpa
+comment = markup
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24252: 10/27/2018 dict=MW, L= 149896, hw=BAraBArin, user=ejf
+old = abbreviation 'l'  
+new = expansion should be 'load', not 'lowest'.  Several other cmpds have similar problem.
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24251: 10/27/2018 dict=MW, L= 153352, hw=Bos, user=ejf
+old = Hallo l,
+new = Hallo !,
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24250: 10/27/2018 dict=MW, L= 182291, hw=lAvaRya, user=ejf
+old = cr
+new = or
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24249: 10/27/2018 dict=MW, L= Cologne record ID=162924, hw=mānasa, user=redacted-397a1b94
 old = śārirā
 new = śārīra 
 comment = incorrect spelling
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24248: 10/27/2018 dict=MW, L= 58750, hw=kzaRa, user=ejf
+old = eRa
+new = ena   (kzaRena)
+comment = print error
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24247: 10/27/2018 dict=MW, L= 149195, hw=Bavitavya, user=ejf
+old = bring
+new = being
 status =  Corrected 11/27/2018
 ------------------------------------------------------------------------
 
@@ -283,17 +710,68 @@ comment = Typo: "he connected" wrong for "be connected"
 status =  Corrected 11/27/2018
 ------------------------------------------------------------------------
 
-Case 24234: 10/15/2018 dict=MW, L= 18093, hw=avalokita, user=h.c.jahr
+Case 24241: 10/21/2018 dict=MW, L= 175969, hw=rahasyaBeda, user=ejf
+old = Gloss is missing, same as next word rahasyaBedana
+new =  the disclosure of a secret or mystery, Kāv. ; Kathās. 
+comment = markup
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24240: 10/21/2018 dict=MW, L= 16619, hw=alaMkfta, user=ejf
+old = ataM
+new = alaM
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24239: 10/20/2018 dict=MW, L= 139778.1, hw=prAtar, user=ejf
+old = next morning. to-morrow,
+new = next morning, to-morrow,
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24238: 10/20/2018 dict=MW, L= 139778, hw=pratar, user=ejf
+old = in the early morning. at daybreak, at dawn
+new = in the early morning, at daybreak, at dawn
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24237: 10/20/2018 dict=MW, L= 139819, hw=prAtaH, user=ejf
+old = in comp. fur
+new = in comp. for
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24234: 10/15/2018 dict=MW, L= 18093, hw=avalokita, user=redacted-6ef7eef9
 old = seen viewed, observed, viewed by
 new = seen, viewed, observed; viewed by
 comment = Typo: comma and semi-colon wrong
 status =  Corrected 11/27/2018
 ------------------------------------------------------------------------
 
-Case 24233: 10/15/2018 dict=MW, L=164715, hw=mIl, user=h.c.jahr
+Case 24233: 10/15/2018 dict=MW, L=164715, hw=mIl, user=redacted-6ef7eef9
 old = mI lati
 new = mIlati
 comment = Typo, wrong blank space
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24232: 10/14/2018 dict=MW, L= 264113, hw=hEmavatI, user=ejf
+old = mf(I)n
+new = f. inherited
+comment = markup
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24231: 10/13/2018 dict=MW, L= 211995, hw=SatapAd, user=ejf
+old = mf(adī)n.
+new = mf(ādī)n.
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24230: 10/13/2018 dict=MW, L= 70253, hw=GrARacakzuS, user=ejf
+old = GrARacakzuS
+new = GrARacakzus
+comment = print error.  
 status =  Corrected 11/27/2018
 ------------------------------------------------------------------------
 
@@ -303,18 +781,68 @@ new = pl. N. of a branch of the Vājasaneyins,
 status =  Corrected 11/27/2018
 ------------------------------------------------------------------------
 
-Case 24219: 09/25/2018 dict=MW, L= 229842, hw=satya, user=pcipolla
+Case 24227: 10/11/2018 dict=MW, L= 92440, hw=divyavijYAnavat, user=ejf
+old = = -jñana
+new = = -jñāna
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24226: 10/11/2018 dict=MW, L= 10658, hw=apradadi, user=ejf
+old = not, liberal
+new = not liberal
+comment = Typo, or print smudge
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24225: 10/10/2018 dict=MW, L= 232581, hw=saptaratnamaya, user=ejf
+old = mf(i)n
+new = mf(I)n   long I
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24224: 10/07/2018 dict=MW, L= 96810, hw=dEvadurvipAka, user=ejf
+old = Hit.
+new = <ls>Hit.</ls>
+comment = markup
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24223: 10/07/2018 dict=MW, L= 166651, hw=mftavat, user=ejf
+old = AtmAnam m°moTer saMdarSya
+new = AtmAnam m° saMdarSya
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24222: 10/07/2018 dict=MW, L= 15126, hw=araRyAni, user=ejf
+old = a, desert
+new = a wilderness, desert
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24221: 10/04/2018 dict=MW, L= 104682, hw=navaviMSaSati, user=ejf
+old = navaviMSaSati
+new = navaviMSati
+status =  Corrected 11/27/2018
+------------------------------------------------------------------------
+
+Case 24219: 09/25/2018 dict=MW, L= 229842, hw=satya, user=redacted-9c1d7eed
 old = yat sasyam
 new = yat satyam
 comment = Typo LB 's' should be 't' LB see page 1135, column 3 (3/4 from the top)
 status =  Corrected 11/27/2018
 ------------------------------------------------------------------------
 
-Case 24217: 09/20/2018 dict=MW, L=  ID=74916, hw=ced, user=padhana123
+Case 24217: 09/20/2018 dict=MW, L=  ID=74916, hw=ced, user=redacted-fcbc543c
 old = cen  [iti cen]
 new = ced [iti ced]
 comment = iti cen (error ?) ---> iti ced (correction ?)
 status =  no change. n by sandhi 11/27/2018
+------------------------------------------------------------------------
+
+Case 24216: 09/12/2018 dict=MW, L= 132538, hw=pratipad, user=ejf
+old = access, ingress. entrance
+new = access, ingress, entrance
+status =  Corrected 09/13/2018
 ------------------------------------------------------------------------
 
 Case 24215: 09/12/2018 dict=MW, L= 209132, hw=vyavahAra, user=Peter
@@ -323,13 +851,20 @@ new = mAtrikA
 status =  Corrected 09/13/2018
 ------------------------------------------------------------------------
 
-Case 24213: 08/25/2018 dict=MW, L= 169919, hw=yathArha, user=srhodes
+Case 24214: 09/09/2018 dict=MW, L= 81370, hw=ḍākinī, user=gasyoun
+old =  imp attending 
+new =  impattending 
+comment = OCR
+status =  no correction needed 09/13/2018
+------------------------------------------------------------------------
+
+Case 24213: 08/25/2018 dict=MW, L= 169919, hw=yathArha, user=redacted-237d0367
 old = deserts
 new = dignity
 status =  no correction needed 09/13/2018
 ------------------------------------------------------------------------
 
-Case 24212: 08/25/2018 dict=MW, L=76872, hw=janakatanayA, user=srhodes
+Case 24212: 08/25/2018 dict=MW, L=76872, hw=janakatanayA, user=redacted-237d0367
 old = Sitā
 new = Sītā
 status =  Corrected 09/13/2018
@@ -347,11 +882,30 @@ new =
 status =  09/11/2018 Cannot correct.
 ------------------------------------------------------------------------
 
-Case 24208: 08/18/2018 dict=MW, L= none, hw=pApa, user=torbium
+Case 24209: 08/19/2018 dict=MW, L= 133595, hw=pratIta, user=ejf
+old = acknow. ledged
+new = acknowledged,
+status =  Corrected 09/13/2018
+------------------------------------------------------------------------
+
+Case 24208: 08/18/2018 dict=MW, L= none, hw=pApa, user=redacted-d755e3be
 old = It is not a typo. The articles for words pApa, pApam are not displayed.
 new = 
 comment = A bug in programm
 status =  no correction needed 09/13/2018
+------------------------------------------------------------------------
+
+Case 24207: 08/14/2018 dict=MW, L= 158283, hw=marusTala, user=ejf
+old = Missing gloss 
+new = use 158284. OR merge 158283,4 into one entry.
+comment = markup
+status =  Corrected 09/13/2018
+------------------------------------------------------------------------
+
+Case 24206: 08/13/2018 dict=MW, L= 203978, hw=vf, user=ejf
+old = vfnAti, vriRIte
+new = vfRAti, vfRIte
+status =  Corrected 09/13/2018
 ------------------------------------------------------------------------
 
 Case 24204: 07/31/2018 dict=MW, L= 104032, hw=nara, user=gasyoun
@@ -361,24 +915,62 @@ comment = OCR
 status =  Corrected 09/13/2018
 ------------------------------------------------------------------------
 
-Case 24198: 06/26/2018 dict=MW, L=31836, hw=utsaGga, user=torbium
+Case 24203: 07/25/2018 dict=MW, L= 20173.1, hw=aṣṭan, user=gasyoun
+old = asztuni
+new = asztůni
+status =  Corrected 09/13/2018
+------------------------------------------------------------------------
+
+Case 24201: 07/08/2018 dict=MW, L= 69153, hw=glaha, user=ejf
+old = f.?
+new = <lex>f.</lex>?   
+comment = markup
+status =  Corrected 09/13/2018
+------------------------------------------------------------------------
+
+Case 24199: 06/28/2018 dict=MW, L=182977 , hw=luptopamA, user=ejf
+old = Vam
+new = <ls>Vam</ls>  (a-macron)
+comment = markup
+status =  Corrected 09/13/2018
+------------------------------------------------------------------------
+
+Case 24198: 06/26/2018 dict=MW, L=31836, hw=utsaGga, user=redacted-d755e3be
 old = (√ sanj) the same in devangari √ सन्ज्
 new = According to the scan should be saJj (HK) √ सञ्ज्
 status =  Corrected 09/13/2018
 ------------------------------------------------------------------------
 
-Case 24193: 06/06/2018 dict=MW, L=102690, hw=nAsti, user=h.c.jahr
+Case 24196: 06/18/2018 dict=MW, L= 91664, hw=dAra, user=ejf
+old = probably not connected with s. dAra
+new = probably not connected with <hom>1.</hom> dAra
+status =  Corrected 09/13/2018
+------------------------------------------------------------------------
+
+Case 24193: 06/06/2018 dict=MW, L=102690, hw=nAsti, user=redacted-6ef7eef9
 old = it is, not
 new = it is not
 comment = Typo LB p= 523,3
 status =  Corrected 06/14/2018
 ------------------------------------------------------------------------
 
-Case 24184: 05/20/2018 dict=MW, L=134078, hw=pratyavamarza, user=geymonat
+Case 24184: 05/20/2018 dict=MW, L=134078, hw=pratyavamarza, user=redacted-3bea72ca
 old = praty-av° amarza
 new = praty-avamarza
 comment = Typo that little circle is misplaced: either it should be removed or placed before avamarza 
 status =  Corrected 05/21/2018
+------------------------------------------------------------------------
+
+Case 24183: 05/18/2018 dict=MW, L= 79002, hw=jAra, user=ejf
+old = a paramour of a, married woman
+new = a paramour of a married woman
+status =  Corrected 05/18/2018
+------------------------------------------------------------------------
+
+Case 24182: 05/18/2018 dict=MW, L= 108607.04, hw=niDi, user=ejf
+old = अपां निधि, र्° of waters
+new = अपां निधि, r° of waters   (abbreviation of receptacle)
+status =  Corrected 05/18/2018
 ------------------------------------------------------------------------
 
 Case 24181: 05/18/2018 dict=MW, L= L=2539, hw=atarkyasahasrazakti, user=caujolle
@@ -387,13 +979,46 @@ new = incomprehensible powers.
 status =  Corrected 05/18/2018
 ------------------------------------------------------------------------
 
-Case 24180: 05/17/2018 dict=MW, L= 126940, hw=puṣṭi, user=czhao
+Case 24180: 05/17/2018 dict=MW, L= 126940, hw=puṣṭi, user=redacted-45a71c62
 old = f. (or puṣṭi , esp. RV. )
 new = There should be an accent of final i of puṣṭi
 status =  Corrected 05/18/2018
 ------------------------------------------------------------------------
 
-Case 24173: 05/07/2018 dict=MW, L= 258962, hw=svapna, user=h.c.jahr
+Case 24179: 05/14/2018 dict=MW, L= 46908, hw=kA, user=ejf
+old = 2. का = कद्2 and 1. कु 
+new = 2. का = 2. कद् and 1. कु 
+status =  Corrected 05/15/2018
+------------------------------------------------------------------------
+
+Case 24178: 05/14/2018 dict=MW, L= 85219, hw=tila, user=ejf
+old = N. of a ch. of, PSarv. 
+new = N. of a ch. of PSarv. 
+comment = typo - remove comma
+status =  Corrected 05/15/2018
+------------------------------------------------------------------------
+
+Case 24177: 05/14/2018 dict=MW, L= 229179, hw=saMcit, user=ejf
+old = be aware of. perceive
+new = be aware of,  perceive
+status =  Corrected 05/15/2018
+------------------------------------------------------------------------
+
+Case 24176: 05/12/2018 dict=MW, L= 242417, hw=sAmAnya, user=ejf
+old = instr
+new = <ab>instr.</ab>
+comment = markup
+status =  Corrected 05/15/2018
+------------------------------------------------------------------------
+
+Case 24175: 05/12/2018 dict=MW, L= 242427, hw=sAmAnya, user=ejf
+old = n.
+new = ind.  and H2C
+comment = markup
+status =  Corrected 05/15/2018
+------------------------------------------------------------------------
+
+Case 24173: 05/07/2018 dict=MW, L= 258962, hw=svapna, user=redacted-6ef7eef9
 old = toSee
 new = to see
 comment = Typo LB Page 1280, 3
@@ -407,7 +1032,7 @@ comment = Printing mistake of the good old printed version
 status =  Corrected 05/15/2018
 ------------------------------------------------------------------------
 
-Case 24170: 05/06/2018 dict=MW, L= 172219, hw=युष्मदीय, user=czhao
+Case 24170: 05/06/2018 dict=MW, L= 172219, hw=युष्मदीय, user=redacted-45a71c62
 old = Pāṇ.  4-31
 new = Pāṇ.  4-3,1
 comment = Typo.  The comma is missing in original text also, and it shows as: Pāṇ. iv. 3 I.  compare with asmadīya.
@@ -420,33 +1045,33 @@ new = desirous of, longing for ;
 status =  Corrected 06/14/2018
 ------------------------------------------------------------------------
 
-Case 24166: 05/01/2018 dict=MW, L= (H2B) kṣudra [p= 330,3] [L=59901]  m. a base or despicable woman Pāṇ.  4-1, 131 (H2B) kṣudra [p= 330,3] [L=59902]  m. a maimed or crippled woman ib. Pat.  (H2B) kṣudra [p= 330,3] [L=59903]  m. a whore, harlot L.  (H2B) kṣudra [p= 330,3] [L=59904]  m. a dancing girl L.  (H2B) kṣudra [p= 330,3] [L=59905], hw=kSudra, user=acchoda
+Case 24166: 05/01/2018 dict=MW, L= (H2B) kṣudra [p= 330,3] [L=59901]  m. a base or despicable woman Pāṇ.  4-1, 131 (H2B) kṣudra [p= 330,3] [L=59902]  m. a maimed or crippled woman ib. Pat.  (H2B) kṣudra [p= 330,3] [L=59903]  m. a whore, harlot L.  (H2B) kṣudra [p= 330,3] [L=59904]  m. a dancing girl L.  (H2B) kṣudra [p= 330,3] [L=59905], hw=kSudra, user=redacted-2810cf7c
 old = m. 
 new = f.
 status =  Corrected 05/14/2018
 ------------------------------------------------------------------------
 
-Case 24165: 04/29/2018 dict=MW, L= L=202512, hw=विष्णुपद, user=youngsinn.sohn
+Case 24165: 04/29/2018 dict=MW, L= L=202512, hw=विष्णुपद, user=redacted-5c5dc523
 old = m. N. of the Ganges (as issuing from विष्णु's foot) MBh.; Hariv.; R.  &c. 
 new = the above definition should go under the keyword  विष्णुपदी . Currently it is listed under the keyword विष्णुपद .
 comment = digitizing error
 status =  Corrected 05/14/2018
 ------------------------------------------------------------------------
 
-Case 24164: 04/26/2018 dict=MW, L= 211813, hw=शत, user=zaaf2
+Case 24164: 04/26/2018 dict=MW, L= 211813, hw=शत, user=redacted-9df5c454
 old = पञ्च-शता, रथान्
 new = पञ्च-शतान् रथान्
 status =  Corrected 05/14/2018
 ------------------------------------------------------------------------
 
-Case 24163: 04/24/2018 dict=MW, L= 59376, hw=kSi, user=geymonat
+Case 24163: 04/24/2018 dict=MW, L= 59376, hw=kSi, user=redacted-3bea72ca
 old =  φθί-νω φθί-σι-ς
 new = φθίνω φθίσις
 comment = The problem is that the link points to nowhere in the Greek World Study Tool, but if spelled correctly (without separation marks) it does give the expected results. I've already pointed out this problem in the past: I think it is absurd to have a link to such an important tool and then get the reply "Sorry, no information was found for φθί-νω."
 status =   05/14/2018 Dropping Perseus links. Note sent to Giulio
 ------------------------------------------------------------------------
 
-Case 24160: 04/23/2018 dict=MW, L= L=16173, hw=ardhatrayodaza, user=thaipoet
+Case 24160: 04/23/2018 dict=MW, L= L=16173, hw=ardhatrayodaza, user=redacted-729a7f37
 old = arid
 new = and
 status =  Corrected 05/14/2018
@@ -459,62 +1084,94 @@ comment = Typo LB Abbreviation marks are lost.
 status =  Corrected 05/14/2018
 ------------------------------------------------------------------------
 
-Case 24155: 04/13/2018 dict=MW, L=161686.1, hw=मा, user=zaaf2
+Case 24155: 04/13/2018 dict=MW, L=161686.1, hw=मा, user=redacted-9df5c454
 old = गच्छ वा मा आ
 new = गच्छ वा मा वा
 status =  Corrected 05/14/2018
 ------------------------------------------------------------------------
 
-Case 24154: 04/13/2018 dict=MW, L=195937, hw=vividiSA, user=geymonat
+Case 24154: 04/13/2018 dict=MW, L=195937, hw=vividiSA, user=redacted-3bea72ca
 old = the entry in incomplete
 new = Add what is on the printed page, i.e. = vivitsA, °tsu 
 comment = Because the stem is given, on the printed text, together with vividiSu, what you find under vividiSu (=  vivitsA, °tsu) should be listed also here (at least this is my opinion), otherwise one is forced to go to the scanned version, while if = vivtsA, °tsu is added, then it's fine without having to check the scanned version.
 status =  Corrected 05/14/2018
 ------------------------------------------------------------------------
 
-Case 24152: 04/12/2018 dict=MW, L=L=91244 , hw=dAna, user=geymonat
+Case 24153: 04/12/2018 dict=MW, L= 97998, hw=dreSya, user=ejf
+old = dris
+new = driS
+status =  Corrected 05/14/2018
+------------------------------------------------------------------------
+
+Case 24152: 04/12/2018 dict=MW, L=L=91244 , hw=dAna, user=redacted-3bea72ca
 old = communicating, imparting, teaching (cf. brakma-)
 new = communicating, imparting, teaching (cf. brahma-)
 comment = Typo: brakma- is wrong for brahma-
 status =  Corrected 05/14/2018
 ------------------------------------------------------------------------
 
-Case 24147: 04/05/2018 dict=MW, L= 235982, hw=sampad, user=h.c.jahr
+Case 24151: 04/11/2018 dict=MW, L= 234226, hw=samAna, user=ejf
+old = samAnasmAs
+new = samAnasmAt
+status =  Corrected 05/14/2018
+------------------------------------------------------------------------
+
+Case 24150: 04/11/2018 dict=MW, L= 168260, hw=mETuna, user=ejf
+old = Bogu
+new = Boga
+comment = Typo - print flaw
+status =  Corrected 05/14/2018
+------------------------------------------------------------------------
+
+Case 24147: 04/05/2018 dict=MW, L= 235982, hw=sampad, user=redacted-6ef7eef9
 old = to fall into a Person's, power
 new = to fall into a person's power
 comment = 1) lower case p instead of upper case P LB 2) omission of comma before "power" LB Page 1171,3
 status =  Corrected 05/14/2018
 ------------------------------------------------------------------------
 
-Case 24145: 04/01/2018 dict=MW, L= 223830, hw=श्रोणी, user=zaaf2
+Case 24145: 04/01/2018 dict=MW, L= 223830, hw=श्रोणी, user=redacted-9df5c454
 old = f. the hips and loins &c. (= श्रोणी)
 new = f. the hips and loins &c. (= श्रोणि)
 comment = typo in the original printed text
 status =  Corrected 05/14/2018
 ------------------------------------------------------------------------
 
-Case 24143: 03/26/2018 dict=MW, L=455, hw=akSa, user=h.c.jahr
+Case 24143: 03/26/2018 dict=MW, L=455, hw=akSa, user=redacted-6ef7eef9
 old = 
 new = 
 comment = My previous submission from today reg. L code 455 was in error. Please disregard the submission.
 status =  Corrected 05/14/2018
 ------------------------------------------------------------------------
 
-Case 24142: 03/26/2018 dict=MW, L= 455, hw=akSa, user=h.c.jahr
+Case 24142: 03/26/2018 dict=MW, L= 455, hw=akSa, user=redacted-6ef7eef9
 old = die
 new = dice
 comment = What is assumed to be a typo is present in the original MW scan. LB Page 3,1
 status =  Corrected 05/14/2018 (see next)
 ------------------------------------------------------------------------
 
-Case 24137: 03/23/2018 dict=MW, L=195937, hw=vividiSA, user=geymonat
+Case 24140: 03/26/2018 dict=MW, L= 23282, hw=AQaka, user=ejf
+old = kudava
+new = in slp1, kuqava   (in print, missing dot under 'd')
+comment = print change
+status =  Corrected 05/14/2018
+------------------------------------------------------------------------
+
+Case 24139: 03/26/2018 dict=MW, L= 51749, hw=kuqava, user=ejf
+old = it med.
+new = in med.
+status =  Corrected 05/14/2018
+------------------------------------------------------------------------
+
+Case 24137: 03/23/2018 dict=MW, L=195937, hw=vividiSA, user=redacted-3bea72ca
 old = the entry is incomplete
 new = Add what is present on the printed page 
 comment = entry incomplete
 status =  Corrected 05/14/2018
 ------------------------------------------------------------------------
 
-Case 24136: 03/20/2018 dict=MW, L= 29418, hw=ilivila, user=geymonat
+Case 24136: 03/20/2018 dict=MW, L= 29418, hw=ilivila, user=redacted-3bea72ca
 old = cf. idaviDa
 new = cf. iDaviDa
 comment = Typo (in fact the scanned version also isn't at all clear: but, as a matter of fact, idaviDa doesn't exist while iDaviDa is an attested proper name). 
@@ -535,14 +1192,14 @@ comment = OCR
 status =  Corrected 05/14/2018
 ------------------------------------------------------------------------
 
-Case 24132: 03/15/2018 dict=MW, L= 100621, hw=dhAtu, user=h.c.jahr
+Case 24132: 03/15/2018 dict=MW, L= 100621, hw=dhAtu, user=redacted-6ef7eef9
 old = are
 new = ore
 comment = Typo LB Page 513,3
 status =  Corrected 05/14/2018
 ------------------------------------------------------------------------
 
-Case 24131: 03/15/2018 dict=MW, L= 233859, hw=samavasthA, user=h.c.jahr
+Case 24131: 03/15/2018 dict=MW, L= 233859, hw=samavasthA, user=redacted-6ef7eef9
 old = from
 new = firm
 comment = Typo LB Page 1157,3
@@ -592,7 +1249,7 @@ new = ṛc
 status =  Corrected 05/14/2018
 ------------------------------------------------------------------------
 
-Case 24117: 03/08/2018 dict=MW, L= 153912, hw=makara, user=geymonat
+Case 24117: 03/08/2018 dict=MW, L= 153912, hw=makara, user=redacted-3bea72ca
 old = mokaraketana
 new = makaraketana
 status =  Corrected 05/14/2018
@@ -604,10 +1261,37 @@ new = -srāvayati
 status =  Corrected 05/14/2018
 ------------------------------------------------------------------------
 
-Case 24114: 02/26/2018 dict=MW, L= 29292.1, hw=indhita, user=geymonat
+Case 24114: 02/26/2018 dict=MW, L= 29292.1, hw=indhita, user=redacted-3bea72ca
 old = (fr. Caus. of √indk)
 new = (fr. Caus. of √indh)
 comment = Typo (also I wonder if it should be stated that the entry is not in the main part of the dictionary? I actually didn't quite understand where it is and why is not where the root indh is)
+status =  Corrected 05/14/2018
+------------------------------------------------------------------------
+
+Case 24112: 02/25/2018 dict=MW, L=135332 , hw=प्र- √बुध्, user=redacted-9df5c454
+old = Caus. -बोद्हयति
+new = Caus. -बोधयति
+status =  Corrected 05/14/2018
+------------------------------------------------------------------------
+
+Case 24111: 02/22/2018 dict=MW, L= 192825, hw= vi, user=ejf
+old = Pan5cavBr 
+new = Panchavimsha Brahmana  add new item to ls. Ref wikipedia brahmana
+comment = markup
+status =  Corrected 05/01/2018
+------------------------------------------------------------------------
+
+Case 24110: 02/22/2018 dict=MW, L= 137069, hw=praviS, user=ejf
+old = eari.e
+new = ear i.e.  Space needed)
+comment = markup
+status =  Corrected 05/01/2018
+------------------------------------------------------------------------
+
+Case 24107: 02/16/2018 dict=MW, L= 101815, hw=Df, user=ejf
+old = scil
+new = <ab>scil.</ab>
+comment = markup
 status =  Corrected 05/14/2018
 ------------------------------------------------------------------------
 
@@ -623,6 +1307,40 @@ new = kftakzaRa
 status =  Corrected 05/01/2018
 ------------------------------------------------------------------------
 
+Case 24103: 02/10/2018 dict=MW, L= 257112, hw=smf, user=ejf
+old = p. 1272
+new = p. 1271
+comment = markup
+status =  Corrected 05/01/2018
+------------------------------------------------------------------------
+
+Case 24102: 02/09/2018 dict=MW, L= 17472, hw=avaDAv, user=ejf
+old = to run down drop down from
+new = to run down , drop down from
+comment = Typo - missing comma
+status =  Corrected 05/01/2018
+------------------------------------------------------------------------
+
+Case 24100: 02/06/2018 dict=MW, L= 59668, hw=kzIra, user=ejf
+old = Asclepia rosea
+new = <bot>Asclepia rosea</bot>
+comment = markup
+status =  Corrected 05/01/2018
+------------------------------------------------------------------------
+
+Case 24096: 02/03/2018 dict=MW, L= 170391, hw=yama, user=ejf
+old = in one hind...
+new = in one hand
+status =  Corrected 05/01/2018
+------------------------------------------------------------------------
+
+Case 24095: 02/03/2018 dict=MW, L= 21382, hw=asTi, user=ejf
+old = ossis, ostis
+new = Not Sanskrit - Latin
+comment = markup
+status =  Corrected 05/14/2018
+------------------------------------------------------------------------
+
 Case 24093: 02/02/2018 dict=MW, L=L=179062, hw=rUpa, user=Caujolle
 old = ifc. f (ā) ., rarely f (ī) .)
 new = ifc. f (ā), rarely f (ī) )
@@ -630,7 +1348,26 @@ comment = strange
 status =  Corrected 05/14/2018
 ------------------------------------------------------------------------
 
-Case 24084: 01/29/2018 dict=MW, L= 256776, hw=sphATika, user=geymonat
+Case 24091: 02/01/2018 dict=MW, L= 4440, hw=aDizWA, user=ejf
+old = to stand upon, depend upon to inhabit abide to stand over 
+new = to stand upon, depend upon ; to inhabit , abide ; to stand over 
+comment = Typo - punctuation
+status =  Corrected 05/01/2018
+------------------------------------------------------------------------
+
+Case 24088: 01/31/2018 dict=MW, L= 156626, hw=man, user=ejf
+old = tfRaya
+new = tfRAya
+status =  Corrected 05/01/2018
+------------------------------------------------------------------------
+
+Case 24085: 01/29/2018 dict=MW, L= 131398.32, hw=prati, user=ejf
+old = in comparison with little
+new = ... with Indra
+status =  Corrected 05/14/2018
+------------------------------------------------------------------------
+
+Case 24084: 01/29/2018 dict=MW, L= 256776, hw=sphATika, user=redacted-3bea72ca
 old = crystal-line
 new = crystalline
 comment = Typo (in the printed page the dash corresponds to the end of the line)
@@ -644,7 +1381,7 @@ comment = Typo, but it is anyway unclear. "Seetailayantra 87087, "wheel of an oi
 status =  Corrected 05/01/2018
 ------------------------------------------------------------------------
 
-Case 24081: 01/22/2018 dict=MW, L= 27414, hw=AzaGkA, user=geymonat
+Case 24081: 01/22/2018 dict=MW, L= 27414, hw=AzaGkA, user=redacted-3bea72ca
 old = AzaGkA
 new = AzaGkam
 comment = Typo the entry is given as AzaGkA but it should be AzaGka in as much as it is the neuter form of the more common feminine in -A rightly given in the previous L code
@@ -657,7 +1394,7 @@ new = its being
 status =  Corrected 05/01/2018
 ------------------------------------------------------------------------
 
-Case 24076: 01/16/2018 dict=MW, L= 100621, hw=dhAtu, user=geymonat
+Case 24076: 01/16/2018 dict=MW, L= 100621, hw=dhAtu, user=redacted-3bea72ca
 old = ...metal, mineral, are (esp. a mineral of a red colour)...
 new = metal, mineral, ore (esp. a mineral of a red colour)... 
 comment = Typo: are has been written instead of ore 
@@ -670,7 +1407,7 @@ new = (cf. dīrghā*larka)
 status =  Corrected 05/01/2018
 ------------------------------------------------------------------------
 
-Case 24074: 01/12/2018 dict=MW, L=24583/24584, hw=AnupUrva, user=geymonat
+Case 24074: 01/12/2018 dict=MW, L=24583/24584, hw=AnupUrva, user=redacted-3bea72ca
 old = The gender is given as n. when it is n./f. (as is rightly said in 24582). Especially in 24584 this is quite misleading, as AnupUrvyA is given as a synonym of AnuPurveNa 
 new = add the mention of the existence of the feminine gender also 
 comment = Typo (Why do we need three L code for one only stem it is not clear to me: but if we do need them, then it should be mentioned in all of them the double gender Neuter and Feminine)
@@ -725,7 +1462,7 @@ new = Divyāv.
 status =  Corrected 05/01/2018
 ------------------------------------------------------------------------
 
-Case 24065: 01/10/2018 dict=MW, L=90248 , hw=dampati, user=geymonat
+Case 24065: 01/10/2018 dict=MW, L=90248 , hw=dampati, user=redacted-3bea72ca
 old = the link to the greek dictionary does not produce any result because of the sign between the two parts of the word in the search box (des-po/ths)
 new = remove the - (oh gosh how do you call it?) trattino (in italian) in the entry in the search engine of the greek dictionary (if one has despo/ths in the search box than it produces the right answer)
 status =  05/15/2018  Cannot correct
@@ -821,10 +1558,50 @@ new = Āryav.
 status =  Corrected 05/01/2018
 ------------------------------------------------------------------------
 
-Case 24045: 12/31/2017 dict=MW, L= 71074, hw=catasṛ, user=Chuck Zhao czhao
+Case 24049: 01/09/2018 dict=MW, L= 102315, hw=Druva, user=ejf
+old = DruvA
+new = missed gender on this through L=102318
+comment = markup
+status =  Corrected 05/01/2018
+------------------------------------------------------------------------
+
+Case 24048: 01/05/2018 dict=MW, L= 155183, hw=matsara, user=ejf
+old = p. 176
+new = p. 776
+comment = Typo  (prior error is L=155078)
+status =  Corrected 05/01/2018
+------------------------------------------------------------------------
+
+Case 24047: 01/05/2018 dict=MW, L= 155183, hw=matsara, user=ejf
+old = Un2 
+new = Un2.
+status =  Corrected 05/01/2018
+------------------------------------------------------------------------
+
+Case 24046: 12/31/2017 dict=MW, L= 254842.1, hw=stF, user=ejf
+old = stfnAti
+new = stfRAti
+comment = print mistake
+status =  Corrected 01/02/2018
+------------------------------------------------------------------------
+
+Case 24045: 12/31/2017 dict=MW, L= 71074, hw=catasṛ, user=Chuck Zhao redacted-45a71c62
 old = gen. °sṝṇām ṠBr.  iii, 3, 2, 13 ; or °sṝṇām [ Ved. Pāṇ.  6-4, 5 ] R.  i, 72, 12 and 73, 32
 new = The first °sṝṇām should be °sṛṇām, i.e. short ṛ
 comment = Typo. scan p383.3
+status =  Corrected 01/02/2018
+------------------------------------------------------------------------
+
+Case 24044: 12/28/2017 dict=MW, L= 120532, hw=paSu, user=ejf
+old = mules arid asses
+new = mules and asses
+status =  Corrected 01/02/2018
+------------------------------------------------------------------------
+
+Case 24043: 12/28/2017 dict=MW, L= 232903, hw=saBA, user=ejf
+old = also n. saBa
+new = also <lex n="alt">n.</lex>
+comment = markup
 status =  Corrected 01/02/2018
 ------------------------------------------------------------------------
 
@@ -853,10 +1630,17 @@ new = (i or ī)
 status =  Corrected 01/02/2018
 ------------------------------------------------------------------------
 
-Case 24035: 12/20/2017 dict=MW, L= 28548, hw=iti, user=troydeanharris
+Case 24035: 12/20/2017 dict=MW, L= 28548, hw=iti, user=redacted-05042b08
 old = et caetera
 new = et cetera
 status =  Done 12/20/2017  No change. et caetera is acceptable 
+------------------------------------------------------------------------
+
+Case 24034: 12/19/2017 dict=MW, L= 76043, hw=CedanIya, user=ejf
+old = Strychnos potatorum
+new = <bot>Strychnos potatorum</bot>
+comment = markup
+status =  Done 12/20/2017 Change previously made
 ------------------------------------------------------------------------
 
 Case 24032: 12/16/2017 dict=MW, L= 229804, hw=satya, user=
@@ -898,6 +1682,12 @@ status = Corrected 12/20/2017  anudAtta instead of udAtta accent
 Case 24024: 12/07/2017 dict=MW, L=3508, hw=atri, user=
 old = atri
 new = átri
+status = Corrected 12/20/2017
+------------------------------------------------------------------------
+
+Case 24023: 12/07/2017 dict=MW, L= 81258, hw=wip, user=ejf
+old = root dip
+new = root qip
 status = Corrected 12/20/2017
 ------------------------------------------------------------------------
 
@@ -949,14 +1739,34 @@ new = "the city of the Kāśis"
 status = Corrected 12/20/2017 insert extra space in disp.php
 ------------------------------------------------------------------------
 
-Case 24007: 11/24/2017 dict=MW, L= L=101275, hw=धीजू, user=youngsinn.sohn
+Case 24007: 11/24/2017 dict=MW, L= L=101275, hw=धीजू, user=redacted-5c5dc523
 old = mfn. inspiring she mind
 new = mfn. inspiring the mind
 comment = digitizing error
 status = Corrected 12/20/2017
 ------------------------------------------------------------------------
 
-Case 24003: 11/14/2017 dict=MW, L= 68252, hw=gaurI, user=geymonat
+Case 24006: 11/19/2017 dict=MW, L= 28370, hw=Ahuka, user=ejf
+old = great, grandfather
+new = great-grandfather
+status = Corrected 12/20/2017
+------------------------------------------------------------------------
+
+Case 24005: 11/18/2017 dict=MW, L= 137491, hw=praSam, user=ejf
+old = appease, calm quench allay, 
+new = appease, calm, quench, allay, 
+comment = Typo - missing two commas
+status = Corrected 12/20/2017
+------------------------------------------------------------------------
+
+Case 24004: 11/15/2017 dict=MW, L= 258275, hw=svasTa, user=ejf
+old = sound well
+new = sound , well
+comment = Typo - missing comma
+status = Corrected 12/20/2017
+------------------------------------------------------------------------
+
+Case 24003: 11/14/2017 dict=MW, L= 68252, hw=gaurI, user=redacted-3bea72ca
 old = The entry is incomplete (see the scanned version for details)
 new = Add everything that is found on the scanned version after ("vAc or voice of the middle region of the air ", i, 164, 41 according to Naigh.  i, 11 and Nir.  xi, 40 )
 comment = entry incomplete
@@ -970,6 +1780,13 @@ comment = Typo - lost accent
 status =  Corrected 11/09/2017
 ------------------------------------------------------------------------
 
+Case 24000: 11/08/2017 dict=MW, L= 75713.3, hw=Cala, user=ejf
+old = m. form
+new = Should be a separate record for m. form
+comment = markup
+status =  Corrected 11/09/2017
+------------------------------------------------------------------------
+
 Case 23999: 11/06/2017 dict=MW, L= 50515, hw=kiri, user=ejf
 old = Batatas edulis 
 new = <bot>Batatas edulis </bot>
@@ -977,19 +1794,49 @@ comment = markup
 status =  Corrected 11/09/2017
 ------------------------------------------------------------------------
 
-Case 23991: 10/28/2017 dict=MW, L=154567, hw=maṭhādhyakṣa, user=pcipolla
+Case 23998: 11/06/2017 dict=MW, L= 86163, hw=tulya, user=ejf
+old = n.
+new = tulyam,ind.
+status =  Corrected 11/09/2017
+------------------------------------------------------------------------
+
+Case 23997: 11/06/2017 dict=MW, L= 121281, hw=pAwa, user=ejf
+old = turAtkara
+new = turotkara  (o<srs/>)
+status =  Corrected 11/09/2017
+------------------------------------------------------------------------
+
+Case 23996: 11/05/2017 dict=MW, L= 138123, hw=प्रसारण, user=redacted-9a8a3a1a
+old = 'stretching or spreading not' LB same error also under प्रसार [L=137976]
+new = 'stretching or spreading out'
+status =  Corrected 11/09/2017
+------------------------------------------------------------------------
+
+Case 23994: 11/03/2017 dict=MW, L= 262876, hw=hita, user=ejf
+old = of ten
+new = often
+status =  Corrected 11/09/2017
+------------------------------------------------------------------------
+
+Case 23992: 10/31/2017 dict=MW, L= 23898, hw=Adya, user=ejf
+old = Adya, m.
+new = AdyA, f.
+status =  Corrected 11/09/2017
+------------------------------------------------------------------------
+
+Case 23991: 10/28/2017 dict=MW, L=154567, hw=maṭhādhyakṣa, user=redacted-9c1d7eed
 old = mathādhyakṣa
 new = maṭhādhyakṣa
 status =  Corrected 11/09/2017
 ------------------------------------------------------------------------
 
-Case 23990: 10/28/2017 dict=MW, L= 154570, hw=maṭhara, user=pcipolla
+Case 23990: 10/28/2017 dict=MW, L= 154570, hw=maṭhara, user=redacted-9c1d7eed
 old = mathara
 new = maṭhara
 status =  Corrected 11/09/2017
 ------------------------------------------------------------------------
 
-Case 23989: 10/28/2017 dict=MW, L= 154575, hw=maṭhikā, user=pcipolla
+Case 23989: 10/28/2017 dict=MW, L= 154575, hw=maṭhikā, user=redacted-9c1d7eed
 old = mathikā
 new = maṭhikā
 status =  Corrected 11/09/2017
@@ -1007,6 +1854,13 @@ new = the nave of a chariot's wheel (?)
 status =  Corrected 11/09/2017
 ------------------------------------------------------------------------
 
+Case 23981: 10/23/2017 dict=MW, L= 18497, hw=avACid, user=ejf,SergeA
+old = avACid
+new = avAcCid
+comment = print error. Confer mw72/ cC after vowel
+status =  Corrected 11/09/2017
+------------------------------------------------------------------------
+
 Case 23979: 10/21/2017 dict=MW, L= 98082, hw=drORika, user=Peter
 old = a field sown with a dvApara of grain
 new = a field sown with a droRa of grain
@@ -1021,45 +1875,81 @@ comment = *
 status =  Corrected 11/09/2017
 ------------------------------------------------------------------------
 
-Case 23973: 10/19/2017 dict=MW, L= 19174, hw=avekS, user=geymonat
+Case 23977: 10/21/2017 dict=MW, L= 53305, hw=kuSa, user=ejf
+old = of and son of Lava
+new = of a son of Lava
+status =  Corrected 11/09/2017
+------------------------------------------------------------------------
+
+Case 23976: 10/21/2017 dict=MW, L= 261610, hw=hariza, user=ejf
+old = harska
+new = harsha
+status =  Corrected 11/09/2017
+------------------------------------------------------------------------
+
+Case 23973: 10/19/2017 dict=MW, L= 19174, hw=avekS, user=redacted-3bea72ca
 old = (1. sg. ikSe)
 new = (1. sg. IkSe)
 comment = Typo: an erroneous ikSe (with short i) should be corrected with IkSe (with long I)
 status =  Corrected 11/09/2017
 ------------------------------------------------------------------------
 
-Case 23960: 10/08/2017 dict=MW, L= L=185521, hw=वद्, user=youngsinn.sohn
+Case 23971: 10/17/2017 dict=MW, L= 256271, hw=snAyu, user=ejf
+old = she
+new = the
+status =  Corrected 11/09/2017
+------------------------------------------------------------------------
+
+Case 23960: 10/08/2017 dict=MW, L= L=185521, hw=वद्, user=redacted-5c5dc523
 old = (with or scil. वाचम्) to raise the voice, sing, utter a cry (said of birds and 9.)
 new = (with or scil. वाचम्) to raise the voice, sing, utter a cry (said of birds &c.)
 comment = digitizing error
 status =  Corrected 11/09/2017
 ------------------------------------------------------------------------
 
-Case 23956: 10/03/2017 dict=MW, L= 30018.2, hw=uktamāśra, user=danbalogh
+Case 23956: 10/03/2017 dict=MW, L= 30018.2, hw=uktamāśra, user=redacted-f31b18c4
 old = uktamāśra
 new = uktamātra
 status =  Corrected 11/09/2017
 ------------------------------------------------------------------------
 
-Case 23952: 10/02/2017 dict=MW, L= 212385, hw=शतृ, user=zaaf2
+Case 23952: 10/02/2017 dict=MW, L= 212385, hw=शतृ, user=redacted-9df5c454
 old = a technical term for the कृत् affix at 
 new = a technical term for the कृत् affix अत् 
 status =  Corrected 11/09/2017
 ------------------------------------------------------------------------
 
-Case 23951: 09/30/2017 dict=MW, L= 148758, hw=भरत-वर्ष, user=zaaf2
+Case 23951: 09/30/2017 dict=MW, L= 148758, hw=भरत-वर्ष, user=redacted-9df5c454
 old = " country of भरत-वर्ष "
 new = " country of भरत "
 status =  Corrected 11/09/2017
 ------------------------------------------------------------------------
 
-Case 23797: 09/07/2017 dict=MW, L= 1161,3, hw=samAmnAya, user=aprigliano
+Case 23950: 09/29/2017 dict=MW, L= 176191, hw=rAgin, user=ejf
+old = rAgin,  m.
+new = rAgiRI, f.   Also 176192, 176194
+status =  Corrected 11/09/2017
+------------------------------------------------------------------------
+
+Case 23948: 09/16/2017 dict=MW, L= 211426, hw=SaNk, user=ejf
+old = regard is
+new = regard as
+status =  Corrected 11/09/2017
+------------------------------------------------------------------------
+
+Case 23798: 09/08/2017 dict=MW, L= 208879, hw=vyaya, user=ejf
+old = griha
+new = gfha
+status =  Corrected 11/09/2017
+------------------------------------------------------------------------
+
+Case 23797: 09/07/2017 dict=MW, L= 1161,3, hw=samAmnAya, user=redacted-e455fdd4
 old = pAzu-samAmnAyika.
 new = see pazu-samAmnAyika.
 status =  Corrected 11/09/2017
 ------------------------------------------------------------------------
 
-Case 23796: 09/06/2017 dict=MW, L= 154215, hw=मङ्गल-वचस्, user=zaaf2
+Case 23796: 09/06/2017 dict=MW, L= 154215, hw=मङ्गल-वचस्, user=redacted-9df5c454
 old = : a benedictory or congratulatory speech
 new = : n. a benedictory or congratulatory speech
 status =  Corrected 11/09/2017
@@ -1068,6 +1958,32 @@ status =  Corrected 11/09/2017
 Case 23794: 09/03/2017 dict=MW, L= 165450, hw=mud, user=
 old = mumudithate
 new = mumudiṣate
+status =  Corrected 11/09/2017
+------------------------------------------------------------------------
+
+Case 23792: 09/01/2017 dict=MW, L= 85945, hw=tumba, user=ejf
+old = Lagenaria vulgaris
+new = <bot>Lagenaria vulgaris</bot>
+comment = markup
+status =  Corrected 11/09/2017
+------------------------------------------------------------------------
+
+Case 23791: 08/30/2017 dict=MW, L= 28684, hw=iq, user=ejf
+old = inst.
+new = <ab>inst.</ab>
+comment = markup
+status =  Corrected 11/09/2017
+------------------------------------------------------------------------
+
+Case 23790: 08/29/2017 dict=MW, L= 1319, hw=agredaDizu, user=ejf
+old = agre-diDizu or -diDizu
+new = agre-diDizu or -diDizU
+status =  Corrected 11/09/2017
+------------------------------------------------------------------------
+
+Case 23789: 08/29/2017 dict=MW, L= 1320, hw=agrediDizu, user=ejf
+old = diDizu or -diDizu
+new = diDizu or -diDizU
 status =  Corrected 11/09/2017
 ------------------------------------------------------------------------
 
@@ -1083,16 +1999,43 @@ new = bahv-ādi
 status =  Corrected 11/09/2017
 ------------------------------------------------------------------------
 
-Case 23781: 08/25/2017 dict=MW, L= 118794, hw=परि-शिलित , user=Krešimir Krnic, kkrnic
+Case 23781: 08/25/2017 dict=MW, L= 118794, hw=परि-शिलित , user=Krešimir Krnic, redacted-4d5bef83
 old = Should be long "ī" after "ś"
 new = परि-शीलित 
 status =  Corrected 11/09/2017
 ------------------------------------------------------------------------
 
-Case 23774: 08/18/2017 dict=MW, L= 199640, hw=vilas, user=geymonat
+Case 23777: 08/19/2017 dict=MW, L= 76649, hw=jaqa, user=ejf
+old = jalhu
+new = ja|u   
+status =  Corrected 08/19/2017
+------------------------------------------------------------------------
+
+Case 23776: 08/19/2017 dict=MW, L= 52150, hw=kunda, user=ejf
+old = Nerium odorum
+new = <bot>Nerium odorum</bot>
+comment = markup
+status =  Corrected 08/19/2017
+------------------------------------------------------------------------
+
+Case 23775: 08/19/2017 dict=MW, L= 59844, hw=kzava, user=ejf
+old = Sinapis dichotoma
+new = <bot>Sinapis dichotoma</bot>
+comment = markup
+status =  Corrected 08/19/2017
+------------------------------------------------------------------------
+
+Case 23774: 08/18/2017 dict=MW, L= 199640, hw=vilas, user=redacted-3bea72ca
 old = Caus. -lAcayati
 new = Caus. -lAsayati
 comment = Typo: a "c" has to be corrected into an "s"
+status =  Corrected 08/19/2017
+------------------------------------------------------------------------
+
+Case 23769: 08/09/2017 dict=MW, L= 21906, hw=ahiMsra, user=ejf
+old = Cactus Opuntia
+new = <bot>Cactus Opuntia</bot>
+comment = markup
 status =  Corrected 08/19/2017
 ------------------------------------------------------------------------
 
@@ -1114,16 +2057,23 @@ new = paśyāmo
 status =  Corrected 08/19/2017
 ------------------------------------------------------------------------
 
-Case 23763: 07/30/2017 dict=MW, L= [L=102621.2], hw=na 2, user=pcipolla
+Case 23763: 07/30/2017 dict=MW, L= [L=102621.2], hw=na 2, user=redacted-9c1d7eed
 old = Lat. ne8-
 new = Lat. nĕ-
 comment = False scan/encoding: You may wish to check the whole document for just under two dozen other instances of "ĕ" falsely coded as "e8". Exempli gratia, for [L38692] and [L38693] sub voce ṛghā "e8re8ghant" should read "ĕrĕghant". 
 status =  Corrected 08/19/2017
 ------------------------------------------------------------------------
 
-Case 23760: 07/20/2017 dict=MW, L= 92544, hw=digbhAga, user=ngschmidt
+Case 23760: 07/20/2017 dict=MW, L= 92544, hw=digbhAga, user=redacted-af6a7c35
 old = = dik-provibh°
 new = = dik-pravibh°
+status =  Corrected 08/19/2017
+------------------------------------------------------------------------
+
+Case 23759: 07/20/2017 dict=MW, L= 70448, hw=cakrabAlA, user=ejf
+old = Hibiscus cannabinus 
+new = <bot>Hibiscus cannabinus </bot>
+comment = Markup
 status =  Corrected 08/19/2017
 ------------------------------------------------------------------------
 
@@ -1134,7 +2084,7 @@ comment = OCR
 status =  Corrected 07/12/2017
 ------------------------------------------------------------------------
 
-Case 23757: 07/05/2017 dict=MW, L= 211287, hw=zakala, user=geymonat
+Case 23757: 07/05/2017 dict=MW, L= 211287, hw=zakala, user=redacted-3bea72ca
 old = sAh even though is in another color is not linked to the sources (and is not in a smaller font) so that one does not understand at all what is its sense there also because it lacks the final dot (there is also the funny result that the meaning is given as "a half sAh" so that one is brought to think "and what about a whole sAh?")
 new = write sAh., with a final dot, into a smaller font and linked to the sources (pointing to sAhityadarpaNa)
 status =  Corrected 07/12/2017
@@ -1147,20 +2097,162 @@ comment = Error in the book itself
 status =  Corrected 07/12/2017
 ------------------------------------------------------------------------
 
-Case 23750: 06/27/2017 dict=MW, L= 59591, hw=kSepa, user=jneokai
+Case 23754: 07/03/2017 dict=MW, L= 205154, hw=vfzAkapAyI, user=ejf
+old = Asparagus Racemosus 
+new = <bot>Asparagus Racemosus </bot>
+comment = markup
+status =  Corrected 07/12/2017
+------------------------------------------------------------------------
+
+Case 23752: 06/30/2017 dict=MW, L= 245047, hw=sItAkuRqa, user=ejf
+old = consecrated to sitA...
+new = consecrated to sItA..
+comment = Typo, long vowel I
+status =  Corrected 07/12/2017
+------------------------------------------------------------------------
+
+Case 23751: 06/27/2017 dict=MW, L= 95102, hw=dṛḍha-dasyu, user=ejf
+old = dṛhasyu
+new = dṛḍhasyu
+status =  Corrected 07/12/2017
+------------------------------------------------------------------------
+
+Case 23750: 06/27/2017 dict=MW, L= 59591, hw=kSepa, user=redacted-5bb22846
 old = pain
 new = paint
 status =  Corrected 07/12/2017
 ------------------------------------------------------------------------
 
-Case 23727: 06/11/2017 dict=MW, L= [L=30000.2], hw=उ, user=Youngsinn Sohn   youngsinn.sohn
+Case 23749: 06/27/2017 dict=MW, L= 192835, hw=vikaNkawa, user=ejf
+old = Asteracantha Longifolia
+new = <bot>Asteracantha Longifolia</bot>
+comment = markup
+status =  Corrected 07/12/2017
+------------------------------------------------------------------------
+
+Case 23747: 06/23/2017 dict=MW, L= 212393, hw=Satru, user=ejf
+old = Asparagus Racemosus
+new = <bot>Asparagus Racemosus</bot>
+comment = markup
+status =  Corrected 07/12/2017
+------------------------------------------------------------------------
+
+Case 23744: 06/19/2017 dict=MW, L= 82536, hw=tantrikA, user=ejf
+old = Cocculus cordifolius
+new = <bot>Cocculus cordifolius</bot>
+comment = markup
+status =  Corrected 07/12/2017
+------------------------------------------------------------------------
+
+Case 23743: 06/19/2017 dict=MW, L= 2171, hw=ajIgarta, user=ejf
+old = śunaḥ-śepa's 
+new = śunaḥśepha's 
+status =  Corrected 07/12/2017
+------------------------------------------------------------------------
+
+Case 23742: 06/19/2017 dict=MW, L= 54951, hw=kfmiGna, user=ejf
+old = Vernonia anthelminthica
+new = <bot>Vernonia anthelminthica</bot>
+comment = markup
+status =  Corrected 07/12/2017
+------------------------------------------------------------------------
+
+Case 23741: 06/19/2017 dict=MW, L= 176248, hw=rAja, user=ejf
+old = m. (ifc.) = rājan1
+new = m. (ifc.) = rājan <hom>1</hom>
+comment = markup
+status =  Corrected 07/12/2017
+------------------------------------------------------------------------
+
+Case 23740: 06/18/2017 dict=MW, L= 105236,7, hw=nAgara, user=ejf
+old = nAgara, m.
+new = nAgarI, f.
+status =  Corrected 07/12/2017
+------------------------------------------------------------------------
+
+Case 23739: 06/18/2017 dict=MW, L= 51944, hw=kuRqala, user=ejf
+old = Cocculus cordifolius 
+new = <bot>Cocculus cordifolius </bot>
+comment = markup
+status =  Corrected 07/12/2017
+------------------------------------------------------------------------
+
+Case 23738: 06/18/2017 dict=MW, L= 51945, hw=kuRqala, user=ejf
+old = Mucuna pruritus
+new = <bot>Mucuna pruritus</bot>
+comment = markup
+status =  Corrected 07/12/2017
+------------------------------------------------------------------------
+
+Case 23737: 06/14/2017 dict=MW, L= 4663, hw=aDyAvAhanika, user=ejf
+old = which, she receives
+new = which she receives  
+comment = Typo, no comma
+status =  Corrected 07/12/2017
+------------------------------------------------------------------------
+
+Case 23736: 06/13/2017 dict=MW, L= 105237, hw=nAgara, user=ejf
+old = nAgara
+new = nAgarI, f.
+status =  Corrected 07/12/2017 (duplicate of below)
+------------------------------------------------------------------------
+
+Case 23735: 06/13/2017 dict=MW, L= 105236, hw=nAgara, user=ejf
+old = nAgara
+new = nAgarI
+status =  Corrected 07/12/2017 (duplicate)
+------------------------------------------------------------------------
+
+Case 23734: 06/13/2017 dict=MW, L= 66567, hw=gfhadruma, user=ejf
+old = Tectona grandis
+new = <bot>Tectona grandis</: Corrected 07/12/2017 : Corrected 07/12/2017 bot>
+comment = markup
+status =  Corrected 07/12/2017 
+------------------------------------------------------------------------
+
+Case 23733: 06/13/2017 dict=MW, L= 66566, hw=gfhadruma, user=ejf
+old =  Odina pennata
+new = <bot> Odina pennata</bot>
+comment = markup
+status =  Corrected 07/12/2017 
+------------------------------------------------------------------------
+
+Case 23731: 06/13/2017 dict=MW, L= 59669, hw=kzIrakaYcukin, user=ejf
+old = Lipeocercis serrata
+new = <bot>Lipeocercis serrata</bot>
+comment = markup
+status =  Corrected 07/12/2017 
+------------------------------------------------------------------------
+
+Case 23730: 06/13/2017 dict=MW, L= 45035, hw=karRikAra, user=ejf
+old = Cathartocarpus fistula
+new = <bot>Cathartocarpus fistula</bot>
+comment = markup
+status =  Corrected 07/12/2017 
+------------------------------------------------------------------------
+
+Case 23729: 06/12/2017 dict=MW, L= 262745, hw=hiMsA, user=ejf
+old = Asteracantha Longifolia
+new = <bot>Asteracantha Longifolia</bot>
+comment = markup
+status =  Corrected 07/12/2017 
+------------------------------------------------------------------------
+
+Case 23728: 06/12/2017 dict=MW, L= 262815, hw=hiNguparRI, user=ejf
+old = Gasdenia Gummifera
+new = <bot>Gardenia Gummifera</bot>
+comment = Typo, markup
+status =  Corrected 07/12/2017 
+------------------------------------------------------------------------
+
+Case 23727: 06/11/2017 dict=MW, L= [L=30000.2], hw=उ, user=Youngsinn Sohn   redacted-5c5dc523
 old = क उ तच् चिकेत [RV.  i, 164, 48]
 new = क उ तत् चिकेत
 comment = Typo in original MW
 status =  OK 07/12/2017 (no correction needed - 't + c' -> 'c + c' by sandhi.
 ------------------------------------------------------------------------
 
-Case 23725: 06/10/2017 dict=MW, L= 107116, hw=nirbharam, user=geymonat
+Case 23725: 06/10/2017 dict=MW, L= 107116, hw=nirbharam, user=redacted-3bea72ca
 old = ..., deeply. soundly.
 new = ..., deeply, soundly,
 comment = Typo (the final two full-stops should be replaced by two commas) ;)
@@ -1171,6 +2263,12 @@ Case 23724: 06/10/2017 dict=MW, L= [L=161441], hw= mahimastava, user=caujolle
 old = under mahinmán
 new = under mahimán
 status =  Corrected 07/12/2017 
+------------------------------------------------------------------------
+
+Case 23722: 06/09/2017 dict=MW, L= 170924, hw=yaSoDA, user=ejf
+old = yaSoDA
+new = yaSoDa
+status =  07/12/2017  no change required. DA is correct. cf AP; there is a separate word yaSoDa, with similar meaning.
 ------------------------------------------------------------------------
 
 Case 23721: 06/04/2017 dict=MW, L= [L=135116], hw=prapatti, user=Caujolle
@@ -1185,7 +2283,26 @@ new = kAmtA
 status =  Corrected 07/12/2017 
 ------------------------------------------------------------------------
 
-Case 23714: 06/02/2017 dict=MW, L= 207269, hw=vainAzika, user=geymonat
+Case 23717: 06/03/2017 dict=MW, L= 69928, hw=GUrRa, user=ejf
+old = Erythraea centaureoides
+new = <bot>Erythraea centaureoides</bot>
+comment = markup
+status =  Corrected 07/12/2017 
+------------------------------------------------------------------------
+
+Case 23716: 06/03/2017 dict=MW, L= 101194, hw=Dik, user=ejf
+old = tvAmortava
+new = tvAm or tava 
+status =  Corrected 07/12/2017 
+------------------------------------------------------------------------
+
+Case 23715: 06/03/2017 dict=MW, L= 8930.2, hw=ap, user=ejf
+old = (Delta)
+new = Delete this.  It is English rendering of the Greek letter  δ
+status =  Corrected 07/12/2017 
+------------------------------------------------------------------------
+
+Case 23714: 06/02/2017 dict=MW, L= 207269, hw=vainAzika, user=redacted-3bea72ca
 old = the doctrines of the BṛĀrUp. 
 new = the doctrines of the Buddhists
 comment = Wrong interpretation of the B° appearing in the printed version of the dictionary which is taken to stand for BṛĀrUp when it stands for Buddhists, as BṛĀrUp (actually a schol.) is quoted as a source (compare with the same entry in Apte to have a confirmation of all this) 
@@ -1198,10 +2315,23 @@ new = अ-विप्रणश [p= 109,1]
 status =  Corrected 07/12/2017 
 ------------------------------------------------------------------------
 
-Case 23710: 05/30/2017 dict=MW, L= 183515, hw=lokAloka, user=geymonat
+Case 23710: 05/30/2017 dict=MW, L= 183515, hw=lokAloka, user=redacted-3bea72ca
 old = i.e. world and world
 new = i.e. world and non-world
 comment = Typo: a "non-" is missing
+status =  Corrected 07/12/2017 
+------------------------------------------------------------------------
+
+Case 23709: 05/30/2017 dict=MW, L= 213393, hw=SayanEkadaSI, user=ejf
+old = SayanEkadaSI
+new = SayanEkAdaSI
+comment = Print error
+status =  Corrected 07/12/2017 
+------------------------------------------------------------------------
+
+Case 23706: 05/24/2017 dict=MW, L= 74205, hw=cira, user=ejf
+old = along
+new = a long
 status =  Corrected 07/12/2017 
 ------------------------------------------------------------------------
 
@@ -1217,22 +2347,47 @@ new = °kshur
 status =  Corrected 07/12/2017 
 ------------------------------------------------------------------------
 
+Case 23701: 05/12/2017 dict=MW, L= 79447, hw=jihma, user=ejf
+old = transverse. athwart
+new = transverse, athwart   [comma, not period]
+status =  Corrected 07/12/2017 
+------------------------------------------------------------------------
+
+Case 23700: 05/12/2017 dict=MW, L= 51408, hw=kuNkuma , user=ejf
+old = Crocus sativus
+new = <bot>Crocus sativus</bot>
+comment = markup
+status =  Corrected 07/12/2017 
+------------------------------------------------------------------------
+
 Case 23699: 05/11/2017 dict=MW, L= 255372, hw=sthātṛ, user=
 old = sthā́tṛ́
 new = sthātṛ́
 status =  07/12/2017  no change made. Cannot see a problem.
 ------------------------------------------------------------------------
 
-Case 23694: 05/04/2017 dict=MW, L= 110540, hw=nizam, user=geymonat
+Case 23696: 05/05/2017 dict=MW, L= 242807, hw=sAra, user=ejf
+old = meaning.
+new = meaning
+status =  Corrected 05/08/2017
+------------------------------------------------------------------------
+
+Case 23694: 05/04/2017 dict=MW, L= 110540, hw=nizam, user=redacted-3bea72ca
 old = caus. -zAmayati LB ind.p. -zAmya 
 new = caus. -zAmayati/zamayati [or: -zA/amayati but I think is less clear] LB ind.p. -zAmya/-zamya [or: -zA/amya but I think is less clear]
 comment = The problem is that in the printed edition, when the causative and the absolutive of the causative are quoted, we find the double sign of short and long over the a, something that cannot be reproduced in HK unless repeating the entries as indicated in the correction.  Because both forms are regular I suppose it is important to make the suggested correction, otherwise when the forms with short a are found one cannot connect them to the causative meaning "to observe, perceive, hear, learn"
 status =  Corrected 05/08/2017 - involves change to disp.php for MW. ref https://github.com/sanskrit-lexicon/CORRECTIONS/issues/353
 ------------------------------------------------------------------------
 
-Case 23693: 05/04/2017 dict=MW, L=2565 , hw=ati, user=geymonat
+Case 23693: 05/04/2017 dict=MW, L=2565 , hw=ati, user=redacted-3bea72ca
 old = ,Intens.
 new = , intense
+status =  Corrected 05/08/2017
+------------------------------------------------------------------------
+
+Case 23691: 05/01/2017 dict=MW, L= 105725.7, hw=नाम, user=redacted-9df5c454
+old = अपि नामई*वं स्यात्
+new = अपि नामै*वं स्यात्
 status =  Corrected 05/08/2017
 ------------------------------------------------------------------------
 
@@ -1262,6 +2417,25 @@ new = egardless of,
 status =  Corrected 05/08/2017
 ------------------------------------------------------------------------
 
+Case 23684: 04/20/2017 dict=MW, L= 167430, hw=mfz, user=ejf
+old = arnrizat 
+new = amfzat
+status =  Corrected 05/08/2017
+------------------------------------------------------------------------
+
+Case 23683: 04/18/2017 dict=MW, L= 21154.3, hw=असृज्, user=redacted-9df5c454
+old = असृज् [p= 121] : क् mfn. (once द् TS.  vii) (m. or f. only Hariv.  9296) blood 
+new = असृज् [p= 121] : क् (once द् TS.  vii), n. (m. or f. only Hariv.  9296) blood
+status =  Corrected 05/08/2017
+------------------------------------------------------------------------
+
+Case 23682: 04/15/2017 dict=MW, L= 47732, hw=kAnta, user=ejf
+old = Piper aurantiacum
+new = <bot>Piper aurantiacum</bot>
+comment = markup
+status =  Corrected 05/08/2017
+------------------------------------------------------------------------
+
 Case 23681: 04/06/2017 dict=MW, L= 234068, hw=samāgama, user=
 old = saha gen.
 new = saha, gen.
@@ -1274,25 +2448,39 @@ new = as into water
 status =  Corrected 05/08/2017
 ------------------------------------------------------------------------
 
-Case 23678: 04/04/2017 dict=MW, L= 42763.2, hw=katham, user=geymonat
+Case 23679: 04/04/2017 dict=MW, L= 87903, hw=tripada, user=ejf
+old = Cissus pedata 
+new = <bot>Cissus pedata</bot>
+comment = markup
+status =  Corrected 05/08/2017
+------------------------------------------------------------------------
+
+Case 23678: 04/04/2017 dict=MW, L= 42763.2, hw=katham, user=redacted-3bea72ca
 old = katkaM nu
 new = kathaM nu
 status =  Corrected 05/08/2017
 ------------------------------------------------------------------------
 
-Case 23658: 03/24/2017 dict=MW, L= 250821, hw=sUnu, user=geymonat
+Case 23677: 04/01/2017 dict=MW, L= 74348, hw=cirBawa , user=ejf
+old = Cucumis utilissimus 
+new = <bot>Cucumis utilissimus </bot>
+comment = markup
+status =  Corrected 05/08/2017
+------------------------------------------------------------------------
+
+Case 23658: 03/24/2017 dict=MW, L= 250821, hw=sUnu, user=redacted-3bea72ca
 old = Auukr.
 new = Anukr. (to be linked with the MWAuthorities page)
 status =  corrected 05/08/2017 (missed it earlier!)
 ------------------------------------------------------------------------
 
-Case 23656: 03/10/2017 dict=MW, L= 104760, hw=(H1) naś 2, user=danbalogh
+Case 23656: 03/10/2017 dict=MW, L= 104760, hw=(H1) naś 2, user=redacted-f31b18c4
 old = naṣṭva
 new = naṣṭvā
 status =  corrected 03/16/2017
 ------------------------------------------------------------------------
 
-Case 23652: 03/07/2017 dict=MW, L=216517 , hw=zikS, user=geymonat
+Case 23652: 03/07/2017 dict=MW, L=216517 , hw=zikS, user=redacted-3bea72ca
 old = azikSithTa (given as the aorist)
 new = azikSiSTa
 status =  corrected 03/16/2017
@@ -1305,7 +2493,40 @@ comment = Typo, a comma missing
 status =  corrected 03/16/2017
 ------------------------------------------------------------------------
 
-Case 23636: 02/16/2017 dict=MW, L= L=21632, hw=अह, user=youngsinn.sohn
+Case 23644: 02/22/2017 dict=MW, L= 50369, hw=किंचिद्छेष, user=redacted-9df5c454
+old = किंचिद्छेष
+new = किंचिच्छेष
+comment = Typo (observe that in the printed edition the form किंचिच् in the preceding entry is applied to the following किंचिच्छेष too. Sandhi rule does not allow किंचिद्छेष)
+status =  corrected 03/16/2017
+------------------------------------------------------------------------
+
+Case 23643: 02/22/2017 dict=MW, L= 115454, hw=padya, user=ejf
+old = padya, m.
+new = padyA, f.
+comment = also 115455, same problem.
+status =  corrected 03/16/2017
+------------------------------------------------------------------------
+
+Case 23641: 02/20/2017 dict=MW, L= 92769, hw=दीप्, user=redacted-9df5c454
+old = दिप्यति MBh.  pf. दिदीपे Ragh.  v, 47 ; fut. दीपिष्यते, दीपिता ; aor. अदीपि, अदिपिष्ट inf. दिपितुम्
+new = दीप्यति MBh.  pf. दिदीपे Ragh.  v, 47 ; fut. दीपिष्यते, दीपिता ; aor. अदीपि, अदीपिष्ट inf. दीपितुम्
+status =  Corrected 02/20/2017
+------------------------------------------------------------------------
+
+Case 23640: 02/20/2017 dict=MW, L= 92769, hw=दीप्, user=redacted-9df5c454
+old = Caus. दिपयति, °ते aor. अदीदिपत् or अदिदिपत्
+new = Caus. दीपयति, °ते aor. अदीदिपत् or अदिदीपत्
+status =  Corrected 02/20/2017
+------------------------------------------------------------------------
+
+Case 23637: 02/16/2017 dict=MW, L= 80152, hw=jfMBin, user=ejf
+old = Mimosa octandra
+new = <bot>Mimosa octandra</bot>
+comment = markup
+status =  Corrected 02/20/2017
+------------------------------------------------------------------------
+
+Case 23636: 02/16/2017 dict=MW, L= L=21632, hw=अह, user=redacted-5c5dc523
 old = = अ॑ःअर् q.v., a day  
 new = = अ॑हर् q.v., a day
 comment = digitization error
@@ -1333,17 +2554,41 @@ comment = markup
 status =  Corrected 02/20/2017
 ------------------------------------------------------------------------
 
-Case 23622: 01/17/2017 dict=MW, L= 202253, hw=viSvaJc, user=geymonat
+Case 23623: 01/20/2017 dict=MW, L= 112298, hw=nEkatya, user=ejf
+old = nEkatya
+new = nEkawya
+status =  Corrected 01/25/2017
+------------------------------------------------------------------------
+
+Case 23622: 01/17/2017 dict=MW, L= 202253, hw=viSvaJc, user=redacted-3bea72ca
 old = n.
 new = ind.
 comment = Same as 202252
 status =  Corrected 01/25/2017
 ------------------------------------------------------------------------
 
-Case 23621: 01/17/2017 dict=MW, L= 202252, hw=viSvaJc, user=geymonat
+Case 23621: 01/17/2017 dict=MW, L= 202252, hw=viSvaJc, user=redacted-3bea72ca
 old = n.
 new = ind.
 comment = mistake in reading the dictionary, where it's clear that we are not talking about a neuter noun but with and adverb (indeclinable)
+status =  Corrected 01/25/2017
+------------------------------------------------------------------------
+
+Case 23619: 01/16/2017 dict=MW, L= 128909, hw=pF, user=ejf
+old = pUyamAna
+new = pUryamAna  (under passive forms)
+status =  Corrected 01/25/2017
+------------------------------------------------------------------------
+
+Case 23618: 01/16/2017 dict=MW, L= 209836, hw=vyApf, user=ejf
+old = priRute
+new = pfRute
+status =  Corrected 01/25/2017: Corrected 01/25/2017
+------------------------------------------------------------------------
+
+Case 23617: 01/16/2017 dict=MW, L= 1496, hw=aNga, user=ejf
+old = rendered by, well
+new = rendered  by well  (remove the comma)
 status =  Corrected 01/25/2017
 ------------------------------------------------------------------------
 
@@ -1358,6 +2603,25 @@ Case 23614: 01/13/2017 dict=MW, L= , hw=अजस्र:, user=
 old = 
 new = 
 status =  Not enough information to correct,  01/25/2017
+------------------------------------------------------------------------
+
+Case 23613: 01/12/2017 dict=MW, L= 17018, hw=avakalpita, user=ejf
+old = SreRy'-Adi
+new = SreRy-Adi  (no avagraha)
+status =  Corrected 01/25/2017
+------------------------------------------------------------------------
+
+Case 23612: 01/11/2017 dict=MW, L= 178517, hw=rudra, user=ejf
+old = dru2 
+new = <hom>2</hom> dru
+comment = markup
+status =  Corrected 01/25/2017
+------------------------------------------------------------------------
+
+Case 23611: 01/09/2017 dict=MW, L= 58998, hw=kzapA, user=ejf
+old = for  1. ksk°
+new = for  1. ksh°
+status =  Corrected 01/25/2017
 ------------------------------------------------------------------------
 
 Case 23608: 01/06/2017 dict=MW, L= 166706, hw=mftyu, user=ejf
@@ -1393,13 +2657,13 @@ comment = Typo - missing comma
 status =  Corrected 01/05/2017
 ------------------------------------------------------------------------
 
-Case 23600: 12/22/2016 dict=MW, L= 000, hw=000, user=mccomas.taylor
+Case 23600: 12/22/2016 dict=MW, L= 000, hw=000, user=redacted-66a351e3
 old = Dear friends - I love MMW and use it all the time - what a great service to Sanskrit studies you have provided.  I have one minor frustration with the version I am using:  //www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2014/web/webtc2/index.php LB Why does it always default to 'Headword or Text'? Every time I open the page, I have to reset it to 'Headword only'. I am sure that I and other users would use 'Headword only' fare more frequently that the other option. Would you consider changing the default setting?  Thanks in advance - have a great Xmas and New Year.  Yours,  McComas
 new = 
 status =  01/05/2017 Posted to https://github.com/sanskrit-lexicon/MWS/issues/35
 ------------------------------------------------------------------------
 
-Case 23597: 12/20/2016 dict=MW, L= 52275, hw=कुमार, user=zaaf2
+Case 23597: 12/20/2016 dict=MW, L= 52275, hw=कुमार, user=redacted-9df5c454
 old = √ मृ२ ?
 new = √ मृ ?
 status =  Corrected 01/05/2017
@@ -1466,7 +2730,7 @@ new = 10th
 status =  Corrected 12/07/2016
 ------------------------------------------------------------------------
 
-Case 23578: 11/29/2016 dict=MW, L=75839 , hw=chAyA, user=geymonat
+Case 23578: 11/29/2016 dict=MW, L=75839 , hw=chAyA, user=redacted-3bea72ca
 old = the definition is incomplete.
 new = include the rest of the definition as in the scanned version
 comment = Incomplete entry
@@ -1479,19 +2743,19 @@ new = vitftIya
 status =  Corrected 12/07/2016
 ------------------------------------------------------------------------
 
-Case 23572: 11/13/2016 dict=MW, L= 137842, hw=प्रसाद, user=zaaf2
+Case 23572: 11/13/2016 dict=MW, L= 137842, hw=प्रसाद, user=redacted-9df5c454
 old = द्रिक्-प्°
 new = दृक्-प्°
 status =  Corrected 12/07/2016
 ------------------------------------------------------------------------
 
-Case 23568: 11/12/2016 dict=MW, L= 227087, hw=saṁ-skṛta, user=licai.haha2013
+Case 23568: 11/12/2016 dict=MW, L= 227087, hw=saṁ-skṛta, user=redacted-c70217a5
 old = p= 1121
 new = p= 1120
 status =  Corrected 12/07/2016
 ------------------------------------------------------------------------
 
-Case 23567: 11/09/2016 dict=MW, L= , hw=a, user=venkatasubramanyam45
+Case 23567: 11/09/2016 dict=MW, L= , hw=a, user=redacted-8cef4f35
 old = 
 new = 
 comment = MW 1899 version is not working offline.unable to open data.
@@ -1504,7 +2768,7 @@ new = pratīcī
 status =  Corrected 12/07/2016
 ------------------------------------------------------------------------
 
-Case 23563: 11/03/2016 dict=MW, L= 167498, hw=mekhalA, user=geymonat
+Case 23563: 11/03/2016 dict=MW, L= 167498, hw=mekhalA, user=redacted-3bea72ca
 old = cf. netamba
 new = nitamba
 status = Corrected 11/06/2016
@@ -1547,7 +2811,7 @@ comment = Typo (missing semicolon)
 status = Corrected 11/06/2016
 ------------------------------------------------------------------------
 
-Case 23552: 10/18/2016 dict=MW, L= , hw=gaja, user=philipp.a.maas
+Case 23552: 10/18/2016 dict=MW, L= , hw=gaja, user=redacted-11424f02
 old = 
 new = 
 comment = The online dictionary does not show any result for any Sanskrit word, although the spelling of the words is correct (e.g. gaja).
@@ -1560,7 +2824,7 @@ new = zaRmAsamaryAdayA
 status =  Corrected 10/16/2016
 ------------------------------------------------------------------------
 
-Case 23540: 10/10/2016 dict=MW, L= 97102, hw=dos, user=geymonat
+Case 23540: 10/10/2016 dict=MW, L= 97102, hw=dos, user=redacted-3bea72ca
 old = are
 new = arc
 status =  Corrected 10/16/2016
@@ -1594,14 +2858,14 @@ comment = Typo, l -> t
 status =  Corrected 10/16/2016
 ------------------------------------------------------------------------
 
-Case 23527: 09/17/2016 dict=MW, L= L=248388, hw=सुमित्र, user=zaaf2
+Case 23527: 09/17/2016 dict=MW, L= L=248388, hw=सुमित्र, user=redacted-9df5c454
 old = सुमित्र ... m. of one of the wives of दश-रथ
 new = सुमित्रा ... f. of one of the wives of दश-रथ
 comment = Typo (the error is repeated in the following lines 248389, 248390, which should be under सुमित्रा f.)
 status =  Corrected 10/16/2016
 ------------------------------------------------------------------------
 
-Case 23524: 09/09/2016 dict=MW, L=165082 , hw=मुच्, user=zaaf2
+Case 23524: 09/09/2016 dict=MW, L=165082 , hw=मुच्, user=redacted-9df5c454
 old = shoot at (" or upon "
 new = shoot ("at" or "upon "
 status = Corrected 09/16/2016
@@ -1651,32 +2915,32 @@ new = aor.3
 status =  Corrected 09/16/2016
 ------------------------------------------------------------------------
 
-Case 23505: 08/20/2016 dict=MW, L= 188709, hw=वसु 1, user=zaaf2
+Case 23505: 08/20/2016 dict=MW, L= 188709, hw=वसु 1, user=redacted-9df5c454
 old = द्यौs, " Heaven "
 new = द्यौस्, " Heaven "
 comment = Typo (द्यौस् is the irregular nominative sg. of द्यु)
 status = Corrected 08/22/2016
 ------------------------------------------------------------------------
 
-Case 23502: 08/18/2016 dict=MW, L= 233261, hw=samāsama, user=sjerjozha
+Case 23502: 08/18/2016 dict=MW, L= 233261, hw=samāsama, user=redacted-9976779a
 old = of equal and equal rank
 new = of equal and unequal rank
 status = Corrected 08/22/2016
 ------------------------------------------------------------------------
 
-Case 23499: 08/18/2016 dict=MW, L= 80510, hw=jñipsyamāna, user=sjerjozha
+Case 23499: 08/18/2016 dict=MW, L= 80510, hw=jñipsyamāna, user=redacted-a8669940
 old = jñipsyamāna
 new = jñīpsyamāna
 status = Corrected 08/22/2016
 ------------------------------------------------------------------------
 
-Case 23498: 08/18/2016 dict=MW, L= 167488, hw=mekhalā, user=sjerjozha
+Case 23498: 08/18/2016 dict=MW, L= 167488, hw=mekhalā, user=redacted-a8669940
 old = worm
 new = worn
 status = Corrected 08/22/2016
 ------------------------------------------------------------------------
 
-Case 23484: 08/11/2016 dict=MW, L=168253, hw=मैथिली, user=zaaf2
+Case 23484: 08/11/2016 dict=MW, L=168253, hw=मैथिली, user=redacted-9df5c454
 old = daughter of जनक, king of मैथिली
 new = daughter of जनक, king of  मिथिला 
 status =  Corrected 08/14/2016
@@ -1755,7 +3019,7 @@ new = sAmpratam,  also H1C instead of H1a
 status =  Corrected 08/14/2016
 ------------------------------------------------------------------------
 
-Case 23472: 08/05/2016 dict=MW, L=222334, hw=श्रद्धा c, user=zaaf2
+Case 23472: 08/05/2016 dict=MW, L=222334, hw=श्रद्धा c, user=redacted-9df5c454
 old = °श्रद्धया ind. 
 new = श्रद्धया ind. 
 status =  Corrected 08/14/2016
@@ -1953,7 +3217,7 @@ new = muKAzWIla
 status =  Corrected 07/27/2016
 ------------------------------------------------------------------------
 
-Case 23429: 07/11/2016 dict=MW, L=126677 , hw=pulakodbheda, user=geymonat
+Case 23429: 07/11/2016 dict=MW, L=126677 , hw=pulakodbheda, user=redacted-3bea72ca
 old =  = °kA*dgama
 new =  = °ko*dgama
 comment = Typo (long A should be corrected with o)
@@ -1966,32 +3230,32 @@ new =
 status =  07/27/2016. Insufficient information to correct
 ------------------------------------------------------------------------
 
-Case 23419: 07/02/2016 dict=MW, L= sanskrit, hw=pureeshak, user=savithaa
+Case 23419: 07/02/2016 dict=MW, L= sanskrit, hw=pureeshak, user=redacted-85f372a6
 old = pureeshak is spelt as puraehasak
 new = pureeshaka is the correct word in sanskrit
 status =  07/28/2016. Cannot find this. Sent email, but still no luck.
 ------------------------------------------------------------------------
 
-Case 23417: 06/30/2016 dict=MW, L= L=88580, hw=त्रित, user=youngsinn.sohn
+Case 23417: 06/30/2016 dict=MW, L= L=88580, hw=त्रित, user=redacted-5c5dc523
 old = in epic legends [MBh.  ix, xii f.] एकत, द्वित, and त्वाष्ट्र are described as 3 brothers, sons of गौतम or of प्रजा-पति or ब्रह्मा ; elsewhere त्वाष्ट्र is one of the 12 sons of मनु चाक्षुष by नड्वला BhP.  iv, 13, 16 ; cf. त्रैतन ; Zd. Thrita ; Τρίτων, τριτο-γενής, &c ) 
 new = in epic legends [MBh.  ix, xii f.] एकत, द्वित, and  त्रित are described as 3 brothers, sons of गौतम or of प्रजा-पति or ब्रह्मा ; elsewhere त्रित is one of the 12 sons of मनु चाक्षुष by नड्वला BhP.  iv, 13, 16 ; cf. त्रैतन ; Zd. Thrita ; Τρίτων, τριτο-γενής, &c ) 
 comment = Digitizing error: in the explanation, both त्वाष्ट्र should be changed to त्रित as I corrected in the "What is the correction?"
 status =  Corrected 07/05/2016
 ------------------------------------------------------------------------
 
-Case 23413: 06/26/2016 dict=MW, L= 50471, hw=कियत्, user=zaaf2
+Case 23413: 06/26/2016 dict=MW, L= 50471, hw=कियत्, user=redacted-9df5c454
 old = तेन कियान् अर्थह्
 new = तेन कियान् अर्थः
 status =  Corrected 07/05/2016
 ------------------------------------------------------------------------
 
-Case 23412: 06/26/2016 dict=MW, L= 241632, hw=साधु, user=zaaf2
+Case 23412: 06/26/2016 dict=MW, L= 241632, hw=साधु, user=redacted-9df5c454
 old = साधु : m. a saintly woman W. 
 new = साध्वी f. a saintly woman W. 
 status =  Corrected 07/05/2016
 ------------------------------------------------------------------------
 
-Case 23409: 06/18/2016 dict=MW, L= L=8560, hw=अन्य, user=youngsinn.sohn
+Case 23409: 06/18/2016 dict=MW, L= L=8560, hw=अन्य, user=redacted-5c5dc523
 old = (3) n. inexhaustibleness (as of the milk of cows) AV.  xii, 1, 4 (cf. अ॑न्या.).
 new = (3), अम् , n. inexhaustibleness (as of the milk of cows) AV.  xii, 1, 4 (cf. अ॑न्या.).
 comment = a missing word, digitization error
@@ -2005,14 +3269,14 @@ comment = three semi-colon ( ; ) were missing
 status =  Corrected 07/05/2016
 ------------------------------------------------------------------------
 
-Case 23388: 06/15/2016 dict=MW, L= 82917, hw=tamAla, user=geymonat
+Case 23388: 06/15/2016 dict=MW, L= 82917, hw=tamAla, user=redacted-3bea72ca
 old = There is a problem with the work given as the source (SikshAp) of the meaning tobacco, which is absent from the  window with MW List of Works and Authors as quoted in the electronic version (i.e. in the window opening when one clicks on the name of the source or author)
 new = Add zikshAp in the MW list of Works and Authors. LB N.B. Looking closely at the list given in the window and the list in the printed version, I have noticed few awkward things such as sources missing, sources given twice for no apparent reason, sources given not in any alphabetical order and sources missing completely from the list
 comment = Add zikshAp. in the MW List of Works and Authors and re-check the whole list in order to have it corresponding to the printed version
 status =  Corrected 07/05/2016 (corrected linkmwauthorities_init.txt)
 ------------------------------------------------------------------------
 
-Case 23387: 06/15/2016 dict=MW, L=162230, hw=मातुलुङ्ग, user=thaipoet
+Case 23387: 06/15/2016 dict=MW, L=162230, hw=मातुलुङ्ग, user=redacted-729a7f37
 old = 
 new = it seems shorter 
 status =  Corrected 07/05/2016  (Nothing to do)
@@ -2340,7 +3604,7 @@ comment = typo  refactor key2
 status =  Corrected 06/08/2016
 ------------------------------------------------------------------------
 
-Case 22718: 05/24/2016 dict=MW, L= 93405, hw=duHkham, user=geymonat
+Case 22718: 05/24/2016 dict=MW, L= 93405, hw=duHkham, user=redacted-3bea72ca
 old = at 
 new = At 
 comment = typing error in a variant of duHkham given into parenthesis that is referred to as if ending in at See page 483 of the scan
@@ -2353,14 +3617,14 @@ new = practicable, feasible, AV.
 status =  Corrected 06/06/2016
 ------------------------------------------------------------------------
 
-Case 22710: 05/17/2016 dict=MW, L= L=1698, hw=अङ्गिरस्वत्, user=youngsinn.sohn
+Case 22710: 05/17/2016 dict=MW, L= L=1698, hw=अङ्गिरस्वत्, user=redacted-5c5dc523
 old = ind. like अङ्गिरस् RV.  VS.  ? 
 new = ind. like अङ्गिरस् RV.  VS. 
 comment = unnecessary question mark.  LB Digitization error.
 status =  Corrected 06/06/2016
 ------------------------------------------------------------------------
 
-Case 22707: 05/15/2016 dict=MW, L= 122374, hw=pAyasa, user=thomaskintaert
+Case 22707: 05/15/2016 dict=MW, L= 122374, hw=pAyasa, user=redacted-48801ecd
 old = made (3 times; in the original: m°)
 new = milk
 comment = wrong resolution of abbreviation
@@ -2447,14 +3711,14 @@ new = `नग' should be `नाग'
 status =  Corrected 05/04/2016
 ------------------------------------------------------------------------
 
-Case 21904: 04/26/2016 dict=MW, L= 92229, hw= दिव्, user=vaibhav.niku
+Case 21904: 04/26/2016 dict=MW, L= 92229, hw= दिव्, user=redacted-a6fd6967
 old = to shine, be bright [Zd. di1v ; (?) Lit. द्य्वस्] BhP.  iii, 20, 22  ; 
 new = Should the `di1v' have been converted into a link?
 comment = probably link error
 status =  05/04/2016. Cannot correct now.
 ------------------------------------------------------------------------
 
-Case 21902: 04/26/2016 dict=MW, L= 216623, hw=शिखण्डिन्, user=vaibhav.niku
+Case 21902: 04/26/2016 dict=MW, L= 216623, hw=शिखण्डिन्, user=redacted-a6fd6967
 old = (H2B) शिखण्डिन् [p= 1070,2] [L=216623]   m. of the wite of अन्तर्धान Hariv.  Pur.  
 new = `wite' should be `wife'
 status =  Corrected 05/04/2016
@@ -2466,7 +3730,7 @@ new = jIhiMsIH
 status =  Corrected 05/04/2016
 ------------------------------------------------------------------------
 
-Case 21899: 04/24/2016 dict=MW, L= L=120431, hw=पवितृ , user=youngsinn.sohn
+Case 21899: 04/24/2016 dict=MW, L= L=120431, hw=पवितृ , user=redacted-5c5dc523
 old = (cf. पैवीतृ).
 new = (cf. पवीतृ).
 comment = Digitization error
@@ -2534,7 +3798,7 @@ new =
 status =  Corrected 04/14/2016. Nothing to do. Insufficient information
 ------------------------------------------------------------------------
 
-Case 20939: 04/10/2016 dict=MW, L= 253659.02, hw=सौम्य, user=youngsinn.sohn
+Case 20939: 04/10/2016 dict=MW, L= 253659.02, hw=सौम्य, user=redacted-5c5dc523
 old = cool and moist (opp. to अग्नेय, " hot and dry ") Br.  Hariv.  Suṡr.  
 new = cool and moist (opp. to आग्नेय, "hot and dry") Br.  Hariv.  Suṡr.  
 status =  Corrected 04/14/2016.
@@ -2546,7 +3810,7 @@ new = patanaSIla
 status =  Corrected 04/14/2016.
 ------------------------------------------------------------------------
 
-Case 18081: 04/02/2016 dict=MW, L= 252524, hw=so, user=geymonat
+Case 18081: 04/02/2016 dict=MW, L= 252524, hw=so, user=redacted-3bea72ca
 old = I wonder why not to put the link to Whitney roots sA, si (p.185 of Whitney Roots Scan)
 new = Add the usual  Whitney Roots Link pointing to sA, si found on p.185 of Whitney Roots Scan
 comment = Absence of link to Whitney Roots that might give the impression that Whitney does not include such an important (even though found only with prefixes) root in his work, something obviously impossible.
@@ -2560,7 +3824,7 @@ comment = Wrong page
 status =  Corrected 04/14/2016
 ------------------------------------------------------------------------
 
-Case 18075: 03/26/2016 dict=MW, L=204702, hw=vṛddhasena, user=kgd03011
+Case 18075: 03/26/2016 dict=MW, L=204702, hw=vṛddhasena, user=redacted-9c0a2b89
 old = hearing large missiles
 new = bearing large missiles
 comment = scan error: erroneous substitution of "h" for "b"
@@ -2651,7 +3915,7 @@ comment = typo  not sure why text shows (is) in the adjective form.
 status =  Corrected 03/17/2016
 ------------------------------------------------------------------------
 
-Case 17958: 03/16/2016 dict=MW, L= 40961, hw=औदीच्य, user=zaaf2
+Case 17958: 03/16/2016 dict=MW, L= 40961, hw=औदीच्य, user=redacted-9df5c454
 old = mfn. (fr. उदीची f. of 2. उदङ्च्)
 new = mfn. (fr. उदीची f. of 2. उदञ्च्)
 comment = Factual error.
@@ -2664,14 +3928,14 @@ new = jaGanye, ind.
 status =  Corrected 03/17/2016
 ------------------------------------------------------------------------
 
-Case 17892: 02/25/2016 dict=MW, L= ?, hw=hiranyagarbha, user=leofacq3
+Case 17892: 02/25/2016 dict=MW, L= ?, hw=hiranyagarbha, user=redacted-b8a46326
 old = hiranyagarbha
 new = 
 comment = "Not Found" (is that possible?)
 status =  03/17/2016. No correction needed. This is a question.
 ------------------------------------------------------------------------
 
-Case 17891: 02/23/2016 dict=MW, L= 114721, hw=पतंग, user=youngsinn.sohn
+Case 17891: 02/23/2016 dict=MW, L= 114721, hw=पतंग, user=redacted-5c5dc523
 old = N. of the author of RV.  x, 17 and of this hymn itself ṠāṅkhBr
 new = N. of the author of RV.  x, 177 and of this hymn itself ṠāṅkhBr
 status =  Corrected 03/17/2016
@@ -4049,7 +5313,7 @@ comment = Typo, markup
 status =  Corrected 02/05/2016
 ------------------------------------------------------------------------
 
-Case 17675: 01/28/2016 dict=MW, L= 252617, hw=sodyoga, user=geymonat
+Case 17675: 01/28/2016 dict=MW, L= 252617, hw=sodyoga, user=redacted-3bea72ca
 old = A comma is missing between the first two definitions (i.e. between making active exertion and energetic)
 new = making active exertion, energetic,...
 status =  Corrected 02/05/2016
@@ -4125,39 +5389,39 @@ comment = typo eC
 status =  Corrected 01/22/2016
 ------------------------------------------------------------------------
 
-Case 15432: 01/12/2016 dict=MW, L= 105369, hw=nāḍiṁdhama, user=gaiapintucci
+Case 15432: 01/12/2016 dict=MW, L= 105369, hw=nāḍiṁdhama, user=redacted-31bb94a9
 old = pāñca. janya-nāḍiṁ-dh
 new = pāñca-janya-nāḍiṁ-dh
 comment = Punctuation
 status =  Corrected 02/05/2016
 ------------------------------------------------------------------------
 
-Case 15091: 01/07/2016 dict=MW, L= L=237163, hw=sam-mārga, user=theunborn
+Case 15091: 01/07/2016 dict=MW, L= L=237163, hw=sam-mārga, user=redacted-d167c6ed
 old = sam-mārga should be sam-mārja
 new = The root of the word is specified as "sam- √mṛj" so the word should be sam-mārja 
 comment = Typo  (I looked up the MW pdf itself and I clearly see as a typo in the print copy going back years. This is not error due to digitization!)
 status =  01/10/2016 . Judged not to change. See https://github.com/sanskrit-lexicon/CORRECTIONS/issues/238
 ------------------------------------------------------------------------
 
-Case 15090: 01/07/2016 dict=MW, L= 58307, hw=क्रोश, user=youngsinn.sohn
+Case 15090: 01/07/2016 dict=MW, L= 58307, hw=क्रोश, user=redacted-5c5dc523
 old = 1÷4 योजन ; according to others = 2000 दण्डs = 8000 हस्तs = 1÷2
 new = 1/4 योजन ; according to others = 2000 दण्डs = 8000 हस्तs = 1/2
 status =  01/09/2016 Changed disp.php for "fs" to "/"
 ------------------------------------------------------------------------
 
-Case 15088: 01/06/2016 dict=MW, L= 172747, hw=योजन, user=youngsinn.sohn
+Case 15088: 01/06/2016 dict=MW, L= 172747, hw=योजन, user=redacted-5c5dc523
 old = according to other calculations = 2 1÷2 English miles
 new = according to other calculations = 2 1/2 English miles
 status =  01/09/2016 Changed disp.php for "fs" to "/"
 ------------------------------------------------------------------------
 
-Case 12537: 01/04/2016 dict=MW, L= 81344, hw=डमरु, user=youngsinn.sohn
+Case 12537: 01/04/2016 dict=MW, L= 81344, hw=डमरु, user=redacted-5c5dc523
 old = m. (L. )a sacred drum, shaped like an hour, glass,...
 new = m. (L. )a sacred drum, shaped like an hourglass,
 status =  Corrected 01/10/2016
 ------------------------------------------------------------------------
 
-Case 11543: 01/01/2016 dict=MW, L= 237500, hw=सरमा, user=youngsinn.sohn
+Case 11543: 01/01/2016 dict=MW, L= 237500, hw=सरमा, user=redacted-5c5dc523
 old = ... and called in MBh.  i, 671 देव-शुनी in the RV.  said to have gone in search of and recovered the cows stolen by the पणिs ; ...
 new = ... and called in MBh.  i, 671 देव-शुनी ; in the RV.  said to have gone in search of and recovered the cows stolen by the पणिs ; ...
 status =  Corrected 01/10/2016
@@ -4250,14 +5514,14 @@ comment = typo
 status =  Corrected 12/16/2015
 ------------------------------------------------------------------------
 
-Case 6028: 12/12/2015 dict=MW, L= Itrans, hw=patat, user=vlad
+Case 6028: 12/12/2015 dict=MW, L= Itrans, hw=patat, user=redacted-99847de3
 old = patat patatau patataH LB patataM patatau patataH
 new = patan patantau patantaH LB patantam patantau patataH
 comment = Grammar
 status =  12/15/2015. Cannot correct now. Made not for inflected forms.
 ------------------------------------------------------------------------
 
-Case 6027: 12/12/2015 dict=MW, L= Itrans, hw=patat, user=vlad
+Case 6027: 12/12/2015 dict=MW, L= Itrans, hw=patat, user=redacted-99847de3
 old = patat patatau patataH LB patataM patatau patataH
 new = patan patantau patantaH LB patantam patantau patataH
 comment = Grammar
@@ -4289,13 +5553,13 @@ new = CinnABra
 status = Corrected 12/15/2015
 ------------------------------------------------------------------------
 
-Case 6003: 12/08/2015 dict=MW, L= 3154, hw=अतिरात्र , user=youngsinn.sohn
+Case 6003: 12/08/2015 dict=MW, L= 3154, hw=अतिरात्र , user=redacted-5c5dc523
 old = m. an optional pan of the ज्योतिष्टोम sacrifice  LB Here the word "pan"- is a typo
 new = it should read "part" instead of "pan"
 status =  Corrected 12/08/2015
 ------------------------------------------------------------------------
 
-Case 5988: 12/07/2015 dict=MW, L=204858.1, hw=वृष्, user=zaaf2
+Case 5988: 12/07/2015 dict=MW, L=204858.1, hw=वृष्, user=redacted-9df5c454
 old = [cf. Gaelic पस्, a shower]
 new = [cf. Gaelic pas, a shower]
 status =  Corrected 12/07/2015
@@ -4553,25 +5817,25 @@ comment = Typo and markup
 status =  Corrected 12/03/2015
 ------------------------------------------------------------------------
 
-Case 5848: 11/29/2015 dict=MW, L=124422 , hw=piz, user=geymonat
+Case 5848: 11/29/2015 dict=MW, L=124422 , hw=piz, user=redacted-3bea72ca
 old = The link to Whitney roots is given as piS
 new = The link to Whitney roots should be piz
 status = 12/03/2015 Not an error. Bug in display program
 ------------------------------------------------------------------------
 
-Case 5847: 11/29/2015 dict=MW, L=124541 , hw=piS, user=geymonat
+Case 5847: 11/29/2015 dict=MW, L=124541 , hw=piS, user=redacted-3bea72ca
 old = link to Whitney roots given as piz
 new = link to Whitney roots should be piS
 status = 12/03/2015 Not an error. Bug in display program
 ------------------------------------------------------------------------
 
-Case 5846: 11/29/2015 dict=MW, L= 251924, hw=sRj, user=geymonat
+Case 5846: 11/29/2015 dict=MW, L= 251924, hw=sRj, user=redacted-3bea72ca
 old = the link to Whitney roots is given as sfj
 new = the link to Whitney roots should be sRj 
 status = 12/03/2015 Bug in display program
 ------------------------------------------------------------------------
 
-Case 5402: 11/26/2015 dict=MW, L= 122432, hw=पारमिता, user=zaaf2
+Case 5402: 11/26/2015 dict=MW, L= 122432, hw=पारमिता, user=redacted-9df5c454
 old = leading to the oppositive shore
 new = leading to the opposite shore
 status =  Corrected 12/03/2015
@@ -5108,7 +6372,7 @@ comment = print error
 status =  Corrected 10/20/2015
 ------------------------------------------------------------------------
 
-Case 5061: 10/20/2015 dict=MW, L=196855 and 196856, hw=विनश्, user=zaaf2
+Case 5061: 10/20/2015 dict=MW, L=196855 and 196856, hw=विनश्, user=redacted-9df5c454
 old = वि- √ नश् a  वि- √ नश् b
 new = वि- √ नश् 1 वि- √ नश् 2
 comment = Typo. The index numbers 1 and 2 refer to the different roots नश् 1 [p= 531] and  नश् 2 [p= 532]. It is confusing to use two kinds of indexing (a/b and 1/2). The system used by the author should be preserved consistently throughout the dictionary.
@@ -5122,7 +6386,7 @@ comment = Markup
 status =  Corrected 10/21/2015
 ------------------------------------------------------------------------
 
-Case 5057: 10/12/2015 dict=MW, L=97031, hw=दोष 2, user=zaaf2
+Case 5057: 10/12/2015 dict=MW, L=97031, hw=दोष 2, user=redacted-9df5c454
 old = and श्लेष्मन्, 1 
 new = and श्लेष्मन्
 status =  Corrected 10/21/2015
@@ -5135,7 +6399,7 @@ comment = markup
 status =  NO CHANGE 10/21/2015
 ------------------------------------------------------------------------
 
-Case 5055: 10/6/2015 dict=MW, L= , hw=all, user=prajnapti
+Case 5055: 10/6/2015 dict=MW, L= , hw=all, user=redacted-5aea78f6
 old = today a global problem. I type a search term, get a list in the box on the left, but clicking any of them does NOT bring up definitions, only "(Hx)  no data for key1="
 new = Something needs to reconnect the word list with the definitions
 comment = internal site malfunction
@@ -5188,7 +6452,7 @@ comment = Typo. Note also change for L=91573.1
 status =  Corrected 10/06/2015
 ------------------------------------------------------------------------
 
-Case 5047: 10/2/2015 dict=MW, L=124945, hw=pIvara, user=das.jIva
+Case 5047: 10/2/2015 dict=MW, L=124945, hw=pIvara, user=redacted-003343b5
 old = m. N. of a daughter of the गन्धर्व हुहु Kathās.
 new = pIvarA - f. - N. of a daughter of the गन्धर्व हुहु Kathās.00
 comment = missed the change of gender
@@ -5227,7 +6491,7 @@ new = sutArA f.
 status =  Corrected 09/27/2015
 ------------------------------------------------------------------------
 
-Case 5040: 9/26/2015 dict=MW, L=15848, hw=अर्थ, user=zaaf2
+Case 5040: 9/26/2015 dict=MW, L=15848, hw=अर्थ, user=redacted-9df5c454
 old = son of धर्म arid बुद्धि
 new = son of धर्म and बुद्धि
 status =  Corrected 09/27/2015
@@ -5448,74 +6712,74 @@ comment = markup
 status = : Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 5002: 9/18/2015 dict=MW, L=246569, hw=sudarSana, user=tanuja
+Case 5002: 9/18/2015 dict=MW, L=246569, hw=sudarSana, user=redacted-d7c89b41
 old = One entry is missing after this
 new = (I) name of Indra's city 
 comment = entry missing. Please complete the entry. I did not type the whole entry in MW
 status =  Corrected 09/19/2015 (not a data error, maybe display confusion).
 ------------------------------------------------------------------------
 
-Case 5001: 9/18/2015 dict=MW, L=246569, hw=sudarSana, user=tanuja
+Case 5001: 9/18/2015 dict=MW, L=246569, hw=sudarSana, user=redacted-d7c89b41
 old = m. 
 new = f. sudarSanA 
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 5000: 9/18/2015 dict=MW, L=246568, hw=sudarSana, user=tanuja
+Case 5000: 9/18/2015 dict=MW, L=246568, hw=sudarSana, user=redacted-d7c89b41
 old = m. 
 new = f. sudarSanA 
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 4999: 9/18/2015 dict=MW, L=246567, hw=sudarSana, user=tanuja
+Case 4999: 9/18/2015 dict=MW, L=246567, hw=sudarSana, user=redacted-d7c89b41
 old = m. 
 new = f. sudarSanA 
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 4998: 9/18/2015 dict=MW, L=246566, hw=sudarSana, user=tanuja
+Case 4998: 9/18/2015 dict=MW, L=246566, hw=sudarSana, user=redacted-d7c89b41
 old = m. 
 new = f. sudarSanA 
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 4997: 9/18/2015 dict=MW, L=246565, hw=sudarSana, user=tanuja
+Case 4997: 9/18/2015 dict=MW, L=246565, hw=sudarSana, user=redacted-d7c89b41
 old = m. 
 new = f. sudarSanA 
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 4996: 9/18/2015 dict=MW, L=246563, hw=sudarSana, user=tanuja
+Case 4996: 9/18/2015 dict=MW, L=246563, hw=sudarSana, user=redacted-d7c89b41
 old = m. 
 new = f. sudarSanA 
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 4995: 9/18/2015 dict=MW, L=246564, hw=sudarSana, user=tanuja
+Case 4995: 9/18/2015 dict=MW, L=246564, hw=sudarSana, user=redacted-d7c89b41
 old = m. 
 new = f. sudarSanA 
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 4994: 9/18/2015 dict=MW, L=246562, hw=sudarSana, user=tanuja
+Case 4994: 9/18/2015 dict=MW, L=246562, hw=sudarSana, user=redacted-d7c89b41
 old = m. 
 new = f. sudarSanA 
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 4993: 9/18/2015 dict=MW, L=246561, hw=sudarSana, user=tanuja
+Case 4993: 9/18/2015 dict=MW, L=246561, hw=sudarSana, user=redacted-d7c89b41
 old = m. 
 new = f. sudarSanA 
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 4992: 9/18/2015 dict=MW, L=246560, hw=sudarSana, user=tanuja
+Case 4992: 9/18/2015 dict=MW, L=246560, hw=sudarSana, user=redacted-d7c89b41
 old = m. 
 new = f. sudarSanA 
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 4991: 9/18/2015 dict=MW, L=246559, hw=sudarSana, user=tanuja
+Case 4991: 9/18/2015 dict=MW, L=246559, hw=sudarSana, user=redacted-d7c89b41
 old = m. 
 new = f. sudarSanA 
 status =  Corrected 09/19/2015
@@ -5528,40 +6792,40 @@ comment = markup
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 4989: 9/18/2015 dict=MW, L=235222, hw=samudra, user=prasad.suchitra
+Case 4989: 9/18/2015 dict=MW, L=235222, hw=samudra, user=redacted-c00e4230
 old = when the 7 planets are situated in the and, 4th
 new = when the 7 planets are situated in the 2nd, 4th
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 4988: 9/18/2015 dict=MW, L=171002, hw=यस्, user=zaaf2
+Case 4988: 9/18/2015 dict=MW, L=171002, hw=यस्, user=redacted-9df5c454
 old = या*स्यति
 new = य॑स्यति
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 4985: 9/14/2015 dict=MW, L=NA, hw=lapsye, user=ravikanth.kandula
+Case 4985: 9/14/2015 dict=MW, L=NA, hw=lapsye, user=redacted-1c73ec0b; 10/21/2015 Posted as an issue to https
 old = RE Inflected forms V1: fut-m appears incorrectly hyperlinked to page 298, item 468 (lut, first future) of KALE's book.  Also, search for the word in the inflected form lookup does not show the table for conditional (lRi~N); page 300, item 479. 
 new = fut-m perhaps needs to be hyperlinked to page 300, item 478 (lRit, second future).  The system provides multiple matches when they exist Here, the word searched (lapsye)  occurrs in both first future and conditional 1S.
 comment = 
 status = //github.com/funderburkjim/elispsanskrit/issues/1
 ------------------------------------------------------------------------
 
-Case 4983: 9/14/2015 dict=MW, L=16830, hw=अल्प, user=zaaf2
+Case 4983: 9/14/2015 dict=MW, L=16830, hw=अल्प, user=redacted-9df5c454
 old = (in comp. with a past Pass. p.) ii, 1, 39 and vi, 3, 2.
 new = [This should appear under अल्पात् L=16829]
 comment = Wrong heading
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 4982: 9/14/2015 dict=MW, L=16828, hw=अल्प, user=zaaf2
+Case 4982: 9/14/2015 dict=MW, L=16828, hw=अल्प, user=redacted-9df5c454
 old = mf(आ)n. easily R.  iv, 32, 7
 new = easily R.  iv, 32, 7
 comment = This should appear under अल्पेन [L=16827] 
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 4981: 9/14/2015 dict=MW, L=105511, hw=नाना, user=zaaf2
+Case 4981: 9/14/2015 dict=MW, L=105511, hw=नाना, user=redacted-9df5c454
 old = the Universe is not distinct from शम्भुना
 new = the Universe is not distinct from शम्भु
 comment = This is not properly an error, but as it is the rendering in English of the abbreviation Śº (in the printed edition), the name  शम्भु should appear in the nominative, not in the dative (शम्भुना)
@@ -5627,39 +6891,39 @@ new = towards any one  (remove comma)
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 4951: 9/4/2015 dict=MW, L=214649.1, hw=Sas, user=tanuja
+Case 4951: 9/4/2015 dict=MW, L=214649.1, hw=Sas, user=redacted-d7c89b41
 old = ib. v, 1, 42
 new = ib. v, 4, 42
 comment = Factual
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 4949: 9/2/2015 dict=MW, L=48545, hw=कारणा, user=zaaf2
+Case 4949: 9/2/2015 dict=MW, L=48545, hw=कारणा, user=redacted-9df5c454
 old = [कारणात्, from some cause or reason, Rprāt.  iii, 13 Mn.  viii, 355 ; कस्मात् कारणात्, from what cause? मम-कारणात्, for my sake R.  &c ; अ-कारणेन, without a reason Yājñ.  ii, 234 ; येन कारणेन, because ; यस्मिन् कारणे, from which motive, wherefore.]
 new = I think this should appear under कारण 1 n. ― This kind of problem results from the fact that in this new version of the dictionary (contrary to the printed edition and to former digital versions) the feminine and other forms of the same word are shown as separate entries, as if it were unconnected with the headword. I think this unjustifiable and misleading, first because it does not render the original structure of the article as in the printed edition (and surely the author had good reasons for that); secondly because it does not enhance the accessibility, since in reading and in research it is useful to have at a glance the full range of forms and meanings a word has acquired throughout its history, without having to do another search in the sidebar to see if there are other forms of the same word. Of course it is only my personal opinion. I only think the former synoptic display method better, and less prone to this kind of inconsistency or error, as here.  Thank you.
 comment = Article structure
 status =  Corrected 9/03/2015
 ------------------------------------------------------------------------
 
-Case 4948: 9/1/2015 dict=MW, L=164094, hw=मिक्ष्, user=zaaf2
+Case 4948: 9/1/2015 dict=MW, L=164094, hw=मिक्ष्, user=redacted-9df5c454
 old = Caus. मेर्क्षयति
 new = Caus. मेक्षयति
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 4947: 9/1/2015 dict=MW, L=164094, hw=मिक्ष्, user=zaaf2
+Case 4947: 9/1/2015 dict=MW, L=164094, hw=मिक्ष्, user=redacted-9df5c454
 old = A. intrans.
 new = A1. intrans.
 status =  Corrected 09/19/2015
 ------------------------------------------------------------------------
 
-Case 4946: 8/26/2015 dict=MW, L=58603, hw=क्लिश्, user=zaaf2
+Case 4946: 8/26/2015 dict=MW, L=58603, hw=क्लिश्, user=redacted-9df5c454
 old = cl.4 P. क्लिश्जति
 new = cl.4 P. क्लिश्यति
 status = : Corrected 08/29/2015 (duplicate)
 ------------------------------------------------------------------------
 
-Case 4945: 8/24/2015 dict=MW, L=123, hw=settings, user=bille.lu
+Case 4945: 8/24/2015 dict=MW, L=123, hw=settings, user=redacted-10a0dc5f
 old = I don´t know what you mean by typo
 new = 
 comment = I can´t set my preferences, which is to have output in devanagari unicode, have to set it every time, maybe no big deal, but would be nice to be able to have my own pref.
@@ -5672,61 +6936,61 @@ new = Gautama  (expansion of abreviated form 'G.')
 status =  Corrected 08/29/2015
 ------------------------------------------------------------------------
 
-Case 4941: 8/21/2015 dict=MW, L=30000.5, hw=उ 3, user=zaaf2
+Case 4941: 8/21/2015 dict=MW, L=30000.5, hw=उ 3, user=redacted-9df5c454
 old = as, well - as.
 new = as well - as.
 status =  Corrected 08/29/2015
 ------------------------------------------------------------------------
 
-Case 4940: 8/20/2015 dict=MW, L=16088, hw=अर्थीय, user=zaaf2
+Case 4940: 8/20/2015 dict=MW, L=16088, hw=अर्थीय, user=redacted-9df5c454
 old = relating to (cf. एवम्-अर्थीय अन्द् तद्-अर्थीय).
 new = relating to (cf. एवम्-अर्थीय and तद्-अर्थीय).
 status =  Corrected 08/29/2015
 ------------------------------------------------------------------------
 
-Case 4938: 8/17/2015 dict=MW, L=58603, hw=क्लिश्, user=zaaf2
+Case 4938: 8/17/2015 dict=MW, L=58603, hw=क्लिश्, user=redacted-9df5c454
 old = cl.4 P. क्लिश्जति
 new = cl.4 P. क्लिश्यति
 status =  Corrected 08/29/2015
 ------------------------------------------------------------------------
 
-Case 4936: 8/14/2015 dict=MW, L=66009, hw=गुरु, user=zaaf2
+Case 4936: 8/14/2015 dict=MW, L=66009, hw=गुरु, user=redacted-9df5c454
 old = m. a honorific appellation of a preceptor (whose N. is also put in the pl.)
 new = m. pl. a honorific appellation of a preceptor (whose N. is also put in the pl.)
 status =  Corrected 08/29/2015
 ------------------------------------------------------------------------
 
-Case 4935: 8/12/2015 dict=MW, L=262548, hw=हीन, user=zaaf2
+Case 4935: 8/12/2015 dict=MW, L=262548, hw=हीन, user=redacted-9df5c454
 old = आहूस-प्रपला*यिन्
 new = आहूत-प्रपला*यिन्
 status =  Corrected 08/29/2015
 ------------------------------------------------------------------------
 
-Case 4932: 8/8/2015 dict=MW, L=635, hw=अक्षि, user=youngsinn.sohn
+Case 4932: 8/8/2015 dict=MW, L=635, hw=अक्षि, user=redacted-5c5dc523
 old = (H1B) अ॑क्षि॑ 
 new = (H1B) अ॑क्षी॑
 status =  Corrected 08/29/2015
 ------------------------------------------------------------------------
 
-Case 4931: 8/2/2015 dict=MW, L=84015, 84016, 84017, hw=तामस, user=zaaf2
+Case 4931: 8/2/2015 dict=MW, L=84015, 84016, 84017, hw=तामस, user=redacted-9df5c454
 old = n. sleep L. n. दुर्गा L. n. N. of a river MBh.  vi, 339.
 new = [these meanings should appear under the f. तामसी]
 status =  Corrected 08/02/2015
 ------------------------------------------------------------------------
 
-Case 4930: 8/1/2015 dict=MW, L=88580, hw=trita, user=James_FItzgerald
+Case 4930: 8/1/2015 dict=MW, L=88580, hw=trita, user=redacted-83421a0a
 old = The original article's T˚ has been erroneously expanded several times here into Tvāṣṭra.
 new = The correct expansion is Trita
 status =  Corrected 08/02/2015
 ------------------------------------------------------------------------
 
-Case 4929: 8/1/2015 dict=MW, L=184615, hw=वच्, user=zaaf2
+Case 4929: 8/1/2015 dict=MW, L=184615, hw=वच्, user=redacted-9df5c454
 old = " to name, call " A1. with nom ; " one's self "
 new = " to name, call ", A1. with nom. " one's self "
 status =  Corrected 08/02/2015
 ------------------------------------------------------------------------
 
-Case 4927: 7/30/2015 dict=MW, L= 223733 and 223734, hw=श्रेयस्, user=zaaf2
+Case 4927: 7/30/2015 dict=MW, L= 223733 and 223734, hw=श्रेयस्, user=redacted-9df5c454
 old = m. 
 new = n.
 status =  Corrected 08/02/2015
@@ -5738,13 +7002,13 @@ new = a long vowel
 status =  Corrected 08/02/2015
 ------------------------------------------------------------------------
 
-Case 4925: 7/28/2015 dict=MW, L=261584, hw=हारियोजन, user=youngsinn.sohn
+Case 4925: 7/28/2015 dict=MW, L=261584, hw=हारियोजन, user=redacted-5c5dc523
 old = m. a partic. सोमgraga
 new = m. a partic. सोम graha
 status =  Corrected 08/02/2015
 ------------------------------------------------------------------------
 
-Case 4921: 7/14/2015 dict=MW, L=59274, hw=क्षय, user=zaaf2
+Case 4921: 7/14/2015 dict=MW, L=59274, hw=क्षय, user=redacted-9df5c454
 old = राथ-
 new = र॑थ-
 status =  Corrected 08/02/2015
@@ -5757,58 +7021,58 @@ comment = incorrect link
 status =  Corrected 08/02/2015
 ------------------------------------------------------------------------
 
-Case 4919: 7/11/2015 dict=MW, L=150361, hw=bhAvanA, user=geymonat
+Case 4919: 7/11/2015 dict=MW, L=150361, hw=bhAvanA, user=redacted-3bea72ca
 old = The electronic version is somewhat misleading as it splits the entry bhAvanA into two different pages one under bhAvana the other under bhAvanA
 new = Repeat the first part of the definition of bhAvanA, that is given under bAvana after the value as a masculine, before the present definition of bhAvanA, in order to have the complete meaning of the lemma bhAvanA under one's eyes when one searches for it (in the present situation when bhAvanA is searched for as such, one gets only the meanings exclusively femminine, which are in fact less important than the ones occurring in the neuter gender also.) In fact the actual dictionary page has before the meanings of bhAvanA/am and immediately following, the meanings of bhAvanA N.B. The dictionary distinguishes the first set of meanings of bhAvanA from the second set of meanings, and so doing produces two apparently different entries, because with the first set of meanings the stem is found also as a neuter, as bhAvanam; but with the second set of meanings  the stem is only feminine bhAvanA. Another possibility would be to remove all together the entry bhAvanA and place the definition of bhAvanA only feminine under the entry bhAvana, after bhAvanA/am is given (and this is exactly what the dictionary does, so it might be the best thing to do in fact: but the beginner might be penalized by the fact that typing bhAvanA in the search box he would be replied that the entry doesn't exist, something which is obviously false)
 comment = The stem bhAvanA has been split into two different entries one of which (the one that has the most usual meanings) is obtainable only typing in the search box bhAvana, the other by converse is seen only when one writes bhAvanA in the search box
 status =  Commented 08/02/2015.  See experimental display //www.sanskrit-lexicon.uni-koeln.de/scans/awork/apidev/sample/testmw-0.1.html
 ------------------------------------------------------------------------
 
-Case 4912: 7/5/2015 dict=MW, L=209075, hw=व्यवस्थान, user=zaaf2
+Case 4912: 7/5/2015 dict=MW, L=209075, hw=व्यवस्थान, user=redacted-9df5c454
 old = 
 new = 
 comment = Inaccessible data. I was unable to find the neuter form of this word (व्यवस्थानम्, L=209076 etc.) in the present version (//www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2014/web/webtc1/index.php), although it accessible in the older one s.v. व्यवस्थान (//www.sanskrit-lexicon.uni-koeln.de/monier/webtc5/index.php)
 status =  Corrected 07/09/2015
 ------------------------------------------------------------------------
 
-Case 4911: 7/5/2015 dict=MW, L=209104, hw=व्यवस्थिति, user=zaaf2
+Case 4911: 7/5/2015 dict=MW, L=209104, hw=व्यवस्थिति, user=redacted-9df5c454
 old = perseverance in (instr. or loc.) BhP. 
 new = The three next lines are missing, from “constancy, steadfastness ” to “extracting”
 comment = Missing text.
 status =  Corrected 07/09/2015 . :=209105,6,7
 ------------------------------------------------------------------------
 
-Case 4910: 7/1/2015 dict=MW, L=210258, hw=vyupazama, user=geymonat
+Case 4910: 7/1/2015 dict=MW, L=210258, hw=vyupazama, user=redacted-3bea72ca
 old = v.l. for vysparama
 new = vyuparama
 status =  Corrected 07/09/2015
 ------------------------------------------------------------------------
 
-Case 4909: 6/29/2015 dict=MW, L=10416, hw=अपोह्, user=zaaf2
+Case 4909: 6/29/2015 dict=MW, L=10416, hw=अपोह्, user=redacted-9df5c454
 old = -उहाति
 new = -ऊहाति
 status =  Corrected 07/09/2015 to -ऊहति
 ------------------------------------------------------------------------
 
-Case 4908: 6/26/2015 dict=MW, L=126760, hw=पुष् 2, user=zaaf2
+Case 4908: 6/26/2015 dict=MW, L=126760, hw=पुष् 2, user=redacted-9df5c454
 old = Caus. पोस्क॑यति
 new = Caus. पोष॑यति
 status =  Corrected 6/26/2015
 ------------------------------------------------------------------------
 
-Case 4906: 6/21/2015 dict=MW, L=175485, hw=रस् 2, user=zaaf2
+Case 4906: 6/21/2015 dict=MW, L=175485, hw=रस् 2, user=redacted-9df5c454
 old = rasa4yati
 new = रस॑यति
 status =  Corrected 6/25/2015
 ------------------------------------------------------------------------
 
-Case 4904: 6/17/2015 dict=MW, L=14175.1, hw=अमूढ, user=zaaf2
+Case 4904: 6/17/2015 dict=MW, L=14175.1, hw=अमूढ, user=redacted-9df5c454
 old = तन् मत्र
 new = तन्-मात्र
 status =  Corrected 6/25/2015
 ------------------------------------------------------------------------
 
-Case 4902: 6/14/2015 dict=MW, L=107804, hw=niHsyand, user=geymonat
+Case 4902: 6/14/2015 dict=MW, L=107804, hw=niHsyand, user=redacted-3bea72ca
 old = The entry is incomplete and as such unintelligible. 
 new = Adding °syanda v. l. or w. r. for ni-sy°
 comment = There is a discrepancy between the printed entry and the electronic version. N.B. As said the entry, in the electronic version, as such is unintelligible
@@ -5821,7 +7085,7 @@ new = f. cf. nir-.
 status =  Also, HW = jharI. Corrected 6/25/2015
 ------------------------------------------------------------------------
 
-Case 4900: 6/13/2015 dict=MW, L=133620, hw=प्रत्यय, user=zaaf2
+Case 4900: 6/13/2015 dict=MW, L=133620, hw=प्रत्यय, user=redacted-9df5c454
 old = कह् प्रत्ययो ऽत्र
 new = कः प्रत्ययो ऽत्र
 status =  Corrected 6/25/2015
@@ -5846,14 +7110,14 @@ new = mṛga-n°
 status =  Corrected 6/25/2015
 ------------------------------------------------------------------------
 
-Case 4894: 6/6/2015 dict=MW, L=168611, hw=मोहन, user=zaaf2
+Case 4894: 6/6/2015 dict=MW, L=168611, hw=मोहन, user=redacted-9df5c454
 old = मोहन m. a partic. illusion or delusion
 new = मोहनी f. a partic. illusion or delusion
 comment = Wrong heading. This and the following lines 168612 to 168615 should stay under the feminine मोहनी.
 status =  Corrected 6/25/2015
 ------------------------------------------------------------------------
 
-Case 4893: 6/6/2015 dict=MW, L=168609, hw=मोहन, user=zaaf2
+Case 4893: 6/6/2015 dict=MW, L=168609, hw=मोहन, user=redacted-9df5c454
 old = m. Trigonella Corniculata L.
 new = f. Trigonella Corniculata L.
 comment = Wrong heading. This line should stay under f. मोहना
@@ -5867,13 +7131,13 @@ comment = that is very confusing; better to just take this out since there is no
 status =  Corrected 06/24/2015
 ------------------------------------------------------------------------
 
-Case 4870: 5/21/2015 dict=MW, L=91471, hw=dA, user=Dong An , Shi  licai.haha2013
+Case 4870: 5/21/2015 dict=MW, L=91471, hw=dA, user=Dong An , Shi  redacted-c70217a5
 old = f. ( √ das) cleansing, purifying L.
 new = f. ( √ dai) cleansing, purifying L.
 status =  Corrected 06/24/2015
 ------------------------------------------------------------------------
 
-Case 4869: 5/21/2015 dict=MW, L=83341, hw=तर्क्, user=zaaf2
+Case 4869: 5/21/2015 dict=MW, L=83341, hw=तर्क्, user=redacted-9df5c454
 old = to N. conjecture
 new = to conjecture
 status =  Corrected 06/24/2015
@@ -6000,7 +7264,7 @@ comment = markup
 status =  Corrected 05/16/2015
 ------------------------------------------------------------------------
 
-Case 4744: 5/13/2015 dict=MW, L=L=67836, hw=godhA, user=thaipoet
+Case 4744: 5/13/2015 dict=MW, L=L=67836, hw=godhA, user=redacted-729a7f37
 old = an Iguana
 new = an iguana
 status =  CHange not made, 05/16/2015. The text shows capital 'I'.
@@ -6020,7 +7284,7 @@ comment = Typo: 2 comas missing
 status =  Corrected 05/03/2015
 ------------------------------------------------------------------------
 
-Case 4068: 4/6/2015 dict=MW, L=104741, hw=navan, user=angirov
+Case 4068: 4/6/2015 dict=MW, L=104741, hw=navan, user=redacted-f6f4e1df
 old = ráva
 new = náva
 comment = Typo: 'r' should be 'n', page 
@@ -6034,7 +7298,7 @@ comment = Typo - missing comma
 status =  Corrected 04/07/2015
 ------------------------------------------------------------------------
 
-Case 4066: 4/5/2015 dict=MW, L=257223, hw=smAraNa, user=Sam.Mohan
+Case 4066: 4/5/2015 dict=MW, L=257223, hw=smAraNa, user=redacted-2789be86
 old = This word should be listed as smAraNA
 new = replace the last letter 'a' with 'A'  See p1272 col 2 of scanned MW. (middle of the column)
 status =  Corrected 04/07/2015
@@ -6046,13 +7310,13 @@ new = neighbourhood
 status =  Corrected 04/07/2015
 ------------------------------------------------------------------------
 
-Case 4062: 3/27/2015 dict=MW, L=22015.4, hw=आ 4, user=zaaf2
+Case 4062: 3/27/2015 dict=MW, L=22015.4, hw=आ 4, user=redacted-9df5c454
 old = पनिष्ठ,आ
 new = पनिष्ठ आ
 status =  Corrected 04/.07/2015
 ------------------------------------------------------------------------
 
-Case 3606: 3/16/2015 dict=MW, L= (H3) , hw=māṇi--bandha, user=Chiara Riccardi (chiara_riccardi
+Case 3606: 3/16/2015 dict=MW, L= (H3) , hw=māṇi--bandha, user=Chiara Riccardi (redacted-d103706b)
 old = māṇimantka
 new = māṇimantha
 status =  Corrected 03/18/2015
@@ -6064,39 +7328,39 @@ new = mAdaya/DyE
 status =  Corrected 03/18/2015
 ------------------------------------------------------------------------
 
-Case 3596: 3/4/2015 dict=MW, L= L=248176, hw=सुभ्वन्, user=Youngsinn Sohn,    youngsinn.sohn
+Case 3596: 3/4/2015 dict=MW, L= L=248176, hw=सुभ्वन्, user=Youngsinn Sohn,    redacted-5c5dc523
 old = v.l. for सुभ्वन् (q.v.) 
 new = v.l. for शुभ्वन् (q.v.) 
 comment = Typo 
 status =  Corrected 03/18/2015
 ------------------------------------------------------------------------
 
-Case 3593: 2/24/2015 dict=MW, L=90676, hw=दर्शनीयंमन्य, user=zaaf2
+Case 3593: 2/24/2015 dict=MW, L=90676, hw=दर्शनीयंमन्य, user=redacted-9df5c454
 old = mfn. thinking one's self to be ग्°
 new = mfn. thinking one's self to be good-looking
 comment = "g." here stands for "good-looking" at line 90673
 status =  Corrected 03/18/2015
 ------------------------------------------------------------------------
 
-Case 3592: 2/24/2015 dict=MW, L=90674, hw=दर्शनीयमानिन्, user=zaaf2
+Case 3592: 2/24/2015 dict=MW, L=90674, hw=दर्शनीयमानिन्, user=redacted-9df5c454
 old = thought to be ग्°
 new = thought to be good-looking
 status =  Corrected 03/18/2015
 ------------------------------------------------------------------------
 
-Case 3590: 2/23/2015 dict=MW, L=90227.1, hw=दम्भ्, user=zaaf2
+Case 3590: 2/23/2015 dict=MW, L=90227.1, hw=दम्भ्, user=redacted-9df5c454
 old = TS.  i, 6, 2, 4 and cl.5.) दभ्नोति
 new = TS.  i, 6, 2, 4) and cl.5. दभ्नोति
 status = Corrected 03/18/2015
 ------------------------------------------------------------------------
 
-Case 3587: 2/20/2015 dict=MW, L=80122, hw=jRmbh, user=czhao
+Case 3587: 2/20/2015 dict=MW, L=80122, hw=jRmbh, user=redacted-45a71c62
 old = A1. jr/imbhate
 new = A1. j/Rmbhate
 status = Corrected 02/21/2015
 ------------------------------------------------------------------------
 
-Case 3586: 2/18/2015 dict=MW, L=116035, hw=परा, user=zaaf2
+Case 3586: 2/18/2015 dict=MW, L=116035, hw=परा, user=redacted-9df5c454
 old = f. any chief matter or paramount object, etc.
 new = n. any chief matter or paramount object, etc.
 comment = Wrong heading. This and the following lines (116035 to 116038) should stay under the neuter of the headword पर (not under परा f.).
@@ -6122,13 +7386,13 @@ new = paSvaizwi
 status =  Corrected 1/30/2015
 ------------------------------------------------------------------------
 
-Case 3212: 1/21/2015 dict=MW, L=53835, hw=कूट, user=zaaf2
+Case 3212: 1/21/2015 dict=MW, L=53835, hw=कूट, user=redacted-9df5c454
 old = mn. base (as coins)
 new = base (as coins)
 status =  Corrected 01/28/2015
 ------------------------------------------------------------------------
 
-Case 3211: 1/21/2015 dict=MW, L=53834, hw=कूट, user=zaaf2
+Case 3211: 1/21/2015 dict=MW, L=53834, hw=कूट, user=redacted-9df5c454
 old = mn. false, untrue, deceitful
 new = false, untrue, deceitful
 status =  Corrected 01/28/2015
@@ -6219,7 +7483,7 @@ new = GAwikA
 status =  Corrected 01/19/2015
 ------------------------------------------------------------------------
 
-Case 2934: 1/16/2015 dict=MW, L=128909, hw=पॄ, user=zaaf2
+Case 2934: 1/16/2015 dict=MW, L=128909, hw=पॄ, user=redacted-9df5c454
 old = cl.6 P. ( √ पृण्, xxviii, 40) प्रिणति
 new = cl.6 P. ( √ पृण्, xxviii, 40) पृणति
 status =  Corrected 01/17/2015
@@ -6246,31 +7510,31 @@ comment = markup
 status =  Corrected 01/09/2015
 ------------------------------------------------------------------------
 
-Case 2310: 1/7/2015 dict=MW, L=14676, hw=अयन, user=zaaf2
+Case 2310: 1/7/2015 dict=MW, L=14676, hw=अयन, user=redacted-9df5c454
 old = अन्गिरसाम्
 new = अङ्गिरसाम्
 status =  Corrected 01/09/2015
 ------------------------------------------------------------------------
 
-Case 2309: 1/7/2015 dict=MW, L=14675, hw=अयन, user=zaaf2
+Case 2309: 1/7/2015 dict=MW, L=14675, hw=अयन, user=redacted-9df5c454
 old = प्रसमा*यन
 new = प्रशमा*यन
 status =  Corrected 01/09/2015
 ------------------------------------------------------------------------
 
-Case 2308: 1/7/2015 dict=MW, L=14675, hw=अयन, user=zaaf2
+Case 2308: 1/7/2015 dict=MW, L=14675, hw=अयन, user=redacted-9df5c454
 old = पुरुषा*यन
 new = पुरुषा*यण
 status =  Corrected 01/09/2015
 ------------------------------------------------------------------------
 
-Case 2307: 1/7/2015 dict=MW, L=14676, hw=अयन, user=zaaf2
+Case 2307: 1/7/2015 dict=MW, L=14676, hw=अयन, user=redacted-9df5c454
 old = आदित्यानम्
 new = आदित्यानाम्
 status =  Corrected 01/09/2015
 ------------------------------------------------------------------------
 
-Case 2306: 1/7/2015 dict=MW, L=14675, hw=अयन, user=zaaf2
+Case 2306: 1/7/2015 dict=MW, L=14675, hw=अयन, user=redacted-9df5c454
 old = walking a road a path
 new = walking, a road, a path
 status =  Corrected 01/09/2015
@@ -6282,13 +7546,13 @@ new = Teori
 status =  Corrected 01/09/2015
 ------------------------------------------------------------------------
 
-Case 2302: 1/4/2015 dict=MW, L=139197, hw=(H1B) प्राञ्च्, user=zaaf2
+Case 2302: 1/4/2015 dict=MW, L=139197, hw=(H1B) प्राञ्च्, user=redacted-9df5c454
 old = m. pl. (प्रञ्चस्)
 new = m. pl. (प्राञ्चस्)
 status =  Corrected 01/09/2015
 ------------------------------------------------------------------------
 
-Case 2088: 12/30/2014 dict=MW, L= L=233335, hw=समक्षम्, user=zaaf2
+Case 2088: 12/30/2014 dict=MW, L= L=233335, hw=समक्षम्, user=redacted-9df5c454
 old = ind.before the eyes
 new = (अम् आत् ए and अ-तस्), ind. before the eyes
 comment = Omission. (Perhaps समक्षम् should appear under समक्ष, as in the printed edition.)
@@ -6302,7 +7566,7 @@ comment = Typo, markup
 status =  Corrected 12/24/2014
 ------------------------------------------------------------------------
 
-Case 1681: 12/19/2014 dict=MW, L=150987, hw=भीतभीत, user=zaaf2
+Case 1681: 12/19/2014 dict=MW, L=150987, hw=भीतभीत, user=redacted-9df5c454
 old = Bhag.  1
 new = Bhag.
 status =  Corrected 12/19/2014
@@ -6328,44 +7592,44 @@ new = tARqyAyana
 status =  Corrected 12/18/2014
 ------------------------------------------------------------------------
 
-Case 1623: 12/17/2014 dict=MW, L=208633, hw=व्यथ्, user=zaaf2
+Case 1623: 12/17/2014 dict=MW, L=208633, hw=व्यथ्, user=redacted-9df5c454
 old = to be deprived of lose
 new = to be deprived of, lose
 status =  Corrected 12/18/2014
 ------------------------------------------------------------------------
 
-Case 1621: 12/13/2014 dict=MW, L=161714, hw=मात्र, user=zaaf2
+Case 1621: 12/13/2014 dict=MW, L=161714, hw=मात्र, user=redacted-9df5c454
 old = प्रा*ण-यास्रिक-म्°
 new = प्रा*ण-यास्रिक-म्°
 comment = प्रा*ण-यात्रिक-म्°
 status =  Corrected 12/18/2014
 ------------------------------------------------------------------------
 
-Case 1620: 12/13/2014 dict=MW, L=239674, hw=सव्य, user=zaaf2
+Case 1620: 12/13/2014 dict=MW, L=239674, hw=सव्य, user=redacted-9df5c454
 old = " on the sight "
 new = " on the right "
 status =  Corrected 12/18/2014
 ------------------------------------------------------------------------
 
-Case 1619: 12/12/2014 dict=MW, L=161713, hw=मात्र, user=zaaf2
+Case 1619: 12/12/2014 dict=MW, L=161713, hw=मात्र, user=redacted-9df5c454
 old = एतवन्
 new = एतावन्
 status =  Corrected 12/18/2014
 ------------------------------------------------------------------------
 
-Case 1618: 12/12/2014 dict=MW, L=161713, hw=मात्र, user=zaaf2
+Case 1618: 12/12/2014 dict=MW, L=161713, hw=मात्र, user=redacted-9df5c454
 old = तवन्-
 new = तावन्-
 status =  Corrected 12/18/2014
 ------------------------------------------------------------------------
 
-Case 1617: 12/12/2014 dict=MW, L=161713, hw=मात्र, user=zaaf2
+Case 1617: 12/12/2014 dict=MW, L=161713, hw=मात्र, user=redacted-9df5c454
 old = एतवन् many
 new = एतवन्-म्°
 status =  Corrected 12/18/2014
 ------------------------------------------------------------------------
 
-Case 1616: 12/12/2014 dict=MW, L=161711, hw=मात्र, user=zaaf2
+Case 1616: 12/12/2014 dict=MW, L=161711, hw=मात्र, user=redacted-9df5c454
 old = क्रोश. मात्रे
 new = क्रोश-मात्रे
 status =  Corrected 12/18/2014
@@ -6378,7 +7642,7 @@ comment = markup
 status =  Corrected 12/09/2014
 ------------------------------------------------------------------------
 
-Case 1463: 12/6/2014 dict=MW, L=106197, hw=नाश, user=zaaf2
+Case 1463: 12/6/2014 dict=MW, L=106197, hw=नाश, user=redacted-9df5c454
 old = ग्रह-नात
 new = ग्रह-नाश
 status =  Corrected 12/09/2014
@@ -6405,7 +7669,7 @@ comment = markup
 status =  Corrected 12/09/2014
 ------------------------------------------------------------------------
 
-Case 1459: 12/5/2014 dict=MW, L=155187, hw=मथ्, user=zaaf2
+Case 1459: 12/5/2014 dict=MW, L=155187, hw=मथ्, user=redacted-9df5c454
 old = मा*थति
 new = म॑थति
 status =  Corrected 12/09/2014
@@ -6418,7 +7682,7 @@ comment = markup
 status =  Corrected 12/09/2014
 ------------------------------------------------------------------------
 
-Case 1456: 12/3/2014 dict=MW, L=231546, hw=संदृश्, user=zaaf2
+Case 1456: 12/3/2014 dict=MW, L=231546, hw=संदृश्, user=redacted-9df5c454
 old = to see together or at the same time » well or completely
 new = to see together or at the same time, see well or completely
 status =  Corrected 12/09/2014
@@ -6430,14 +7694,14 @@ new = with a bow
 status =  Corrected 12/02/2014
 ------------------------------------------------------------------------
 
-Case 1359: 11/30/2014 dict=MW, L=225694, hw=saMyamya, user=ender
+Case 1359: 11/30/2014 dict=MW, L=225694, hw=saMyamya, user=redacted-de738f50
 old = ... to he checked ...
 new = ... to be checked ...
 comment = Typo: "he" should be "be"
 status =  Corrected 12/02/2014
 ------------------------------------------------------------------------
 
-Case 1240: 11/24/2014 dict=MW, L=92593, hw=दिश्, user=zaaf2
+Case 1240: 11/24/2014 dict=MW, L=92593, hw=दिश्, user=redacted-9df5c454
 old = pl., rarely eg.
 new = pl., rarely sg.
 status =  Corrected 11/25/2014
@@ -6501,7 +7765,7 @@ comment = OCR
 status =  Corrected 11/18/2014
 ------------------------------------------------------------------------
 
-Case 723: 11/13/2014 dict=MW, L=62875, hw=गद, user=zaaf2
+Case 723: 11/13/2014 dict=MW, L=62875, hw=गद, user=redacted-9df5c454
 old = n. a mace, club, bludgeon
 new = f. a mace, club, bludgeon
 comment = Typo (It should appear under f. गदा)
@@ -6642,7 +7906,7 @@ comment = <s>prauga</s>
 status =  Corrected 11/4/2014
 ------------------------------------------------------------------------
 
-Case 625: 11/2/2014 dict=MW, L=120516, hw=पश् 1, user=zaaf2
+Case 625: 11/2/2014 dict=MW, L=120516, hw=पश् 1, user=redacted-9df5c454
 old = पश्यन्ती तिष्ठति, she stands ind.p. looks on
 new = पश्यन्ती तिष्ठति, she stands and looks on
 status =  Corrected 11/4/2014
@@ -6812,26 +8076,26 @@ new = kANkzitA
 status =  Corrected 10/30/2014
 ------------------------------------------------------------------------
 
-Case 598: 10/27/2014 dict=MW, L= [L=242370] , hw=sāmayika, user=o.caujolle
+Case 598: 10/27/2014 dict=MW, L= [L=242370] , hw=sāmayika, user=redacted-24bc57a8
 old = [p= 1205,3] [L=242370]  of the same opinion, like-mined
 new = [p= 1205,3] [L=242370]  of the same opinion, like-minded
 comment = Typo (mined)
 status =  Corrected 10/30/2014
 ------------------------------------------------------------------------
 
-Case 597: 10/25/2014 dict=MW, L=229503, hw=सत्, user=zaaf2
+Case 597: 10/25/2014 dict=MW, L=229503, hw=सत्, user=redacted-9df5c454
 old = m. (in gram.) the terminations of the present participle Pāṇ.  3-2, 127 &c
 new = n. (in gram.) the terminations of the present participle Pāṇ.  3-2, 127 &c
 status =  Corrected 10/30/2014
 ------------------------------------------------------------------------
 
-Case 596: 10/25/2014 dict=MW, L=229502, hw=सत्, user=zaaf2
+Case 596: 10/25/2014 dict=MW, L=229502, hw=सत्, user=redacted-9df5c454
 old = m. water Naigh.  i, 12
 new = n. water Naigh.  i, 12
 status =  Corrected 10/30/2014
 ------------------------------------------------------------------------
 
-Case 595: 10/25/2014 dict=MW, L=229501, hw=सत्, user=zaaf2
+Case 595: 10/25/2014 dict=MW, L=229501, hw=सत्, user=redacted-9df5c454
 old = m. that which is good or real or true, good, advantage, reality, truth ib.
 new = n. that which is good or real or true, good, advantage, reality, truth ib.
 status =  Corrected 10/30/2014
@@ -6868,7 +8132,7 @@ new = ekavfkzIya
 status =  Corrected 10/22/2014
 ------------------------------------------------------------------------
 
-Case 577: 10/18/2014 dict=MW, L=211037, hw=शक्य, user=zaaf2
+Case 577: 10/18/2014 dict=MW, L=211037, hw=शक्य, user=redacted-9df5c454
 old = प्रत्श्पत्तुम्
 new = प्रतिपत्तुम्
 status =  Corrected 10/18/2014
@@ -6881,13 +8145,13 @@ comment = OCR
 status =  10/17/2014 Error not found in record. No correction required.
 ------------------------------------------------------------------------
 
-Case 564: 10/16/2014 dict=MW, L=156626, hw=मन्, user=zaaf2
+Case 564: 10/16/2014 dict=MW, L=156626, hw=मन्, user=redacted-9df5c454
 old = esteem (with नौ, disdain)
 new = esteem (with न, disdain)
 status =  Corrected 10/17/2014
 ------------------------------------------------------------------------
 
-Case 507: 10/14/2014 dict=MW, L=97742, hw=द्रष्टु, user=zaaf2
+Case 507: 10/14/2014 dict=MW, L=97742, hw=द्रष्टु, user=redacted-9df5c454
 old = √द्रिश्
 new = √दृश्
 status =  Corrected 10/17/2014
@@ -6924,7 +8188,7 @@ comment = Omission of headword
 status =  Corrected 10/10/2014
 ------------------------------------------------------------------------
 
-Case 389: 10/10/2014 dict=MW, L=169654, hw=यथा, user=zaaf2
+Case 389: 10/10/2014 dict=MW, L=169654, hw=यथा, user=redacted-9df5c454
 old = च्वम्, Ved. also एव
 new = एवम्, Ved. also एव
 status =  Corrected 10/17/2014
@@ -7442,13 +8706,13 @@ comment = OCR
 status =  Corrected 10/7/2014.
 ------------------------------------------------------------------------
 
-Case 272: 9/30/2014 dict=MW, L=72173, hw=चर्, user=zaaf2
+Case 272: 9/30/2014 dict=MW, L=72173, hw=चर्, user=redacted-9df5c454
 old =  सम्बन्धांश् च्
 new =  सम्बन्धांश् च°
 status =  Corrected 10/2/2014
 ------------------------------------------------------------------------
 
-Case 240: 9/29/2014 dict=MW, L=196890, hw=विना, user=zaaf2
+Case 240: 9/29/2014 dict=MW, L=196890, hw=विना, user=redacted-9df5c454
 old = exceptionally ifc. ,g. e.g. g. शुचि-विना
 new = exceptionally ifc., e.g. शुचि-विना
 status =  Corrected 9/29/2014
@@ -7647,13 +8911,13 @@ new = exclusive of, without   (period should be comma)
 status =  Corrected 9/24/2014
 ------------------------------------------------------------------------
 
-Case 178: 9/21/2014 dict=MW, L=257274, hw=स्मृति, user=zaaf2
+Case 178: 9/21/2014 dict=MW, L=257274, hw=स्मृति, user=redacted-9df5c454
 old = मनु याज्ञवल्क्य
 new = मनु, याज्ञवल्क्य
 status =  Corrected 9/29/2014
 ------------------------------------------------------------------------
 
-Case 177: 9/21/2014 dict=MW, L=208856.3, hw=व्यभिचारिभाव, user=zaaf2
+Case 177: 9/21/2014 dict=MW, L=208856.3, hw=व्यभिचारिभाव, user=redacted-9df5c454
 old = मरण त्रास, वित्रर्क qq. vv.
 new = मरण, त्रास, वितर्क qq. vv.
 status =  Corrected 9/29/2014
@@ -7665,7 +8929,7 @@ new = by way of, along  (change period to comma)
 status =  Corrected 9/20/2014
 ------------------------------------------------------------------------
 
-Case 175: 9/18/2014 dict=MW, L=81732, hw=तण्डा, user=zaaf2
+Case 175: 9/18/2014 dict=MW, L=81732, hw=तण्डा, user=redacted-9df5c454
 old = cf. तण्ड
 new = cf. ताण्ड
 status =  Corrected 9/20/2014
@@ -7691,13 +8955,13 @@ comment = (=ožys)
 status =  Corrected 9/20/2014.  Used o&#x1e93;ys 
 ------------------------------------------------------------------------
 
-Case 171: 9/17/2014 dict=MW, L=4645, hw=अध्यात्मविद्या, user=zaaf2
+Case 171: 9/17/2014 dict=MW, L=4645, hw=अध्यात्मविद्या, user=redacted-9df5c454
 old = f. = -ज्ञन.
 new = f. = -ज्ञान.
 status =  Corrected 10/2/2014
 ------------------------------------------------------------------------
 
-Case 170: 9/17/2014 dict=MW, L=30689.2, hw=उत, user=zaaf2
+Case 170: 9/17/2014 dict=MW, L=30689.2, hw=उत, user=redacted-9df5c454
 old = पाषाणैह्
 new = पाषाणैः
 status =  Corrected 9/20/2014
@@ -7709,13 +8973,13 @@ new = saMDyA
 status =  Corrected 9/14/2014
 ------------------------------------------------------------------------
 
-Case 156: 9/15/2014 dict=MW, L=179441, hw=रेतस्, user=zaaf2
+Case 156: 9/15/2014 dict=MW, L=179441, hw=रेतस्, user=redacted-9df5c454
 old = regirded as
 new = regarded as
 status =  Corrected 9/14/2014
 ------------------------------------------------------------------------
 
-Case 151: 9/14/2014 dict=MW, L=171390, hw=यादस्, user=zaaf2
+Case 151: 9/14/2014 dict=MW, L=171390, hw=यादस्, user=redacted-9df5c454
 old = " lord of aquatic animal "
 new = " lord of aquatic animals "
 comment = In the printed edition: 'lord of aq° an°'
@@ -7819,7 +9083,7 @@ new = zAbdikavidvatkavipramodaka
 status =  Corrected 9/12/2014
 ------------------------------------------------------------------------
 
-Case 118: 9/11/2014 dict=MW, L=137833, hw=prasannaveGkaTezvamAhAtmya, user=gasyoun
+Case 118: 9/11/2014 dict=MW, L=137833, hw=prasannaveGkaTezvamAhAtmya, user=redacted-35d23e04
 old = prasannaveGkaTezvamAhAtmya
 new = prasannaveGkaTezvaramAhAtmya
 status =  Corrected 9/12/2014
@@ -7831,7 +9095,7 @@ new =
 status =  Cannot Correct. 9/12/2014
 ------------------------------------------------------------------------
 
-Case 116: 9/10/2014 dict=MW, L=238644.1, hw=sarvalakSaNatAparya, user=gasyoun
+Case 116: 9/10/2014 dict=MW, L=238644.1, hw=sarvalakSaNatAparya, user=redacted-35d23e04
 old = sarvalakṣaṇatāparya
 new = sarvalakṣaṇatātparya
 status =  Corrected 9/12/2014
@@ -7850,7 +9114,7 @@ new = dhA  (or, DA in slp1)
 status =  Corrected 9/7/2014\
 ------------------------------------------------------------------------
 
-Case 109: 9/2/2014 dict=MW, L=100052, hw=dharmadRDhAbhedyasunilambba, user=gasyoun
+Case 109: 9/2/2014 dict=MW, L=100052, hw=dharmadRDhAbhedyasunilambba, user=redacted-35d23e04
 old = धर्मदृढाभेद्यसुनिलम्ब्ब
 new = धर्मदृढाभेद्यसुनिलम्भ
 status =  Corrected 9/7/2014

@@ -1,8 +1,8 @@
 Sanskrit Lexicon Correction Form History for MD
-As of July 22, 2019
+As of December 27, 2026
 13 correction records, with 0 PENDING
 
-Case 24418: 06/04/2019 dict=MD, L= 4487, hw=udaya, user=pvstiles
+Case 24418: 06/04/2019 dict=MD, L= 4487, hw=udaya, user=redacted-96851144
 old = break (of dOWn)
 new = break (of dAwn)
 status = Corrected 07/17/2019
@@ -14,14 +14,14 @@ new =
 status =  01/16/2019 Not enough information
 ------------------------------------------------------------------------
 
-Case 23748: 06/24/2017 dict=MD, L=4266, hw=ukta, user=torbium
+Case 23748: 06/24/2017 dict=MD, L=4266, hw=ukta, user=redacted-d755e3be
 old = उक्त 
 new = the workd ukta. Different ligatura for kta seems to be needed. 
 comment = the workd ukta. The kta ligatura seems strange. On the scan of book page provided the ligatur is correntc one.
 status =  07/13/2017 no correction made. see https://github.com/sanskrit-lexicon/Cologne/issues/163
 ------------------------------------------------------------------------
 
-Case 23650: 03/05/2017 dict=MD, L= 8578, hw=tāvat, user=mbrunhoejh
+Case 23650: 03/05/2017 dict=MD, L= 8578, hw=tāvat, user=redacted-6d8acf91
 old = os numerous LB 1
 new = so numerous, LB I
 comment = Typo and missing comma: "os numerous" → "so numerous,", and a bit further down: "1 will first of all" → "I will first of all".
@@ -42,7 +42,7 @@ comment = print error  Devanagari has an extra anusvAra. Confirm MW
 status =  Corrected 03/16/2016
 ------------------------------------------------------------------------
 
-Case 12539: 01/05/2016 dict=MD, L= 19182, hw=sAdhana, user=netfarer
+Case 12539: 01/05/2016 dict=MD, L= 19182, hw=sAdhana, user=redacted-64eb127f
 old = subding
 new = subduing
 status = Corrected 01/10/2016

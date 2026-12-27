@@ -1,5 +1,5 @@
 Sanskrit Lexicon Correction Form History for STC
-As of July 22, 2019
+As of December 27, 2026
 76 correction records, with 0 PENDING
 
 Case 24438: 07/17/2019 dict=STC, L= 8130, hw=kula, user=Caujolle
@@ -170,7 +170,7 @@ new = combattant monté sur char.
 status =  Corrected 07/12/2017
 ------------------------------------------------------------------------
 
-Case 23713: 06/01/2017 dict=STC, L= [L=948], hw=advaita, user=o.caujolle
+Case 23713: 06/01/2017 dict=STC, L= [L=948], hw=advaita, user=redacted-24bc57a8
 old = unité unicité;
 new = unité, unicité;
 status =  Corrected 07/12/2017
@@ -495,7 +495,7 @@ comment = missing headword  Regards,
 status =  Corrected 12/4/2014
 ------------------------------------------------------------------------
 
-Case 107: 8/31/2014 dict=STC, L= [L=21223], hw=satya, user=o.caujolle
+Case 107: 8/31/2014 dict=STC, L= [L=21223], hw=satya, user=redacted-24bc57a8
 old = [L=21223] [p= 771,1]         satya- a. réel, vrai, authentique, véritable; sūr, sincère,
 new = [L=21223] [p= 771,1]  satya- a. réel, vrai, authentique, véritable; sûr, sincère,
 comment = Typo sûr  Hi Jim , i remind you that in all French words, û has been written ū. There is probably some reason, but as you can select the French words from the Sanskrit ones, it probably can be easely corrected. Regards, Odile Caujolle

@@ -1,71 +1,71 @@
 Sanskrit Lexicon Correction Form History for PWG
-As of July 22, 2019
+As of December 27, 2026
 200 correction records, with 0 PENDING
 
-Case 24431: 07/01/2019 dict=PWG, L= 59390, hw=mA, user=h.c.jahr
+Case 24431: 07/01/2019 dict=PWG, L= 59390, hw=mA, user=redacted-6ef7eef9
 old = zuneist in verbeitenden
 new = zumeist in verbietenden
 comment = 2 Typos
 status =  Corrected 07/09/2019
 ------------------------------------------------------------------------
 
-Case 24423: 06/14/2019 dict=PWG, L= 27838, hw=jJA, user=h.c.jahr
+Case 24423: 06/14/2019 dict=PWG, L= 27838, hw=jJA, user=redacted-6ef7eef9
 old = innerwerden (also on page 148, abhi-vi-jJA)
 new = innewerden
 status =  Corrected 07/09/2019
 ------------------------------------------------------------------------
 
-Case 24422: 06/14/2019 dict=PWG, L= 27838, hw=jJA, user=h.c.jahr
+Case 24422: 06/14/2019 dict=PWG, L= 27838, hw=jJA, user=redacted-6ef7eef9
 old = innerwerden
 new = innewerden
 status =  Corrected 07/09/2019
 ------------------------------------------------------------------------
 
-Case 24386: 03/25/2019 dict=PWG, L=109006, hw=siha, user=Johannes Schneider (jhs
+Case 24386: 03/25/2019 dict=PWG, L=109006, hw=siha, user=Johannes Schneider (redacted-a58e33da)
 old = the anusvara in the headword is missing
 new = siMha
 status =  Corrected 07/09/2019
 ------------------------------------------------------------------------
 
-Case 24298: 12/22/2018 dict=PWG, L=ID=47353, hw=paizAca, user=christian.ferstl
+Case 24298: 12/22/2018 dict=PWG, L=ID=47353, hw=paizAca, user=redacted-76c1de1c
 old = pic2a10k4isch
 new = piśācisch
 comment = misinterpretation of diacritics, see  LB https://www.sanskrit-lexicon.uni-koeln.de/scans/PWGScan/2013/web/webtc/servepdf.php?page=4-0881
 status =  Corrected 01/15/2019
 ------------------------------------------------------------------------
 
-Case 24255: 10/28/2018 dict=PWG, L=81983, hw=yAman, user=h.c.jahr
+Case 24255: 10/28/2018 dict=PWG, L=81983, hw=yAman, user=redacted-6ef7eef9
 old = das Angehend
 new = das Angehen
 status =  Corrected 11/28/2018
 ------------------------------------------------------------------------
 
-Case 24236: 10/16/2018 dict=PWG, L=114765, hw=sru, user=h.c.jahr
+Case 24236: 10/16/2018 dict=PWG, L=114765, hw=sru, user=redacted-6ef7eef9
 old = Schreihart
 new = Schreibart
 status =  Corrected 11/28/2018
 ------------------------------------------------------------------------
 
-Case 24235: 10/15/2018 dict=PWG, L= 119883, hw=caT, user=h.c.jahr
+Case 24235: 10/15/2018 dict=PWG, L= 119883, hw=caT, user=redacted-6ef7eef9
 old = bammein
 new = bammeln
 comment = Typo (l instead of i)
 status =  Corrected 11/28/2018
 ------------------------------------------------------------------------
 
-Case 24200: 07/01/2018 dict=PWG, L= 106590, hw=sarp　+ava, user=gharma
+Case 24200: 07/01/2018 dict=PWG, L= 106590, hw=sarp　+ava, user=redacted-189011c8
 old = 2) ... TS 4,2,2,1 ...
 new = 2) ... TS 4,2,7,1 ...
 status =  Corrected 09/13/2018
 ------------------------------------------------------------------------
 
-Case 24195: 06/18/2018 dict=PWG, L= Roman Unicode, hw=ṛ, user=Christian Ferstl LB christian.ferstl
+Case 24195: 06/18/2018 dict=PWG, L= Roman Unicode, hw=ṛ, user=Christian Ferstl LB redacted-76c1de1c
 old = a) des Todels
 new = a) des Tadels
 status =  Corrected 09/13/2018
 ------------------------------------------------------------------------
 
-Case 24172: 05/07/2018 dict=PWG, L=ID=103816, hw=saMcAra, user=h.c.jahr
+Case 24172: 05/07/2018 dict=PWG, L=ID=103816, hw=saMcAra, user=redacted-6ef7eef9
 old = Fahrte des Wildes
 new = Fährte des Wildes
 comment = Typo LB [Page7-0554]
@@ -183,7 +183,7 @@ new = 27 is part of the text, no markup
 status = Corrected 11/06/2016
 ------------------------------------------------------------------------
 
-Case 23555: 10/20/2016 dict=PWG, L= 88594, hw=varman 1.3, user=jhs
+Case 23555: 10/20/2016 dict=PWG, L= 88594, hw=varman 1.3, user=redacted-a58e33da
 old = vamarmantra
 new = varmamantra
 status = Corrected 11/06/2016
@@ -202,7 +202,7 @@ comment = typo ddU
 status =  Corrected 06/15/2016
 ------------------------------------------------------------------------
 
-Case 22725: 05/29/2016 dict=PWG, L= 3551, hw=anyatra, user=sergiofreitas5
+Case 22725: 05/29/2016 dict=PWG, L= 3551, hw=anyatra, user=redacted-d6a7ecd7
 old = als instr.
 new = als abl. — at 7) c)
 status =  Not changed 06/07/2016. See issue 298.
@@ -271,14 +271,14 @@ comment = typo pos
 status =  Corrected 05/13/2016
 ------------------------------------------------------------------------
 
-Case 21906: 04/26/2016 dict=PWG, L=109351, hw=सिद्धान्त, user=vaibhav.niku
+Case 21906: 04/26/2016 dict=PWG, L=109351, hw=सिद्धान्त, user=redacted-a6fd6967
 old = Karmamîmâm5sâ
 new = Karmamîmâm̃sâ (कर्ममिमांसा, I think.)
 comment = OCR error. Please check for other occurences of `m5' too in your database. (Along with `m~' as mentioned in an earlier mail.) LB Anyway, these are trivial issues. The work already done by the University of Cologne is immense! Thanks!
 status =  Corrected as_roman.xml 05/04/2016
 ------------------------------------------------------------------------
 
-Case 21905: 04/26/2016 dict=PWG, L= 68567, hw=उर्व, user=vaibhav.niku
+Case 21905: 04/26/2016 dict=PWG, L= 68567, hw=उर्व, user=redacted-a6fd6967
 old =  ein Sohn Puram5ǵaja's 
 new = `Puram5ǵaja' should be `Puram̃ǵaja' (i.e., पुरङ्गज) LB The error may be common. I found another: LB Çam5karâḱârja (पुर [L=78730] )
 comment = common OCR mistake. "m~" 
@@ -712,13 +712,13 @@ comment =  typo
 status =  Corrected 11/06/2015
 ------------------------------------------------------------------------
 
-Case 4937: 8/15/2015 dict=PWG, L=25488, hw=citralekhaka, user=alexander.oneill
+Case 4937: 8/15/2015 dict=PWG, L=25488, hw=citralekhaka, user=redacted-6a6b0e5f
 old = Malar
 new = Maler
 status =  Corrected 08/29/2015
 ------------------------------------------------------------------------
 
-Case 4743: 5/12/2015 dict=PWG, L=106681, hw=sarva, user=jager
+Case 4743: 5/12/2015 dict=PWG, L=106681, hw=sarva, user=redacted-fe7a0961
 old = sarba
 new = sarva
 status =  Corrected 05/16/2015
@@ -1182,7 +1182,7 @@ new = b unserer
 status =  Corrected 10/16/2014
 ------------------------------------------------------------------------
 
-Case 568: 10/16/2014 dict=PWG, L=8858, hw=ABAsa, user=mukundah
+Case 568: 10/16/2014 dict=PWG, L=8858, hw=ABAsa, user=redacted-f35b76d2 2011
 old = sarvendrayavivarjitam
 new = sarvendriyavivarjitam
 status =  Corrected 10/16/2014
@@ -1311,7 +1311,7 @@ new = bhAvArthadIpikA
 status =  Corrected 9/12/2014. Scan error
 ------------------------------------------------------------------------
 
-Case 54: 4/27/2014 dict=PWG, L=57965, hw=marman, user=gasyoun
+Case 54: 4/27/2014 dict=PWG, L=57965, hw=marman, user=redacted-35d23e04
 old = Man zählt deren  107 NIR. 9, 28. 14, 7. JĀǴŃ. 3, 102. SUÇR. 2, 337, 17. 344, 14. 1, 97, 11. 337, 13. 349, 16.
 new = Man zählt deren 107
 comment = "107" should not be grey as part of the bibliographical reference (NIR. 9, 28. 14, 7. JĀǴŃ. 3, 102. SUÇR. 2, 337, 17. 344, 14. 1, 97, 11. 337, 13. 349, 16.), it is part of the quote.

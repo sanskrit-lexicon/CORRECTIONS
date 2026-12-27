@@ -1,15 +1,15 @@
 Sanskrit Lexicon Correction Form History for GRA
-As of July 22, 2019
+As of December 27, 2026
 380 correction records, with 0 PENDING
 
-Case 24416: 05/28/2019 dict=GRA, L= 1102, hw=áva, user=caio.geraldes
+Case 24416: 05/28/2019 dict=GRA, L= 1102, hw=áva, user=redacted-a2bcfddc
 old = 
 new = When searching for the "ava" in any input mode, three headwords should be presented: áva 1, áva 2 and avá; but only the last one is available everytime I search in any mode (Basic, List). The other two are being listed as derivatives from the root "av", which, at least from the usage point of view is quite unhandy. I suggest comparing it with other homophone entries like par 1 and par 2, which are listed in separate entries and have exactly the same disposition on page.
 comment = Inaccessible content and incorrect parsing of the original's page.
 status =  Corrected 07/21/2019
 ------------------------------------------------------------------------
 
-Case 24411: 05/06/2019 dict=GRA, L= 10367, hw=sva, user=1696332358
+Case 24411: 05/06/2019 dict=GRA, L= 10367, hw=sva, user=redacted-beaaf66d
 old = -né 1) dáme 1,8; 
 new = -ué 1) dáme 1,8; 
 status = Corrected 07/17/2019
@@ -847,7 +847,7 @@ new = Cymbeln
 status = Corrected 6/26/2015
 ------------------------------------------------------------------------
 
-Case 3595: 2/27/2015 dict=GRA, L=6893, hw=mṛj, user=konstantin.stephan
+Case 3595: 2/27/2015 dict=GRA, L=6893, hw=mṛj, user=redacted-2343504b
 old = „e¤“ should be „ĕ“ in „zend.“ words
 new = marĕz for mare¤z mĕrĕgh for me¤re¤gh mĕrĕgha for me¤re¤gha
 status =  Corrected 03/18/2015 - changed all ¤ to 9 and as_roman.xml so preceding letter displays with 'caron' diacritic. ¤ occurs 47 times, after a,i,u,n,e.
@@ -2438,53 +2438,53 @@ new = aNgya:
 status =  Corrected 01/31/2015
 ------------------------------------------------------------------------
 
-Case 3291: 1/29/2015 dict=GRA, L=4758, hw=dhā, user=konstantin.stephan
+Case 3291: 1/29/2015 dict=GRA, L=4758, hw=dhā, user=redacted-2343504b
 old = Lemma unvollständig
 new = Inhalte der Scanseiten 661 (rechts ab „gúhā verbergen.“) bis 675 (links bis Beginn des Lemmas „2. dhā (Cu 307)“ ergänzen diese sind vollständig in den falschen Lemmata 4759–4766 abgelegt, es müssen die Inhalte dieser Lemmata nur in genau dieser Reihenfolge in Lemma 4758 überführt und die falschen gelöscht werden
 comment = wohl unzureichende künstliche Intelligenz
 status =  Error previously corrected (ejf 03/18/2015)
 ------------------------------------------------------------------------
 
-Case 3281: 1/28/2015 dict=GRA, L=7692, hw=vac, user=konstantin.stephan
+Case 3281: 1/28/2015 dict=GRA, L=7692, hw=vac, user=redacted-2343504b
 old = Lemma ist unvollständig
 new = fehlende Teile von Scanseite 1191 (links ab „àdhi für jemand“) und 1192 (bis zum nächsten Lemma „vacana“ rechts unten) ergänzen, eventuell sind auch einige Daten fälschlicherweise in einem eigenen Lemma 7693 untergebracht
 comment = vermutlich unzulängliche künstliche Intelligenz
 status =  Corrected 01/28/2015
 ------------------------------------------------------------------------
 
-Case 3280: 1/28/2015 dict=GRA, L=10511, hw=sva-dharman, user=konstantin.stephan
+Case 3280: 1/28/2015 dict=GRA, L=10511, hw=sva-dharman, user=redacted-2343504b
 old = contains the lemma „1. sva-dhâ“
 new = the two lemmata should be separated
 comment = merged lemmata
 status =  Corrected 01/28/2015
 ------------------------------------------------------------------------
 
-Case 3279: 1/28/2015 dict=GRA, L=10512, hw=svadhá, user=konstantin.stephan
+Case 3279: 1/28/2015 dict=GRA, L=10512, hw=svadhá, user=redacted-2343504b
 old = the headword „svadhá“
 new = svadhâ
 status =  Corrected 01/28/2015
 ------------------------------------------------------------------------
 
-Case 3278: 1/28/2015 dict=GRA, L=4811, hw=dhI, user=konstantin.stephan
+Case 3278: 1/28/2015 dict=GRA, L=4811, hw=dhI, user=redacted-2343504b
 old = the whole entry is much too short
 new = adding all lemmata until 4816
 status =  Corrected 01/28/2015
 ------------------------------------------------------------------------
 
-Case 3213: 1/21/2015 dict=GRA, L=6509, hw=sam, user=konstantin.stephan
+Case 3213: 1/21/2015 dict=GRA, L=6509, hw=sam, user=redacted-2343504b
 old = the whole lemma is wrong, it’s the second part of L=6508 (Bur)
 new = 
 comment = wrong lemma
 status =  Corrected 01/28/2015
 ------------------------------------------------------------------------
 
-Case 2311: 1/8/2015 dict=GRA, L=5948, hw=praketa, user=pigleich3
+Case 2311: 1/8/2015 dict=GRA, L=5948, hw=praketa, user=redacted-179f8c93
 old = persōnlich: Wahrnehiner
 new = persönlich: Wahrnehmer
 status =  Corrected 01/09/2015
 ------------------------------------------------------------------------
 
-Case 1622: 12/15/2014 dict=GRA, L=1692, hw=id, user=pigleich3
+Case 1622: 12/15/2014 dict=GRA, L=1692, hw=id, user=redacted-179f8c93
 old = ná£íd
 new = best would be „ná‿íd“, possible is also „ná_íd“
 status = Corrected 12/18/2014. Globally replaced £ with _ (underscore).

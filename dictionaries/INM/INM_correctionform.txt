@@ -1,5 +1,5 @@
 Sanskrit Lexicon Correction Form History for INM
-As of July 22, 2019
+As of December 27, 2026
 73 correction records, with 0 PENDING
 
 Case 23843: 09/12/2017 dict=INM, L=7334, hw=mitrAvaruRayohputraH, user=dhaval
@@ -156,7 +156,7 @@ comment = typo Me-print smudge
 status =  Corrected 01/13/2016
 ------------------------------------------------------------------------
 
-Case 9446: 12/21/2015 dict=INM, L= what is this?, hw=any, user=tyler.g.neill
+Case 9446: 12/21/2015 dict=INM, L= what is this?, hw=any, user=redacted-a4160cab
 old = 
 new = 
 comment = malfunction, tool not functioning at all?
@@ -485,7 +485,7 @@ comment = Scan err
 status =  Corrected 04/16/2015
 ------------------------------------------------------------------------
 
-Case 4060: 3/26/2015 dict=INM, L=10216, hw=Suhotra, user=bikelis
+Case 4060: 3/26/2015 dict=INM, L=10216, hw=Suhotra, user=redacted-13b2ea29
 old = Mlecohāṭavikavarjitāṃ
 new = Mlecchāṭavikavarjitāṃ
 status = Corrected 04/27/2015
