@@ -18,6 +18,17 @@ def oneline(x):
  y = ' '.join(parts)
  return y
 
+def _is_header_row(line):
+ """Return True if line looks like a TSV header row rather than a dated entry."""
+ parts = line.split('\t')
+ if len(parts) < 2:
+  return False
+ col0 = parts[0].strip().lower()
+ col1 = parts[1].strip().lower()
+ return col0 in ('', 'timestamp', 'date') and (
+  'dict' in col1 or col0 in ('timestamp', 'date')
+ )
+
 class CFR(object):
  def __init__(self,line,n):
   parts = line.split('\t')
@@ -47,7 +58,7 @@ class CFR(object):
     print("ERROR time='%s'" % self.time)
     self.inputstatus = False
     return
-  self.dict = oneline(parts[1])
+  self.dict = oneline(parts[1]).upper()
   if self.dict == "APES":
    self.dict = "AE"
   elif self.dict == "PWG2013":
@@ -104,32 +115,33 @@ def generate_output(dcode,filename,recs):
  print('generate_outputL dcode=%s, #recs=%s' %(dcode,len(recs)))
  allarr.append('User corrections %s' % filename)
  allarr.append('')
- m = len(recs)
  npending=0
  nfound = 0
  for i,rec in enumerate(recs):
-  rec = recs[i]
   nfound = nfound + 1
   outar = outputrec(rec,i)
   for out in outar:
    allarr.append(out)
+   if out == 'status = PENDING':
+    npending += 1
  write_lines(filename,allarr,printFlag=True)
  return npending
 
 
 def adjust(filein,fileout):
- f = codecs.open(filein,'r','utf-8')
- n = 0
  recsin=[]
- dictmap = {}
- for iline,line in enumerate(f):
-  line = line.rstrip('\r\n')
-  n = n + 1
-  rec = CFR(line,n)
-  recsin.append(rec)
- f.close()
- recs = recsin
- generate_output("ALL",fileout,recs)
+ n = 0
+ with codecs.open(filein,'r','utf-8') as f:
+  for iline,line in enumerate(f):
+   line = line.rstrip('\r\n')
+   if iline == 0 and _is_header_row(line):
+    continue
+   n = n + 1
+   rec = CFR(line,n)
+   recsin.append(rec)
+ # Sort valid records chronologically by sorttime; keep any BAD INPUT rows at the end.
+ recs = sorted(recsin, key=lambda r: (not r.inputstatus, getattr(r, 'sorttime', ''), r.n))
+ return generate_output("ALL",fileout,recs)
 
 #-----------------------------------------------------
 if __name__=="__main__":

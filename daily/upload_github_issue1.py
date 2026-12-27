@@ -10,14 +10,19 @@ import sys
 import requests
 
 API_ISSUES_URL = "https://api.github.com/repos/sanskrit-lexicon/csl-orig/issues"
+API_SEARCH_ISSUES_URL = "https://api.github.com/search/issues"
+REPO_SLUG = "sanskrit-lexicon/csl-orig"
 HTTP_TIMEOUT_SECONDS = 30
 
 
-def read_lines(filein):
-    with open(filein, encoding="utf-8", mode="r") as f:
-        lines = [x.rstrip("\r\n") for x in f]
-    print(len(lines), "read from", filein)
-    return lines
+def _is_header_row(entry):
+    if len(entry) < 2:
+        return False
+    col0 = entry[0].strip().lower()
+    col1 = entry[1].strip().lower()
+    return col0 in ("", "timestamp", "date") and (
+        "dict" in col1 or col0 in ("timestamp", "date")
+    )
 
 
 def read_pending_entries(tsvfile, lastcfrline):
@@ -32,6 +37,8 @@ def read_pending_entries(tsvfile, lastcfrline):
             entry = line.rstrip("\r\n").split("\t")
             if len(entry) < 8:
                 raise ValueError(f"Line {iline + 1} has {len(entry)} fields (expected 8)")
+            if iline == 0 and _is_header_row(entry):
+                continue
             if counter < lst:
                 pass
             elif ":" not in entry[-1]:
@@ -83,16 +90,43 @@ def create_issue(entry):
     return response.status_code
 
 
-def upload_cfr(filein):
+def issue_exists(title, token=None):
+    """Return True if an issue with the exact title already exists in csl-orig."""
+    token = token or os.environ.get("GITHUB_ACCESS_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    headers = {"Accept": "application/vnd.github+json"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    query = f'repo:{REPO_SLUG} is:issue in:title "{title}"'
+    response = requests.get(
+        API_SEARCH_ISSUES_URL,
+        headers=headers,
+        params={"q": query, "per_page": 20},
+        timeout=HTTP_TIMEOUT_SECONDS,
+    )
+    response.raise_for_status()
+    items = response.json().get("items", [])
+    return any(item.get("title") == title for item in items)
+
+
+def upload_cfr(filein, skip_if_exists=True):
+    title = os.path.basename(filein)
+    if skip_if_exists and issue_exists(title):
+        print(f"skipping upload: issue '{title}' already exists in {REPO_SLUG}")
+        return requests.codes.ok
     with open(filein, encoding="utf-8", mode="r") as f:
         bodytxt = f.read()
-    entry = {"body": f"```\n{bodytxt}\n```", "title": os.path.basename(filein)}
+    entry = {"body": f"```\n{bodytxt}\n```", "title": title}
     return create_issue(entry)
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        print("Usage: python3 upload_github_issue1.py <cfr_YYYYMMDD.txt>", file=sys.stderr)
+    args = [a for a in sys.argv[1:] if a != "--allow-duplicate"]
+    allow_dup = "--allow-duplicate" in sys.argv[1:]
+    if len(args) != 1:
+        print(
+            "Usage: python3 upload_github_issue1.py [--allow-duplicate] <cfr_YYYYMMDD.txt>",
+            file=sys.stderr,
+        )
         sys.exit(2)
-    status = upload_cfr(sys.argv[1])
-    sys.exit(0 if status == requests.codes.created else 1)
+    status = upload_cfr(args[0], skip_if_exists=not allow_dup)
+    sys.exit(0 if status in (requests.codes.created, requests.codes.ok) else 1)

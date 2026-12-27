@@ -14,7 +14,8 @@ def striping(text):
 	text = text.strip('\r\n')
 	return text.strip('\r\n')
 def stripold(text):
-	text = text.lstrip("old = ")
+	if text.startswith("old = "):
+		text = text[len("old = "):]
 	return text.strip()
 # See http://stackoverflow.com/questions/6486450/python-compute-list-difference
 def diff(a,b):

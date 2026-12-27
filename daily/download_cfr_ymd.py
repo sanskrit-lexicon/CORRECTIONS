@@ -22,13 +22,6 @@ COLOGNE_DICTS = (
 )
 
 
-def read_lines(filein):
-    with open(filein, encoding="utf-8", mode="r") as f:
-        lines = [x.rstrip("\r\n") for x in f]
-    print(len(lines), "read from", filein)
-    return lines
-
-
 def write_lines(fileout, outarr, print_flag=False):
     with open(fileout, "w", encoding="utf-8") as f:
         for out in outarr:
