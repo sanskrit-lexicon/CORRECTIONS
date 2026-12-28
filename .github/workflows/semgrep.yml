@@ -4,10 +4,11 @@ name: Semgrep
 # gets no SAST from it. Semgrep DOES support PHP: this fills that gap.
 # (csl-santam PR #12 pattern, H3488 hygiene sweep.)
 #
-# Advisory only for now (Wave 1 baseline) -- uploads full-repo SARIF to the
-# Security tab, never fails the check. A diff-aware `semgrep ci` blocking
-# gate on new findings (mirroring csl-websanlexicon's Wave 2) is a follow-on,
-# not this pass.
+# Two jobs:
+# - `semgrep` uploads full-repo SARIF to the Security tab. Advisory, never fails.
+# - `semgrep-ci-gate` is a required check on main: `semgrep ci` is diff-aware on
+#   pull_request events and fails only on findings the PR introduces
+#   (same shape as csl-websanlexicon). Dependabot PRs skip it.
 
 on:
   push:
@@ -46,3 +47,21 @@ jobs:
         if: always()
         with:
           sarif_file: semgrep.sarif
+
+  semgrep-ci-gate:
+    name: Semgrep CI gate (new findings)
+    runs-on: ubuntu-latest
+    container:
+      image: semgrep/semgrep@sha256:2408c330d17e5454690bb878ecbe48161ca20dca131c763128f0dc4b01e27d40
+    if: github.event_name == 'pull_request' && github.actor != 'dependabot[bot]'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          fetch-depth: 0
+
+      - name: semgrep ci (diff-aware, blocks on new findings only)
+        run: |
+          semgrep ci \
+            --config p/php \
+            --config p/security-audit \
+            --metrics off

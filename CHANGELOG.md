@@ -9,7 +9,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-28
+
+Archive baseline, tagged `v1.0.0-archive`.
+
 ### Added
+- CI: `ruff check` in the required `Hygiene, syntax, and unit tests` job.
+- CI: `Semgrep CI gate (new findings)` job, diff-aware on pull requests; fails on findings the PR introduces.
 - `THIRD_PARTY_LICENSES.md`: inventory of bundled material with its own or no recorded licence (transcoder, German old-spelling dictionary, two word lists, Google Forms stylesheets), checked by `tests/test_third_party_licenses.py`.
 - `docs/BATCH_ISSUE_VERIFICATION_2026-12-27.md`: verification and closure record for all 78 remaining open issues (`#447` → `csl-corrections#527`, 13 live/editorial → `csl-corrections#528`, 3 verified fixed in `csl-orig` `6fc1ae9`, 61 archived).
 - `scripts/check_repo_hygiene.py`: extended `check_cfr_tsv_no_emails()` to cover every file under `daily/done/` and `dictionaries/` (negative control in `tests/test_wave5.py`), and added `docs/BATCH_ISSUE_VERIFICATION_2026-12-27.md` to required files & doc-link checks.

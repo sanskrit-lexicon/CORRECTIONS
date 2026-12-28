@@ -1,6 +1,6 @@
 [project]
 name = "cdsl-corrections-archive"
-version = "0.2.0"
+version = "1.0.0"
 description = "CDSL 2014-2019 historical corrections archive, verification utilities, and anomaly-detection reference"
 readme = "README.md"
 license = { text = "CC-BY-SA-4.0" }
