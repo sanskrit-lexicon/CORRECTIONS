@@ -81,7 +81,7 @@ Tracked transparently in [docs/ROADMAP_2027_2031.md](docs/ROADMAP_2027_2031.md):
 - **Semgrep baseline:** **0 open alerts** (all 20 cleared in Waves 1–3).
 - **Repo governance:** Writable through the Year 3 benchmark (2029), then re-evaluated for read-only archive at Year 5 (`@DECIDE-2`, Option A).
 - **Large assets & working tree:** All 12 assets >= 5 MB (221.30 MB total) are hosted in GitHub Release **[`archive-assets-v0.2.0`](https://github.com/sanskrit-lexicon/CORRECTIONS/releases/tag/archive-assets-v0.2.0)** and indexed with SHA-256 checksums in [LARGE_ASSETS_MANIFEST_2026-12-26.json](docs/LARGE_ASSETS_MANIFEST_2026-12-26.json). Restore locally with `python3 scripts/fetch_assets.py`. Current HEAD working tree is **130.4 MB** (`dhaval/` 36.0 MB, `dictionaries/` 29.0 MB, `abnormending/` 26.3 MB, `ngram/` 13.4 MB).
-- **Mixed script licenses:** the repository is licensed CC-BY-SA-4.0, while canonical `scripts/transcoder.py` retains its original GPL / CC-BY-NC-SA-3.0 notice.
+- **Mixed script licenses:** the repository is licensed CC-BY-SA-4.0, while canonical `scripts/transcoder.py` retains its original GPL / CC-BY-NC-SA-3.0 notice. Other bundled material with its own or no recorded licence is listed in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
 
 ## Data format
 

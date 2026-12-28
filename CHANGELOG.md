@@ -1,4 +1,4 @@
-_Created: 11-07-2026 · Last updated: 27-12-2026_
+_Created: 11-07-2026 · Last updated: 28-12-2026_
 
 # Changelog
 
@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- `THIRD_PARTY_LICENSES.md`: inventory of bundled material with its own or no recorded licence (transcoder, German old-spelling dictionary, two word lists, Google Forms stylesheets), checked by `tests/test_third_party_licenses.py`.
 - `docs/BATCH_ISSUE_VERIFICATION_2026-12-27.md`: verification and closure record for all 78 remaining open issues (`#447` → `csl-corrections#527`, 13 live/editorial → `csl-corrections#528`, 3 verified fixed in `csl-orig` `6fc1ae9`, 61 archived).
 - `scripts/check_repo_hygiene.py`: extended `check_cfr_tsv_no_emails()` to cover every file under `daily/done/` and `dictionaries/` (negative control in `tests/test_wave5.py`), and added `docs/BATCH_ISSUE_VERIFICATION_2026-12-27.md` to required files & doc-link checks.
 - `scripts/check_repo_hygiene.py`: `check_core_doc_links()` guard detecting broken relative Markdown links across core docs (`README.md`, `CLAUDE.md`, `CONTRIBUTING.md`, `DATA_DICTIONARY.md`, `docs/*.md`).
